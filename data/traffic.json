@@ -1,43 +1,37 @@
 {
- "generated": "2026-11-28T10:46:46.872Z",
+ "generated": "2026-11-28T21:51:37.633Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 1,
+  "sessions": 1,
+  "views": 1,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 2,
-  "sessions": 4,
-  "views": 7,
-  "newUsers": 1
+  "sessions": 2,
+  "views": 2,
+  "newUsers": 2
  },
  "last7": {
-  "users": 15,
-  "sessions": 32,
-  "views": 54,
-  "newUsers": 14
+  "users": 18,
+  "sessions": 35,
+  "views": 57,
+  "newUsers": 17
  },
  "last30": {
-  "users": 570,
-  "sessions": 759,
-  "views": 1462,
-  "newUsers": 570
+  "users": 514,
+  "sessions": 693,
+  "views": 1226,
+  "newUsers": 513
  },
  "prev30": {
-  "users": 641,
-  "sessions": 695,
-  "views": 971,
-  "newUsers": 661
+  "users": 701,
+  "sessions": 766,
+  "views": 1210,
+  "newUsers": 721
  },
  "daily": [
-  {
-   "date": "2026-10-30",
-   "users": 62,
-   "sessions": 71,
-   "views": 239
-  },
   {
    "date": "2026-10-31",
    "users": 61,
@@ -187,43 +181,55 @@
    "users": 2,
    "sessions": 4,
    "views": 7
+  },
+  {
+   "date": "2026-11-28",
+   "users": 2,
+   "sessions": 2,
+   "views": 2
+  },
+  {
+   "date": "2026-11-29",
+   "users": 1,
+   "sessions": 1,
+   "views": 1
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 393,
-   "users": 135
+   "views": 355,
+   "users": 117
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 202,
-   "users": 110
+   "views": 144,
+   "users": 90
   },
   {
    "path": "/model/xpeng-x9/",
-   "views": 195,
-   "users": 92
+   "views": 144,
+   "users": 84
   },
   {
    "path": "/pricelist/",
-   "views": 170,
-   "users": 134
+   "views": 140,
+   "users": 111
   },
   {
    "path": "/model/",
-   "views": 148,
-   "users": 34
+   "views": 101,
+   "users": 28
   },
   {
    "path": "/promo/",
-   "views": 30,
+   "views": 29,
    "users": 10
   },
   {
    "path": "/artikel/",
-   "views": 27,
-   "users": 19
+   "views": 25,
+   "users": 18
   },
   {
    "path": "/artikel/bengkel-rekanan-xpeng-luar-kota/",
@@ -237,30 +243,30 @@
   },
   {
    "path": "/kontak/",
-   "views": 14,
+   "views": 13,
    "users": 6
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 358
+   "v": 307
   },
   {
    "k": "Organic Social",
-   "v": 139
+   "v": 134
   },
   {
    "k": "Referral",
-   "v": 101
+   "v": 99
   },
   {
    "k": "Direct",
-   "v": 86
+   "v": 80
   },
   {
    "k": "Organic Search",
-   "v": 65
+   "v": 62
   },
   {
    "k": "Cross-network",
@@ -278,55 +284,55 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 541
+   "v": 490
   },
   {
    "k": "desktop",
-   "v": 203
+   "v": 190
   },
   {
    "k": "tablet",
-   "v": 19
+   "v": 16
   }
  ],
  "cities": [
   {
    "k": "Jakarta",
-   "v": 258
+   "v": 229
   },
   {
    "k": "Boardman",
-   "v": 42
+   "v": 41
   },
   {
    "k": "Prineville",
    "v": 27
   },
   {
-   "k": "Tangerang",
-   "v": 26
-  },
-  {
    "k": "Lulea",
-   "v": 23
+   "v": 21
   },
   {
-   "k": "South Tangerang",
+   "k": "Tangerang",
    "v": 19
   },
   {
-   "k": "Forest City",
-   "v": 15
+   "k": "South Tangerang",
+   "v": 18
   },
   {
-   "k": "Semarang",
-   "v": 15
+   "k": "Forest City",
+   "v": 14
+  },
+  {
+   "k": "Dublin",
+   "v": 13
   }
  ],
  "leads": {
-  "klik_whatsapp": 76,
+  "klik_whatsapp": 73,
   "kirim_form_test_drive": 2,
-  "klik_booking_test_drive": 1,
+  "klik_booking_test_drive": 0,
   "klik_telepon": 0,
   "klik_email": 1,
   "unduh_brosur": 0
