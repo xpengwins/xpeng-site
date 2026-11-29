@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:51:47.914Z",
+ "generated": "2026-11-29T10:51:40.315Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -200,9 +200,7 @@
    "error": 0,
    "lambat": 0,
    "masalah": [
-    "🔴 /: skor 76, LCP 6.9 dtk",
-    "🔴 /model/xpeng-g6/: LCP 5.2 dtk",
-    "📉 /model/xpeng-g6/ turun 99 → 81 sejak pengecekan sebelumnya (melambat)"
+    "🔴 /: skor 77, LCP 5.8 dtk"
    ]
   },
   "sosmed": [
