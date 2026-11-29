@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-29T10:51:29.602Z",
+ "generated": "2026-11-29T21:55:01.391Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 1,
-  "views": 1,
-  "newUsers": 1
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
   "users": 2,
@@ -15,29 +15,23 @@
  },
  "last7": {
   "users": 18,
-  "sessions": 35,
-  "views": 57,
+  "sessions": 30,
+  "views": 41,
   "newUsers": 17
  },
  "last30": {
-  "users": 514,
-  "sessions": 693,
-  "views": 1226,
-  "newUsers": 513
+  "users": 457,
+  "sessions": 614,
+  "views": 1040,
+  "newUsers": 454
  },
  "prev30": {
-  "users": 701,
-  "sessions": 766,
-  "views": 1210,
-  "newUsers": 721
+  "users": 760,
+  "sessions": 845,
+  "views": 1397,
+  "newUsers": 781
  },
  "daily": [
-  {
-   "date": "2026-10-31",
-   "users": 61,
-   "sessions": 80,
-   "views": 187
-  },
   {
    "date": "2026-11-01",
    "users": 79,
@@ -190,45 +184,45 @@
   },
   {
    "date": "2026-11-29",
-   "users": 1,
-   "sessions": 1,
-   "views": 1
+   "users": 2,
+   "sessions": 2,
+   "views": 2
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 355,
-   "users": 117
-  },
-  {
-   "path": "/model/xpeng-g6/",
-   "views": 144,
-   "users": 90
-  },
-  {
-   "path": "/model/xpeng-x9/",
-   "views": 144,
-   "users": 84
+   "views": 286,
+   "users": 107
   },
   {
    "path": "/pricelist/",
-   "views": 140,
-   "users": 111
+   "views": 118,
+   "users": 95
+  },
+  {
+   "path": "/model/xpeng-x9/",
+   "views": 117,
+   "users": 79
+  },
+  {
+   "path": "/model/xpeng-g6/",
+   "views": 108,
+   "users": 66
   },
   {
    "path": "/model/",
-   "views": 101,
-   "users": 28
+   "views": 82,
+   "users": 26
   },
   {
    "path": "/promo/",
-   "views": 29,
+   "views": 28,
    "users": 10
   },
   {
    "path": "/artikel/",
-   "views": 25,
+   "views": 24,
    "users": 18
   },
   {
@@ -242,83 +236,79 @@
    "users": 11
   },
   {
-   "path": "/kontak/",
-   "views": 13,
-   "users": 6
+   "path": "/artikel/xpeng-g9l-vs-xpeng-g6/",
+   "views": 12,
+   "users": 11
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 307
+   "v": 260
   },
   {
    "k": "Organic Social",
-   "v": 134
+   "v": 125
   },
   {
    "k": "Referral",
-   "v": 99
+   "v": 88
   },
   {
    "k": "Direct",
-   "v": 80
+   "v": 72
   },
   {
    "k": "Organic Search",
    "v": 62
   },
   {
-   "k": "Cross-network",
-   "v": 4
-  },
-  {
    "k": "AI Assistant",
    "v": 3
   },
   {
+   "k": "Cross-network",
+   "v": 2
+  },
+  {
    "k": "Unassigned",
-   "v": 3
+   "v": 1
   }
  ],
  "devices": [
   {
    "k": "mobile",
-   "v": 490
+   "v": 428
   },
   {
    "k": "desktop",
-   "v": 190
+   "v": 175
   },
   {
    "k": "tablet",
-   "v": 16
+   "v": 14
   }
  ],
  "cities": [
   {
    "k": "Jakarta",
-   "v": 229
+   "v": 201
   },
   {
    "k": "Boardman",
-   "v": 41
+   "v": 38
   },
   {
    "k": "Prineville",
-   "v": 27
+   "v": 25
   },
   {
    "k": "Lulea",
-   "v": 21
+   "v": 20
   },
   {
    "k": "Tangerang",
-   "v": 19
-  },
-  {
-   "k": "South Tangerang",
-   "v": 18
+   "v": 17
   },
   {
    "k": "Forest City",
@@ -326,11 +316,15 @@
   },
   {
    "k": "Dublin",
-   "v": 13
+   "v": 12
+  },
+  {
+   "k": "South Tangerang",
+   "v": 12
   }
  ],
  "leads": {
-  "klik_whatsapp": 73,
+  "klik_whatsapp": 65,
   "kirim_form_test_drive": 2,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,

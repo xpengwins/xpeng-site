@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:51:40.315Z",
+ "generated": "2026-11-29T21:55:42.881Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -200,7 +200,9 @@
    "error": 0,
    "lambat": 0,
    "masalah": [
-    "🔴 /: skor 77, LCP 5.8 dtk"
+    "🔴 /: skor 76, LCP 6.9 dtk",
+    "🔴 /model/xpeng-x9/: LCP 5.2 dtk",
+    "📉 /model/xpeng-x9/ turun 99 → 80 sejak pengecekan sebelumnya (melambat)"
    ]
   },
   "sosmed": [
@@ -219,82 +221,81 @@
  },
  "E_riset_tren": [
   {
-   "topik": "Xpeng Luncurkan G9L dan X9 AWD, Bawa Fitur AI dan Jarak Tempuh 670 Km",
+   "topik": "Toyota Hadirkan Promo Akhir Tahun dan Test Drive di GAW 2026!",
    "jenis": "berita",
-   "skor": 88,
-   "alasan": "6 media membahas dalam 14 hari, terbaru 5 hari lalu",
+   "skor": 80,
+   "alasan": "42 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Banjir Promo Toyota di GAW 2026, Trade-In via OLXmobbi Bisa Dapat Cashback Rp15 Juta",
+   "topik": "Pengunjung GAW 2026 Puji Kenyamanan Mobil Listrik Changan",
    "jenis": "berita",
    "skor": 80,
-   "alasan": "102 media membahas dalam 14 hari, terbaru hari ini",
+   "alasan": "9 media membahas dalam 14 hari, terbaru 1 hari lalu",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
-    "Topik sensitif: tulis netral, jangan menyudutkan merek, rujuk sumber resmi.",
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ]
+  },
+  {
+   "topik": "Kia Carens EV dan Hyundai Neira EV Tawarkan Cicilan Lebih Rendah",
+   "jenis": "berita",
+   "skor": 80,
+   "alasan": "12 media membahas dalam 14 hari, terbaru hari ini",
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "risiko": [
     "Ada unsur harga/angka: pakai pricelist atau sumber resmi, jangan angka dari berita.",
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Wuling Capai TKDN 60 Persen pada Lima Model Mobil Listrik",
+   "topik": "BYD Luncurkan Titan 7 DM dengan Teknologi Hybrid Dual Mode",
    "jenis": "berita",
    "skor": 80,
-   "alasan": "9 media membahas dalam 14 hari, terbaru 2 hari lalu",
+   "alasan": "17 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Polres Tabalong Amankan 7 Mobil Diduga untuk Pelangsiran BBM Subsidi",
-   "jenis": "berita",
-   "skor": 80,
-   "alasan": "7 media membahas dalam 14 hari, terbaru 2 hari lalu",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
-  },
-  {
-   "topik": "Polres Inhu Amankan 5 Orang dalam Kasus Dugaan Penyelewengan BBM Subsidi di Riau",
-   "jenis": "berita",
-   "skor": 80,
-   "alasan": "8 media membahas dalam 14 hari, terbaru hari ini",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
-  },
-  {
-   "topik": "Penjualan Mobil Naik 20%, Ekspor Motor Indonesia Melonjak 21%",
+   "topik": "Mobil Listrik Nasional Wajib Pakai Baterai Nikel",
    "jenis": "berita",
    "skor": 73,
-   "alasan": "11 media membahas dalam 14 hari, terbaru 2 hari lalu",
+   "alasan": "8 media membahas dalam 14 hari, terbaru 3 hari lalu",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "PLN alokasi 5.231 unit SPKLU untuk Nataru",
+   "topik": "Mobil Listrik BYD Diklaim Aman Pakai Flash Charging Tiap Hari",
    "jenis": "berita",
    "skor": 73,
-   "alasan": "7 media membahas dalam 14 hari, terbaru 4 hari lalu",
+   "alasan": "9 media membahas dalam 14 hari, terbaru 3 hari lalu",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Thailand Naikkan Pajak Mobil Listrik Impor Jadi 35 Persen, Indonesia Perlu Ikut?",
+   "topik": "Ada Sinyal Kuat BYD Atto 1 Facelift Masuk Indonesia, Nama Sudah Terdaftar dan Beredar Sketsa Desain Baru",
    "jenis": "berita",
    "skor": 73,
-   "alasan": "7 media membahas dalam 14 hari, terbaru 5 hari lalu",
+   "alasan": "10 media membahas dalam 14 hari, terbaru 3 hari lalu",
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ]
+  },
+  {
+   "topik": "PLN Sediakan Lima Ribu Lebih SPKLU Selama Musim Nataru 2026",
+   "jenis": "berita",
+   "skor": 73,
+   "alasan": "6 media membahas dalam 14 hari, terbaru 6 hari lalu",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
