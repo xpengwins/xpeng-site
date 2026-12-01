@@ -1,64 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-01",
-   "at": "2026-11-01T15:05:15.844Z",
-   "urls": 42,
-   "errors": 0,
-   "slow": 0,
-   "avgMs": 78,
-   "pages": {
-    "/": {
-     "score": 90,
-     "lcp": 3633,
-     "cls": 0,
-     "tbt": 56,
-     "field": null
-    },
-    "/model/xpeng-x9/": {
-     "score": 99,
-     "lcp": 1967,
-     "cls": 0,
-     "tbt": 9,
-     "field": null
-    },
-    "/model/xpeng-g6/": {
-     "score": 99,
-     "lcp": 1970,
-     "cls": 0,
-     "tbt": 30,
-     "field": null
-    },
-    "/pricelist/": {
-     "score": 89,
-     "lcp": 3685,
-     "cls": 0,
-     "tbt": 30,
-     "field": null
-    },
-    "/kontak/": {
-     "score": 100,
-     "lcp": 781,
-     "cls": 0,
-     "tbt": 45,
-     "field": null
-    },
-    "/artikel/mobil-listrik-keluarga/": {
-     "score": 89,
-     "lcp": 3444,
-     "cls": 0.004,
-     "tbt": 180,
-     "field": null
-    }
-   },
-   "issues": [
-    "perf:/",
-    "perf:/pricelist/",
-    "drop:/pricelist/",
-    "perf:/artikel/mobil-listrik-keluarga/"
-   ]
-  },
-  {
    "date": "2026-11-02",
    "at": "2026-11-02T15:23:10.371Z",
    "urls": 45,
@@ -2408,73 +2350,123 @@
     "perf:/artikel/apa-itu-xpeng-g9l/",
     "drop:/artikel/apa-itu-xpeng-g9l/"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "at": "2026-12-01T04:54:09.193Z",
+   "urls": 82,
+   "errors": 0,
+   "slow": 0,
+   "avgMs": 111,
+   "pages": {
+    "/": {
+     "score": 76,
+     "lcp": 5927,
+     "cls": 0,
+     "tbt": 73,
+     "field": null
+    },
+    "/model/xpeng-x9/": {
+     "score": 99,
+     "lcp": 1971,
+     "cls": 0,
+     "tbt": 13,
+     "field": null
+    },
+    "/model/xpeng-g6/": {
+     "score": 81,
+     "lcp": 5173,
+     "cls": 0,
+     "tbt": 53,
+     "field": null
+    },
+    "/pricelist/": {
+     "score": 100,
+     "lcp": 905,
+     "cls": 0,
+     "tbt": 88,
+     "field": null
+    },
+    "/kontak/": {
+     "score": 100,
+     "lcp": 905,
+     "cls": 0,
+     "tbt": 53,
+     "field": null
+    },
+    "/artikel/apa-itu-xpeng-g9l/": {
+     "score": 100,
+     "lcp": 1508,
+     "cls": 0.035,
+     "tbt": 12,
+     "field": null
+    }
+   },
+   "issues": [
+    "perf:/",
+    "perf:/model/xpeng-g6/"
+   ]
   }
  ],
- "generated": "2026-11-30T12:05:54.511Z",
+ "generated": "2026-12-01T04:54:09.193Z",
  "latest": {
-  "date": "2026-11-30",
-  "at": "2026-11-30T12:05:54.511Z",
-  "urls": 84,
+  "date": "2026-12-01",
+  "at": "2026-12-01T04:54:09.193Z",
+  "urls": 82,
   "errors": 0,
   "slow": 0,
-  "avgMs": 43,
+  "avgMs": 111,
   "pages": {
    "/": {
-    "score": 72,
-    "lcp": 6175,
+    "score": 76,
+    "lcp": 5927,
     "cls": 0,
-    "tbt": 219,
+    "tbt": 73,
     "field": null
    },
    "/model/xpeng-x9/": {
     "score": 99,
-    "lcp": 1972,
+    "lcp": 1971,
     "cls": 0,
-    "tbt": 18,
+    "tbt": 13,
     "field": null
    },
    "/model/xpeng-g6/": {
-    "score": 83,
-    "lcp": 4769,
+    "score": 81,
+    "lcp": 5173,
     "cls": 0,
-    "tbt": 19,
+    "tbt": 53,
     "field": null
    },
    "/pricelist/": {
-    "score": 98,
+    "score": 100,
     "lcp": 905,
     "cls": 0,
-    "tbt": 96,
+    "tbt": 88,
     "field": null
    },
    "/kontak/": {
-    "score": 99,
+    "score": 100,
     "lcp": 905,
     "cls": 0,
-    "tbt": 137,
+    "tbt": 53,
     "field": null
    },
    "/artikel/apa-itu-xpeng-g9l/": {
-    "score": 84,
-    "lcp": 4294,
-    "cls": 0,
-    "tbt": 65,
+    "score": 100,
+    "lcp": 1508,
+    "cls": 0.035,
+    "tbt": 12,
     "field": null
    }
   },
   "issues": [
    "perf:/",
-   "perf:/model/xpeng-g6/",
-   "drop:/model/xpeng-g6/",
-   "perf:/artikel/apa-itu-xpeng-g9l/",
-   "drop:/artikel/apa-itu-xpeng-g9l/"
+   "perf:/model/xpeng-g6/"
   ],
   "issueText": [
-   "🔴 /: skor 72, LCP 6.2 dtk, TBT 219 ms",
-   "🔴 /model/xpeng-g6/: LCP 4.8 dtk",
-   "📉 /model/xpeng-g6/ turun 99 → 83 sejak pengecekan sebelumnya (melambat)",
-   "🔴 /artikel/apa-itu-xpeng-g9l/: LCP 4.3 dtk",
-   "📉 /artikel/apa-itu-xpeng-g9l/ turun 100 → 84 sejak pengecekan sebelumnya (melambat)"
+   "🔴 /: skor 76, LCP 5.9 dtk",
+   "🔴 /model/xpeng-g6/: LCP 5.2 dtk"
   ]
  },
  "alertKeys": [

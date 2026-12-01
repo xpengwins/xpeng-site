@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:06:26.596Z",
+ "generated": "2026-12-01T04:54:13.835Z",
  "property": "560653996",
  "today": {
   "users": 0,
@@ -8,36 +8,30 @@
   "newUsers": 0
  },
  "yesterday": {
-  "users": 2,
-  "sessions": 2,
-  "views": 2,
-  "newUsers": 2
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "last7": {
-  "users": 18,
-  "sessions": 30,
-  "views": 41,
-  "newUsers": 17
+  "users": 10,
+  "sessions": 18,
+  "views": 27,
+  "newUsers": 9
  },
  "last30": {
-  "users": 457,
-  "sessions": 614,
-  "views": 1040,
-  "newUsers": 454
+  "users": 382,
+  "sessions": 526,
+  "views": 928,
+  "newUsers": 377
  },
  "prev30": {
-  "users": 760,
-  "sessions": 845,
-  "views": 1397,
-  "newUsers": 781
+  "users": 837,
+  "sessions": 932,
+  "views": 1509,
+  "newUsers": 858
  },
  "daily": [
-  {
-   "date": "2026-11-01",
-   "users": 79,
-   "sessions": 88,
-   "views": 112
-  },
   {
    "date": "2026-11-02",
    "users": 55,
@@ -192,38 +186,38 @@
  "pages": [
   {
    "path": "/",
-   "views": 286,
-   "users": 107
-  },
-  {
-   "path": "/pricelist/",
-   "views": 118,
-   "users": 95
+   "views": 274,
+   "users": 99
   },
   {
    "path": "/model/xpeng-x9/",
-   "views": 117,
-   "users": 79
+   "views": 110,
+   "users": 72
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 108,
+   "views": 89,
+   "users": 52
+  },
+  {
+   "path": "/pricelist/",
+   "views": 86,
    "users": 66
   },
   {
    "path": "/model/",
-   "views": 82,
-   "users": 26
+   "views": 78,
+   "users": 24
   },
   {
    "path": "/promo/",
-   "views": 28,
+   "views": 26,
    "users": 10
   },
   {
    "path": "/artikel/",
-   "views": 24,
-   "users": 18
+   "views": 21,
+   "users": 15
   },
   {
    "path": "/artikel/bengkel-rekanan-xpeng-luar-kota/",
@@ -231,36 +225,36 @@
    "users": 6
   },
   {
-   "path": "/artikel/perawatan-mobil-listrik/",
-   "views": 14,
+   "path": "/artikel/xpeng-g9l-vs-xpeng-g6/",
+   "views": 12,
    "users": 11
   },
   {
-   "path": "/artikel/xpeng-g9l-vs-xpeng-g6/",
-   "views": 12,
+   "path": "/artikel/harga-xpeng-g9l/",
+   "views": 11,
    "users": 11
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 260
+   "v": 208
   },
   {
    "k": "Organic Social",
-   "v": 125
+   "v": 101
   },
   {
    "k": "Referral",
-   "v": 88
+   "v": 84
   },
   {
    "k": "Direct",
-   "v": 72
+   "v": 69
   },
   {
    "k": "Organic Search",
-   "v": 62
+   "v": 58
   },
   {
    "k": "AI Assistant",
@@ -268,7 +262,7 @@
   },
   {
    "k": "Cross-network",
-   "v": 2
+   "v": 1
   },
   {
    "k": "Unassigned",
@@ -278,57 +272,57 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 428
+   "v": 359
   },
   {
    "k": "desktop",
-   "v": 175
+   "v": 157
   },
   {
    "k": "tablet",
-   "v": 14
+   "v": 12
   }
  ],
  "cities": [
   {
    "k": "Jakarta",
-   "v": 201
+   "v": 166
   },
   {
    "k": "Boardman",
-   "v": 38
+   "v": 30
   },
   {
    "k": "Prineville",
-   "v": 25
+   "v": 19
   },
   {
    "k": "Lulea",
-   "v": 20
+   "v": 18
   },
   {
    "k": "Tangerang",
-   "v": 17
-  },
-  {
-   "k": "Forest City",
-   "v": 14
+   "v": 16
   },
   {
    "k": "Dublin",
-   "v": 12
+   "v": 10
   },
   {
    "k": "South Tangerang",
-   "v": 12
+   "v": 10
+  },
+  {
+   "k": "Bandung",
+   "v": 9
   }
  ],
  "leads": {
-  "klik_whatsapp": 65,
+  "klik_whatsapp": 61,
   "kirim_form_test_drive": 2,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,
-  "klik_email": 1,
+  "klik_email": 0,
   "unduh_brosur": 0
  },
  "catatan": "Pengunjung = pengguna aktif GA4. Data hari ini bisa naik beberapa jam ke depan (GA4 menunda pemrosesan). Pengunjung yang menolak/menonaktifkan pelacakan tidak terhitung."
