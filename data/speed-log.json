@@ -1,64 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-02",
-   "at": "2026-11-02T15:23:10.371Z",
-   "urls": 45,
-   "errors": 0,
-   "slow": 0,
-   "avgMs": 52,
-   "pages": {
-    "/": {
-     "score": 93,
-     "lcp": 3183,
-     "cls": 0,
-     "tbt": 57,
-     "field": null
-    },
-    "/model/xpeng-x9/": {
-     "score": 99,
-     "lcp": 1974,
-     "cls": 0,
-     "tbt": 46,
-     "field": null
-    },
-    "/model/xpeng-g6/": {
-     "score": 99,
-     "lcp": 1974,
-     "cls": 0,
-     "tbt": 58,
-     "field": null
-    },
-    "/pricelist/": {
-     "score": 78,
-     "lcp": 4142,
-     "cls": 0,
-     "tbt": 323,
-     "field": null
-    },
-    "/kontak/": {
-     "score": 100,
-     "lcp": 788,
-     "cls": 0,
-     "tbt": 16,
-     "field": null
-    },
-    "/artikel/mobil-listrik-saat-banjir/": {
-     "score": 82,
-     "lcp": 4270,
-     "cls": 0,
-     "tbt": 160,
-     "field": null
-    }
-   },
-   "issues": [
-    "perf:/",
-    "perf:/pricelist/",
-    "drop:/pricelist/",
-    "perf:/artikel/mobil-listrik-saat-banjir/"
-   ]
-  },
-  {
    "date": "2026-11-03",
    "at": "2026-11-03T15:16:04.081Z",
    "urls": 49,
@@ -2406,57 +2348,113 @@
     "perf:/",
     "perf:/model/xpeng-g6/"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "at": "2026-12-02T12:37:05.846Z",
+   "urls": 82,
+   "errors": 0,
+   "slow": 0,
+   "avgMs": 68,
+   "pages": {
+    "/": {
+     "score": 75,
+     "lcp": 6027,
+     "cls": 0,
+     "tbt": 140,
+     "field": null
+    },
+    "/model/xpeng-x9/": {
+     "score": 99,
+     "lcp": 1979,
+     "cls": 0,
+     "tbt": 54,
+     "field": null
+    },
+    "/model/xpeng-g6/": {
+     "score": 80,
+     "lcp": 5119,
+     "cls": 0,
+     "tbt": 22,
+     "field": null
+    },
+    "/pricelist/": {
+     "score": 100,
+     "lcp": 905,
+     "cls": 0,
+     "tbt": 28,
+     "field": null
+    },
+    "/kontak/": {
+     "score": 99,
+     "lcp": 905,
+     "cls": 0,
+     "tbt": 100,
+     "field": null
+    },
+    "/artikel/apa-itu-xpeng-g9l/": {
+     "score": 100,
+     "lcp": 1509,
+     "cls": 0.035,
+     "tbt": 51,
+     "field": null
+    }
+   },
+   "issues": [
+    "perf:/",
+    "perf:/model/xpeng-g6/"
+   ]
   }
  ],
- "generated": "2026-12-01T04:54:09.193Z",
+ "generated": "2026-12-02T12:37:05.846Z",
  "latest": {
-  "date": "2026-12-01",
-  "at": "2026-12-01T04:54:09.193Z",
+  "date": "2026-12-02",
+  "at": "2026-12-02T12:37:05.846Z",
   "urls": 82,
   "errors": 0,
   "slow": 0,
-  "avgMs": 111,
+  "avgMs": 68,
   "pages": {
    "/": {
-    "score": 76,
-    "lcp": 5927,
+    "score": 75,
+    "lcp": 6027,
     "cls": 0,
-    "tbt": 73,
+    "tbt": 140,
     "field": null
    },
    "/model/xpeng-x9/": {
     "score": 99,
-    "lcp": 1971,
+    "lcp": 1979,
     "cls": 0,
-    "tbt": 13,
+    "tbt": 54,
     "field": null
    },
    "/model/xpeng-g6/": {
-    "score": 81,
-    "lcp": 5173,
+    "score": 80,
+    "lcp": 5119,
     "cls": 0,
-    "tbt": 53,
+    "tbt": 22,
     "field": null
    },
    "/pricelist/": {
     "score": 100,
     "lcp": 905,
     "cls": 0,
-    "tbt": 88,
+    "tbt": 28,
     "field": null
    },
    "/kontak/": {
-    "score": 100,
+    "score": 99,
     "lcp": 905,
     "cls": 0,
-    "tbt": 53,
+    "tbt": 100,
     "field": null
    },
    "/artikel/apa-itu-xpeng-g9l/": {
     "score": 100,
-    "lcp": 1508,
+    "lcp": 1509,
     "cls": 0.035,
-    "tbt": 12,
+    "tbt": 51,
     "field": null
    }
   },
@@ -2465,8 +2463,8 @@
    "perf:/model/xpeng-g6/"
   ],
   "issueText": [
-   "🔴 /: skor 76, LCP 5.9 dtk",
-   "🔴 /model/xpeng-g6/: LCP 5.2 dtk"
+   "🔴 /: skor 75, LCP 6.0 dtk",
+   "🔴 /model/xpeng-g6/: LCP 5.1 dtk"
   ]
  },
  "alertKeys": [
