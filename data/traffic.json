@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-02T12:37:08.535Z",
+ "generated": "2026-12-03T16:49:00.401Z",
  "property": "560653996",
  "today": {
+  "users": 1,
+  "sessions": 1,
+  "views": 1,
+  "newUsers": 1
+ },
+ "yesterday": {
   "users": 2,
   "sessions": 2,
   "views": 2,
   "newUsers": 2
  },
- "yesterday": {
-  "users": 1,
-  "sessions": 1,
-  "views": 2,
-  "newUsers": 0
- },
  "last7": {
   "users": 10,
-  "sessions": 14,
-  "views": 23,
+  "sessions": 12,
+  "views": 16,
   "newUsers": 8
  },
  "last30": {
-  "users": 331,
-  "sessions": 463,
-  "views": 852,
-  "newUsers": 329
+  "users": 294,
+  "sessions": 416,
+  "views": 727,
+  "newUsers": 292
  },
  "prev30": {
-  "users": 887,
-  "sessions": 999,
-  "views": 1589,
-  "newUsers": 908
+  "users": 925,
+  "sessions": 1047,
+  "views": 1715,
+  "newUsers": 946
  },
  "daily": [
-  {
-   "date": "2026-11-03",
-   "users": 41,
-   "sessions": 48,
-   "views": 126
-  },
   {
    "date": "2026-11-04",
    "users": 34,
@@ -187,48 +181,44 @@
    "users": 2,
    "sessions": 2,
    "views": 2
+  },
+  {
+   "date": "2026-12-03",
+   "users": 1,
+   "sessions": 1,
+   "views": 1
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 251,
-   "users": 87
+   "views": 227,
+   "users": 75
   },
   {
    "path": "/model/xpeng-x9/",
-   "views": 101,
-   "users": 64
-  },
-  {
-   "path": "/pricelist/",
-   "views": 80,
-   "users": 61
+   "views": 83,
+   "users": 57
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 79,
-   "users": 45
+   "views": 73,
+   "users": 41
+  },
+  {
+   "path": "/pricelist/",
+   "views": 71,
+   "users": 55
   },
   {
    "path": "/model/",
-   "views": 76,
-   "users": 21
-  },
-  {
-   "path": "/promo/",
-   "views": 23,
-   "users": 8
+   "views": 60,
+   "users": 18
   },
   {
    "path": "/artikel/",
-   "views": 21,
-   "users": 15
-  },
-  {
-   "path": "/artikel/bengkel-rekanan-xpeng-luar-kota/",
-   "views": 15,
-   "users": 6
+   "views": 18,
+   "users": 14
   },
   {
    "path": "/artikel/xpeng-g9l-vs-xpeng-g6/",
@@ -239,28 +229,38 @@
    "path": "/artikel/xpeng-g9l-7-seater/",
    "views": 11,
    "users": 11
+  },
+  {
+   "path": "/artikel/xpeng-g9l-vs-xpeng-x9/",
+   "views": 11,
+   "users": 11
+  },
+  {
+   "path": "/artikel/xpeng-g9l-erev/",
+   "views": 10,
+   "users": 10
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 185
+   "v": 162
   },
   {
    "k": "Organic Social",
-   "v": 85
+   "v": 70
   },
   {
    "k": "Referral",
-   "v": 74
+   "v": 70
   },
   {
    "k": "Direct",
-   "v": 62
+   "v": 59
   },
   {
    "k": "Organic Search",
-   "v": 53
+   "v": 51
   },
   {
    "k": "AI Assistant",
@@ -278,11 +278,11 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 313
+   "v": 284
   },
   {
    "k": "desktop",
-   "v": 141
+   "v": 123
   },
   {
    "k": "tablet",
@@ -292,23 +292,23 @@
  "cities": [
   {
    "k": "Jakarta",
-   "v": 145
+   "v": 133
   },
   {
    "k": "Boardman",
-   "v": 25
+   "v": 22
   },
   {
    "k": "Lulea",
-   "v": 17
+   "v": 13
   },
   {
    "k": "Prineville",
-   "v": 14
+   "v": 11
   },
   {
    "k": "Tangerang",
-   "v": 13
+   "v": 11
   },
   {
    "k": "Palembang",
@@ -319,12 +319,12 @@
    "v": 8
   },
   {
-   "k": "Dublin",
-   "v": 8
+   "k": "Forest City",
+   "v": 7
   }
  ],
  "leads": {
-  "klik_whatsapp": 55,
+  "klik_whatsapp": 49,
   "kirim_form_test_drive": 2,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,
