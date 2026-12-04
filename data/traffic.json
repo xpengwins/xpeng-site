@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-03T16:49:00.401Z",
+ "generated": "2026-12-04T13:45:04.365Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 1,
-  "views": 1,
-  "newUsers": 1
+  "users": 3,
+  "sessions": 3,
+  "views": 3,
+  "newUsers": 3
  },
  "yesterday": {
-  "users": 2,
+  "users": 1,
   "sessions": 2,
   "views": 2,
-  "newUsers": 2
+  "newUsers": 1
  },
  "last7": {
-  "users": 10,
+  "users": 11,
   "sessions": 12,
-  "views": 16,
-  "newUsers": 8
+  "views": 13,
+  "newUsers": 10
  },
  "last30": {
-  "users": 294,
-  "sessions": 416,
-  "views": 727,
-  "newUsers": 292
+  "users": 267,
+  "sessions": 377,
+  "views": 644,
+  "newUsers": 264
  },
  "prev30": {
-  "users": 925,
-  "sessions": 1047,
-  "views": 1715,
-  "newUsers": 946
+  "users": 956,
+  "sessions": 1091,
+  "views": 1802,
+  "newUsers": 977
  },
  "daily": [
-  {
-   "date": "2026-11-04",
-   "users": 34,
-   "sessions": 43,
-   "views": 87
-  },
   {
    "date": "2026-11-05",
    "users": 33,
@@ -185,39 +179,45 @@
   {
    "date": "2026-12-03",
    "users": 1,
-   "sessions": 1,
-   "views": 1
+   "sessions": 2,
+   "views": 2
+  },
+  {
+   "date": "2026-12-04",
+   "users": 3,
+   "sessions": 3,
+   "views": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 227,
-   "users": 75
+   "views": 193,
+   "users": 68
   },
   {
    "path": "/model/xpeng-x9/",
-   "views": 83,
-   "users": 57
+   "views": 71,
+   "users": 49
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 73,
-   "users": 41
+   "views": 65,
+   "users": 37
   },
   {
    "path": "/pricelist/",
-   "views": 71,
-   "users": 55
+   "views": 63,
+   "users": 50
   },
   {
    "path": "/model/",
-   "views": 60,
-   "users": 18
+   "views": 52,
+   "users": 17
   },
   {
    "path": "/artikel/",
-   "views": 18,
+   "views": 16,
    "users": 14
   },
   {
@@ -236,38 +236,34 @@
    "users": 11
   },
   {
-   "path": "/artikel/xpeng-g9l-erev/",
-   "views": 10,
-   "users": 10
+   "path": "/en/",
+   "views": 9,
+   "users": 2
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 162
-  },
-  {
-   "k": "Organic Social",
-   "v": 70
+   "v": 142
   },
   {
    "k": "Referral",
-   "v": 70
+   "v": 63
   },
   {
    "k": "Direct",
-   "v": 59
+   "v": 60
+  },
+  {
+   "k": "Organic Social",
+   "v": 60
   },
   {
    "k": "Organic Search",
-   "v": 51
+   "v": 49
   },
   {
    "k": "AI Assistant",
-   "v": 1
-  },
-  {
-   "k": "Cross-network",
    "v": 1
   },
   {
@@ -278,11 +274,11 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 284
+   "v": 256
   },
   {
    "k": "desktop",
-   "v": 123
+   "v": 112
   },
   {
    "k": "tablet",
@@ -292,26 +288,26 @@
  "cities": [
   {
    "k": "Jakarta",
-   "v": 133
+   "v": 119
   },
   {
    "k": "Boardman",
-   "v": 22
+   "v": 19
   },
   {
    "k": "Lulea",
-   "v": 13
+   "v": 11
   },
   {
    "k": "Prineville",
-   "v": 11
-  },
-  {
-   "k": "Tangerang",
-   "v": 11
+   "v": 10
   },
   {
    "k": "Palembang",
+   "v": 9
+  },
+  {
+   "k": "Tangerang",
    "v": 9
   },
   {
@@ -319,12 +315,12 @@
    "v": 8
   },
   {
-   "k": "Forest City",
+   "k": "Surabaya",
    "v": 7
   }
  ],
  "leads": {
-  "klik_whatsapp": 49,
+  "klik_whatsapp": 33,
   "kirim_form_test_drive": 2,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,

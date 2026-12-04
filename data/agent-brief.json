@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:49:15.113Z",
+ "generated": "2026-12-04T13:45:17.625Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -200,10 +200,9 @@
    "error": 0,
    "lambat": 0,
    "masalah": [
-    "🔴 /: skor 77, LCP 5.9 dtk",
-    "🔴 /model/xpeng-x9/: skor 77, LCP 5.2 dtk, TBT 219 ms",
-    "📉 /model/xpeng-x9/ turun 99 → 77 sejak pengecekan sebelumnya (melambat)",
-    "🔴 /model/xpeng-g6/: skor 75, LCP 5.3 dtk, TBT 220 ms"
+    "🔴 /: skor 76, LCP 5.9 dtk",
+    "🔴 /model/xpeng-x9/: skor 78, LCP 5.3 dtk",
+    "🔴 /model/xpeng-g6/: LCP 4.2 dtk, TBT 210 ms"
    ]
   },
   "sosmed": [],
