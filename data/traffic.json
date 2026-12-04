@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-04T13:45:04.365Z",
+ "generated": "2026-12-04T22:08:18.531Z",
  "property": "560653996",
  "today": {
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
+ },
+ "yesterday": {
   "users": 3,
   "sessions": 3,
   "views": 3,
   "newUsers": 3
  },
- "yesterday": {
-  "users": 1,
-  "sessions": 2,
-  "views": 2,
-  "newUsers": 1
- },
  "last7": {
-  "users": 11,
-  "sessions": 12,
-  "views": 13,
-  "newUsers": 10
+  "users": 9,
+  "sessions": 10,
+  "views": 11,
+  "newUsers": 8
  },
  "last30": {
-  "users": 267,
-  "sessions": 377,
-  "views": 644,
-  "newUsers": 264
+  "users": 236,
+  "sessions": 339,
+  "views": 581,
+  "newUsers": 233
  },
  "prev30": {
-  "users": 956,
-  "sessions": 1091,
-  "views": 1802,
-  "newUsers": 977
+  "users": 987,
+  "sessions": 1128,
+  "views": 1865,
+  "newUsers": 1008
  },
  "daily": [
-  {
-   "date": "2026-11-05",
-   "users": 33,
-   "sessions": 37,
-   "views": 63
-  },
   {
    "date": "2026-11-06",
    "users": 41,
@@ -192,38 +186,33 @@
  "pages": [
   {
    "path": "/",
-   "views": 193,
-   "users": 68
+   "views": 170,
+   "users": 57
   },
   {
    "path": "/model/xpeng-x9/",
-   "views": 71,
-   "users": 49
+   "views": 66,
+   "users": 45
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 65,
-   "users": 37
+   "views": 56,
+   "users": 31
   },
   {
    "path": "/pricelist/",
-   "views": 63,
-   "users": 50
+   "views": 55,
+   "users": 43
   },
   {
    "path": "/model/",
-   "views": 52,
-   "users": 17
-  },
-  {
-   "path": "/artikel/",
-   "views": 16,
+   "views": 47,
    "users": 14
   },
   {
-   "path": "/artikel/xpeng-g9l-vs-xpeng-g6/",
-   "views": 12,
-   "users": 11
+   "path": "/artikel/",
+   "views": 15,
+   "users": 13
   },
   {
    "path": "/artikel/xpeng-g9l-7-seater/",
@@ -231,36 +220,41 @@
    "users": 11
   },
   {
-   "path": "/artikel/xpeng-g9l-vs-xpeng-x9/",
-   "views": 11,
-   "users": 11
-  },
-  {
    "path": "/en/",
    "views": 9,
    "users": 2
+  },
+  {
+   "path": "/kontak/",
+   "views": 9,
+   "users": 4
+  },
+  {
+   "path": "/xpeng-site/",
+   "views": 9,
+   "users": 1
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 142
+   "v": 123
   },
   {
    "k": "Referral",
-   "v": 63
+   "v": 59
   },
   {
    "k": "Direct",
-   "v": 60
+   "v": 54
   },
   {
    "k": "Organic Social",
-   "v": 60
+   "v": 54
   },
   {
    "k": "Organic Search",
-   "v": 49
+   "v": 47
   },
   {
    "k": "AI Assistant",
@@ -274,11 +268,11 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 256
+   "v": 231
   },
   {
    "k": "desktop",
-   "v": 112
+   "v": 100
   },
   {
    "k": "tablet",
@@ -288,11 +282,11 @@
  "cities": [
   {
    "k": "Jakarta",
-   "v": 119
+   "v": 102
   },
   {
    "k": "Boardman",
-   "v": 19
+   "v": 18
   },
   {
    "k": "Lulea",
@@ -312,15 +306,15 @@
   },
   {
    "k": "Depok",
-   "v": 8
+   "v": 7
   },
   {
-   "k": "Surabaya",
-   "v": 7
+   "k": "Bandung",
+   "v": 5
   }
  ],
  "leads": {
-  "klik_whatsapp": 33,
+  "klik_whatsapp": 30,
   "kirim_form_test_drive": 2,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,
