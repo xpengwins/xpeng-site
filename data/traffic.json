@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T22:08:18.531Z",
+ "generated": "2026-12-05T11:03:25.703Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 2,
+  "sessions": 2,
+  "views": 2,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 3,
@@ -14,16 +14,16 @@
   "newUsers": 3
  },
  "last7": {
-  "users": 9,
-  "sessions": 10,
-  "views": 11,
-  "newUsers": 8
+  "users": 11,
+  "sessions": 12,
+  "views": 13,
+  "newUsers": 9
  },
  "last30": {
-  "users": 236,
-  "sessions": 339,
-  "views": 581,
-  "newUsers": 233
+  "users": 237,
+  "sessions": 340,
+  "views": 583,
+  "newUsers": 234
  },
  "prev30": {
   "users": 987,
@@ -181,12 +181,18 @@
    "users": 3,
    "sessions": 3,
    "views": 3
+  },
+  {
+   "date": "2026-12-05",
+   "users": 2,
+   "sessions": 2,
+   "views": 2
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 170,
+   "views": 171,
    "users": 57
   },
   {
@@ -242,11 +248,11 @@
   },
   {
    "k": "Referral",
-   "v": 59
+   "v": 60
   },
   {
    "k": "Direct",
-   "v": 54
+   "v": 55
   },
   {
    "k": "Organic Social",
@@ -257,18 +263,18 @@
    "v": 47
   },
   {
-   "k": "AI Assistant",
-   "v": 1
+   "k": "Unassigned",
+   "v": 3
   },
   {
-   "k": "Unassigned",
+   "k": "AI Assistant",
    "v": 1
   }
  ],
  "devices": [
   {
    "k": "mobile",
-   "v": 231
+   "v": 232
   },
   {
    "k": "desktop",
@@ -309,8 +315,8 @@
    "v": 7
   },
   {
-   "k": "Bandung",
-   "v": 5
+   "k": "(not set)",
+   "v": 6
   }
  ],
  "leads": {
