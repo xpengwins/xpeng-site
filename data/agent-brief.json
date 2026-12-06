@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:45:45.066Z",
+ "generated": "2026-12-06T22:02:55.600Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -200,8 +200,7 @@
    "error": 0,
    "lambat": 0,
    "masalah": [
-    "🔴 /: skor 73, LCP 6.1 dtk, TBT 214 ms",
-    "🔴 /model/xpeng-g6/: LCP 5.2 dtk"
+    "🔴 /: skor 77, LCP 6.5 dtk"
    ]
   },
   "sosmed": [],
@@ -218,30 +217,50 @@
  },
  "E_riset_tren": [
   {
-   "topik": "Toyota Hadirkan Promo Akhir Tahun dan Test Drive di GAW 2026!",
+   "topik": "Mobil Terbang Xpeng Bidik Pasar Indonesia, Operasi Komersial Ditargetkan Mulai 2028",
    "jenis": "berita",
-   "skor": 80,
-   "alasan": "42 media membahas dalam 14 hari, terbaru hari ini",
+   "skor": 95,
+   "alasan": "6 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Pengunjung GAW 2026 Puji Kenyamanan Mobil Listrik Changan",
+   "topik": "Mobil terbang jadi nyata berkat Xpeng Aridge",
    "jenis": "berita",
-   "skor": 80,
-   "alasan": "9 media membahas dalam 14 hari, terbaru 1 hari lalu",
+   "skor": 95,
+   "alasan": "11 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Kia Carens EV dan Hyundai Neira EV Tawarkan Cicilan Lebih Rendah",
+   "topik": "Penghapusan Insentif Kendaraan Listrik Berisiko Tekan Adopsi hingga 22,6 Persen",
+   "jenis": "berita",
+   "skor": 80,
+   "alasan": "15 media membahas dalam 14 hari, terbaru hari ini",
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ]
+  },
+  {
+   "topik": "Daftar Mobil Listrik 200 Jutaan Desember 2026, Ini Pilihannya",
    "jenis": "berita",
    "skor": 80,
    "alasan": "12 media membahas dalam 14 hari, terbaru hari ini",
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ]
+  },
+  {
+   "topik": "Kok Bisa SUV Listrik Honda Cuma Dijual Rp 217 Jutaan?",
+   "jenis": "berita",
+   "skor": 80,
+   "alasan": "9 media membahas dalam 14 hari, terbaru 2 hari lalu",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Ada unsur harga/angka: pakai pricelist atau sumber resmi, jangan angka dari berita.",
@@ -249,50 +268,30 @@
    ]
   },
   {
-   "topik": "BYD Luncurkan Titan 7 DM dengan Teknologi Hybrid Dual Mode",
+   "topik": "Pustral UGM Usulkan Pajak Mobil Listrik Bertahap Mulai 2029 hingga 50 Persen",
    "jenis": "berita",
    "skor": 80,
-   "alasan": "17 media membahas dalam 14 hari, terbaru hari ini",
+   "alasan": "12 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Mobil Listrik Nasional Wajib Pakai Baterai Nikel",
+   "topik": "Kendaraan Listrik Jadi Tren Masa Depan, Seberapa Siap Indonesia Menghadapinya?",
    "jenis": "berita",
-   "skor": 73,
-   "alasan": "8 media membahas dalam 14 hari, terbaru 3 hari lalu",
+   "skor": 80,
+   "alasan": "15 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Mobil Listrik BYD Diklaim Aman Pakai Flash Charging Tiap Hari",
+   "topik": "Banyak Mobil Baru BYD di 2027, Semuanya Buatan Pabrik Subang",
    "jenis": "berita",
-   "skor": 73,
-   "alasan": "9 media membahas dalam 14 hari, terbaru 3 hari lalu",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
-  },
-  {
-   "topik": "Ada Sinyal Kuat BYD Atto 1 Facelift Masuk Indonesia, Nama Sudah Terdaftar dan Beredar Sketsa Desain Baru",
-   "jenis": "berita",
-   "skor": 73,
-   "alasan": "10 media membahas dalam 14 hari, terbaru 3 hari lalu",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
-  },
-  {
-   "topik": "PLN Sediakan Lima Ribu Lebih SPKLU Selama Musim Nataru 2026",
-   "jenis": "berita",
-   "skor": 73,
-   "alasan": "6 media membahas dalam 14 hari, terbaru 6 hari lalu",
+   "skor": 80,
+   "alasan": "15 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."

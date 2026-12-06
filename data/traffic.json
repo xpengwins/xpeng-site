@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-06T10:45:25.682Z",
+ "generated": "2026-12-06T22:02:11.118Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 1,
-  "views": 2,
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
   "newUsers": 0
  },
  "yesterday": {
   "users": 2,
   "sessions": 2,
-  "views": 2,
+  "views": 3,
   "newUsers": 1
  },
  "last7": {
-  "users": 10,
-  "sessions": 11,
-  "views": 13,
-  "newUsers": 7
+  "users": 11,
+  "sessions": 12,
+  "views": 14,
+  "newUsers": 8
  },
  "last30": {
-  "users": 197,
-  "sessions": 293,
-  "views": 511,
-  "newUsers": 194
+  "users": 165,
+  "sessions": 253,
+  "views": 461,
+  "newUsers": 162
  },
  "prev30": {
-  "users": 1027,
-  "sessions": 1177,
-  "views": 1939,
-  "newUsers": 1048
+  "users": 1060,
+  "sessions": 1218,
+  "views": 1990,
+  "newUsers": 1081
  },
  "daily": [
-  {
-   "date": "2026-11-07",
-   "users": 35,
-   "sessions": 41,
-   "views": 51
-  },
   {
    "date": "2026-11-08",
    "users": 36,
@@ -184,51 +178,46 @@
   },
   {
    "date": "2026-12-06",
-   "users": 1,
-   "sessions": 1,
-   "views": 2
+   "users": 2,
+   "sessions": 2,
+   "views": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 153,
-   "users": 48
+   "views": 142,
+   "users": 42
   },
   {
    "path": "/model/xpeng-x9/",
-   "views": 55,
-   "users": 36
+   "views": 46,
+   "users": 28
   },
   {
    "path": "/pricelist/",
-   "views": 50,
-   "users": 38
+   "views": 42,
+   "users": 31
   },
   {
    "path": "/model/",
-   "views": 43,
-   "users": 12
+   "views": 41,
+   "users": 11
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 43,
-   "users": 27
+   "views": 38,
+   "users": 23
   },
   {
    "path": "/artikel/",
-   "views": 11,
-   "users": 10
+   "views": 10,
+   "users": 9
   },
   {
    "path": "/en/",
    "views": 9,
    "users": 2
-  },
-  {
-   "path": "/kontak/",
-   "views": 9,
-   "users": 4
   },
   {
    "path": "/xpeng-site/",
@@ -239,20 +228,25 @@
    "path": "/artikel/roda-belakang-berbelok-xpeng-g9l/",
    "views": 8,
    "users": 8
+  },
+  {
+   "path": "/kontak/",
+   "views": 8,
+   "users": 3
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 100
-  },
-  {
-   "k": "Referral",
-   "v": 53
+   "v": 72
   },
   {
    "k": "Direct",
-   "v": 49
+   "v": 48
+  },
+  {
+   "k": "Referral",
+   "v": 48
   },
   {
    "k": "Organic Search",
@@ -260,35 +254,31 @@
   },
   {
    "k": "Organic Social",
-   "v": 44
+   "v": 39
   },
   {
    "k": "Unassigned",
    "v": 2
-  },
-  {
-   "k": "AI Assistant",
-   "v": 1
   }
  ],
  "devices": [
   {
    "k": "mobile",
-   "v": 192
+   "v": 164
   },
   {
    "k": "desktop",
-   "v": 93
+   "v": 84
   },
   {
    "k": "tablet",
-   "v": 11
+   "v": 8
   }
  ],
  "cities": [
   {
    "k": "Jakarta",
-   "v": 87
+   "v": 72
   },
   {
    "k": "Boardman",
@@ -296,27 +286,27 @@
   },
   {
    "k": "Lulea",
-   "v": 10
+   "v": 9
   },
   {
    "k": "Tangerang",
-   "v": 8
+   "v": 7
   },
   {
    "k": "Depok",
-   "v": 7
+   "v": 6
   },
   {
    "k": "Palembang",
    "v": 6
   },
   {
-   "k": "Prineville",
-   "v": 6
+   "k": "Bekasi Regency",
+   "v": 5
   },
   {
    "k": "(not set)",
-   "v": 5
+   "v": 4
   }
  ],
  "leads": {
