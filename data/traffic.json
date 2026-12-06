@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05T22:00:08.783Z",
+ "generated": "2026-12-06T10:45:25.682Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
+  "users": 1,
+  "sessions": 1,
+  "views": 2,
   "newUsers": 0
  },
  "yesterday": {
@@ -14,15 +14,15 @@
   "newUsers": 1
  },
  "last7": {
-  "users": 9,
-  "sessions": 10,
-  "views": 11,
+  "users": 10,
+  "sessions": 11,
+  "views": 13,
   "newUsers": 7
  },
  "last30": {
   "users": 197,
-  "sessions": 291,
-  "views": 509,
+  "sessions": 293,
+  "views": 511,
   "newUsers": 194
  },
  "prev30": {
@@ -181,12 +181,18 @@
    "users": 2,
    "sessions": 2,
    "views": 2
+  },
+  {
+   "date": "2026-12-06",
+   "users": 1,
+   "sessions": 1,
+   "views": 2
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 152,
+   "views": 153,
    "users": 48
   },
   {
@@ -211,7 +217,7 @@
   },
   {
    "path": "/artikel/",
-   "views": 10,
+   "views": 11,
    "users": 10
   },
   {
@@ -250,7 +256,7 @@
   },
   {
    "k": "Organic Search",
-   "v": 44
+   "v": 45
   },
   {
    "k": "Organic Social",
@@ -258,7 +264,7 @@
   },
   {
    "k": "Unassigned",
-   "v": 3
+   "v": 2
   },
   {
    "k": "AI Assistant",
@@ -272,7 +278,7 @@
   },
   {
    "k": "desktop",
-   "v": 91
+   "v": 93
   },
   {
    "k": "tablet",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T22:00:13.240Z",
+ "generated": "2026-12-06T10:45:37.764Z",
  "platforms": {
   "facebook": {
    "posted48h": 0,
@@ -14,24 +14,24 @@
    "account": {
     "name": "@xpengwins",
     "followers": 7,
-    "media": 79
+    "media": 80
    },
    "posts": 15,
    "avgEngRecent": 0,
    "avgEngBefore": 0,
    "avgReachRecent": null,
-   "last": "2026-12-05T01:34:56+0000",
+   "last": "2026-12-06T07:00:01+0000",
    "top": [
+    {
+     "url": "https://www.instagram.com/reel/DgmRAeOtGPh/",
+     "eng": 0
+    },
     {
      "url": "https://www.instagram.com/p/DgjHHqcEmNc/",
      "eng": 0
     },
     {
      "url": "https://www.instagram.com/reel/DgegnDCNbBM/",
-     "eng": 0
-    },
-    {
-     "url": "https://www.instagram.com/p/DgT8bt9SOUF/",
      "eng": 0
     }
    ],
@@ -53,8 +53,8 @@
    "posts": 15,
    "avgEngRecent": 1,
    "avgEngBefore": 0,
-   "avgReachRecent": 13,
-   "last": "2026-12-05T06:26:13+0000",
+   "avgReachRecent": 11,
+   "last": "2026-12-06T06:36:55+0000",
    "top": [
     {
      "url": "https://www.threads.com/@xpengwins/post/Dgb2Nw_Eg-8",
@@ -65,7 +65,7 @@
      "eng": 1
     },
     {
-     "url": "https://www.threads.com/@xpengwins/post/DgjHI8rkknA",
+     "url": "https://www.threads.com/@xpengwins/post/DgmOeQBkgJc",
      "eng": 0
     }
    ],
