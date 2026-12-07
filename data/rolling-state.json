@@ -1,21 +1,21 @@
 {
- "minggu": 47,
- "video": "assets/video/227816.mp4",
+ "minggu": 48,
+ "video": "assets/video/xpeng-x9-intelligence-0617-v2.mp4",
  "galeri": {
   "xpeng-x9": [
-   "x9-black-depan.webp",
-   "x9-grey-depan.webp",
-   "x9-silver-depan.webp",
    "x9-white-depan.webp",
-   "x9-white-belakang.webp"
+   "x9-white-belakang.webp",
+   "x9-white-dashboard.webp",
+   "x9-white-kursi-2.webp",
+   "x9-white-kursi-3.webp"
   ],
   "xpeng-g6": [
-   "g6-grey-showroom.webp",
-   "g6-grey-front.webp",
-   "g6-grey-detail.webp",
    "g6-black-depan.webp",
-   "g6-black-belakang.webp"
+   "g6-black-belakang.webp",
+   "g6-black-samping.webp",
+   "g6-black-front.webp",
+   "g6-silver-jalan.webp"
   ]
  },
- "at": "2026-11-30T03:32:59.211Z"
+ "at": "2026-12-07T03:36:44.597Z"
 }
