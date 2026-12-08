@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:57:19.044Z",
+ "generated": "2026-12-08T03:43:55.877Z",
  "property": "560653996",
  "today": {
   "users": 0,
@@ -8,36 +8,30 @@
   "newUsers": 0
  },
  "yesterday": {
-  "users": 2,
-  "sessions": 2,
-  "views": 3,
+  "users": 1,
+  "sessions": 1,
+  "views": 1,
   "newUsers": 1
  },
  "last7": {
   "users": 11,
   "sessions": 12,
-  "views": 14,
-  "newUsers": 8
+  "views": 13,
+  "newUsers": 9
  },
  "last30": {
-  "users": 165,
-  "sessions": 253,
-  "views": 461,
-  "newUsers": 162
+  "users": 131,
+  "sessions": 210,
+  "views": 374,
+  "newUsers": 128
  },
  "prev30": {
-  "users": 1060,
-  "sessions": 1218,
-  "views": 1990,
-  "newUsers": 1081
+  "users": 1095,
+  "sessions": 1261,
+  "views": 2078,
+  "newUsers": 1116
  },
  "daily": [
-  {
-   "date": "2026-11-08",
-   "users": 36,
-   "sessions": 44,
-   "views": 88
-  },
   {
    "date": "2026-11-09",
    "users": 36,
@@ -181,38 +175,39 @@
    "users": 2,
    "sessions": 2,
    "views": 3
+  },
+  {
+   "date": "2026-12-07",
+   "users": 1,
+   "sessions": 1,
+   "views": 1
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 142,
-   "users": 42
-  },
-  {
-   "path": "/model/xpeng-x9/",
-   "views": 46,
-   "users": 28
-  },
-  {
-   "path": "/pricelist/",
-   "views": 42,
-   "users": 31
+   "views": 122,
+   "users": 35
   },
   {
    "path": "/model/",
-   "views": 41,
-   "users": 11
+   "views": 38,
+   "users": 9
+  },
+  {
+   "path": "/pricelist/",
+   "views": 34,
+   "users": 24
+  },
+  {
+   "path": "/model/xpeng-x9/",
+   "views": 33,
+   "users": 22
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 38,
-   "users": 23
-  },
-  {
-   "path": "/artikel/",
-   "views": 10,
-   "users": 9
+   "views": 32,
+   "users": 19
   },
   {
    "path": "/en/",
@@ -225,36 +220,41 @@
    "users": 1
   },
   {
+   "path": "/artikel/",
+   "views": 8,
+   "users": 7
+  },
+  {
    "path": "/artikel/roda-belakang-berbelok-xpeng-g9l/",
    "views": 8,
    "users": 8
   },
   {
-   "path": "/kontak/",
-   "views": 8,
-   "users": 3
+   "path": "/artikel/layar-hiburan-belakang-xpeng-g9l/",
+   "views": 7,
+   "users": 7
   }
  ],
  "channels": [
   {
    "k": "Paid Search",
-   "v": 72
-  },
-  {
-   "k": "Direct",
-   "v": 48
+   "v": 58
   },
   {
    "k": "Referral",
-   "v": 48
+   "v": 43
   },
   {
    "k": "Organic Search",
-   "v": 45
+   "v": 39
+  },
+  {
+   "k": "Direct",
+   "v": 37
   },
   {
    "k": "Organic Social",
-   "v": 39
+   "v": 32
   },
   {
    "k": "Unassigned",
@@ -264,29 +264,29 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 164
+   "v": 133
   },
   {
    "k": "desktop",
-   "v": 84
+   "v": 74
   },
   {
    "k": "tablet",
-   "v": 8
+   "v": 6
   }
  ],
  "cities": [
   {
    "k": "Jakarta",
-   "v": 72
+   "v": 60
   },
   {
    "k": "Boardman",
-   "v": 15
+   "v": 13
   },
   {
    "k": "Lulea",
-   "v": 9
+   "v": 7
   },
   {
    "k": "Tangerang",
@@ -294,23 +294,23 @@
   },
   {
    "k": "Depok",
-   "v": 6
-  },
-  {
-   "k": "Palembang",
-   "v": 6
-  },
-  {
-   "k": "Bekasi Regency",
    "v": 5
   },
   {
-   "k": "(not set)",
+   "k": "Bekasi Regency",
+   "v": 4
+  },
+  {
+   "k": "Dublin",
+   "v": 4
+  },
+  {
+   "k": "Palembang",
    "v": 4
   }
  ],
  "leads": {
-  "klik_whatsapp": 28,
+  "klik_whatsapp": 23,
   "kirim_form_test_drive": 2,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:57:28.954Z",
+ "generated": "2026-12-08T03:44:07.674Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -200,9 +200,7 @@
    "error": 0,
    "lambat": 0,
    "masalah": [
-    "🔴 /: skor 75, LCP 6.9 dtk",
-    "🔴 /artikel/apa-itu-xpeng-g9l/: LCP 4.4 dtk",
-    "📉 /artikel/apa-itu-xpeng-g9l/ turun 100 → 82 sejak pengecekan sebelumnya (melambat)"
+    "🟠 /: LCP 2.8 dtk"
    ]
   },
   "sosmed": [],
