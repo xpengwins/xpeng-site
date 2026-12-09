@@ -1,63 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-11-09",
-   "at": "2026-11-09T15:26:34.949Z",
-   "urls": 61,
-   "errors": 0,
-   "slow": 0,
-   "avgMs": 72,
-   "pages": {
-    "/": {
-     "score": 71,
-     "lcp": 6418,
-     "cls": 0,
-     "tbt": 210,
-     "field": null
-    },
-    "/model/xpeng-x9/": {
-     "score": 99,
-     "lcp": 1979,
-     "cls": 0,
-     "tbt": 16,
-     "field": null
-    },
-    "/model/xpeng-g6/": {
-     "score": 79,
-     "lcp": 5209,
-     "cls": 0,
-     "tbt": 104,
-     "field": null
-    },
-    "/pricelist/": {
-     "score": 100,
-     "lcp": 1516,
-     "cls": 0,
-     "tbt": 55,
-     "field": null
-    },
-    "/kontak/": {
-     "score": 100,
-     "lcp": 905,
-     "cls": 0,
-     "tbt": 60,
-     "field": null
-    },
-    "/artikel/kursi-zero-gravity-xpeng-g9l/": {
-     "score": 99,
-     "lcp": 905,
-     "cls": 0.081,
-     "tbt": 63,
-     "field": null
-    }
-   },
-   "issues": [
-    "perf:/",
-    "perf:/model/xpeng-g6/",
-    "drop:/model/xpeng-g6/"
-   ]
-  },
-  {
    "date": "2026-11-10",
    "at": "2026-11-10T15:17:04.047Z",
    "urls": 63,
@@ -2397,71 +2340,116 @@
    "issues": [
     "perf:/"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "at": "2026-12-09T00:55:13.296Z",
+   "urls": 82,
+   "errors": 0,
+   "slow": 0,
+   "avgMs": 45,
+   "pages": {
+    "/": {
+     "score": 99,
+     "lcp": 2253,
+     "cls": 0,
+     "tbt": 31,
+     "field": null
+    },
+    "/model/xpeng-x9/": {
+     "score": 97,
+     "lcp": 1508,
+     "cls": 0,
+     "tbt": 198,
+     "field": null
+    },
+    "/model/xpeng-g6/": {
+     "score": 100,
+     "lcp": 1377,
+     "cls": 0,
+     "tbt": 44,
+     "field": null
+    },
+    "/pricelist/": {
+     "score": 100,
+     "lcp": 905,
+     "cls": 0,
+     "tbt": 26,
+     "field": null
+    },
+    "/kontak/": {
+     "score": 100,
+     "lcp": 905,
+     "cls": 0,
+     "tbt": 16,
+     "field": null
+    },
+    "/artikel/apa-itu-xpeng-g9l/": {
+     "score": 99,
+     "lcp": 1512,
+     "cls": 0,
+     "tbt": 116,
+     "field": null
+    }
+   },
+   "issues": []
   }
  ],
- "generated": "2026-12-08T03:43:51.231Z",
+ "generated": "2026-12-09T00:55:13.296Z",
  "latest": {
-  "date": "2026-12-08",
-  "at": "2026-12-08T03:43:51.231Z",
+  "date": "2026-12-09",
+  "at": "2026-12-09T00:55:13.296Z",
   "urls": 82,
   "errors": 0,
   "slow": 0,
-  "avgMs": 78,
+  "avgMs": 45,
   "pages": {
    "/": {
-    "score": 95,
-    "lcp": 2792,
+    "score": 99,
+    "lcp": 2253,
     "cls": 0,
-    "tbt": 99,
+    "tbt": 31,
     "field": null
    },
    "/model/xpeng-x9/": {
-    "score": 100,
-    "lcp": 1741,
+    "score": 97,
+    "lcp": 1508,
     "cls": 0,
-    "tbt": 20,
+    "tbt": 198,
     "field": null
    },
    "/model/xpeng-g6/": {
     "score": 100,
-    "lcp": 1671,
+    "lcp": 1377,
     "cls": 0,
-    "tbt": 43,
+    "tbt": 44,
     "field": null
    },
    "/pricelist/": {
     "score": 100,
-    "lcp": 908,
+    "lcp": 905,
     "cls": 0,
-    "tbt": 42,
+    "tbt": 26,
     "field": null
    },
    "/kontak/": {
     "score": 100,
     "lcp": 905,
     "cls": 0,
-    "tbt": 28,
+    "tbt": 16,
     "field": null
    },
    "/artikel/apa-itu-xpeng-g9l/": {
-    "score": 100,
-    "lcp": 1584,
-    "cls": 0.035,
-    "tbt": 42,
+    "score": 99,
+    "lcp": 1512,
+    "cls": 0,
+    "tbt": 116,
     "field": null
    }
   },
-  "issues": [
-   "perf:/"
-  ],
-  "issueText": [
-   "🟠 /: LCP 2.8 dtk"
-  ]
+  "issues": [],
+  "issueText": []
  },
- "alertKeys": [
-  "perf:/",
-  "perf:/artikel/apa-itu-xpeng-g9l/",
-  "drop:/artikel/apa-itu-xpeng-g9l/"
- ],
- "alertSig": "drop:/artikel/apa-itu-xpeng-g9l/|perf:/|perf:/artikel/apa-itu-xpeng-g9l/"
+ "alertKeys": [],
+ "alertSig": ""
 }

@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-08T03:43:55.877Z",
+ "generated": "2026-12-09T00:55:15.357Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 2,
+  "sessions": 2,
+  "views": 2,
+  "newUsers": 2
  },
  "yesterday": {
-  "users": 1,
-  "sessions": 1,
-  "views": 1,
-  "newUsers": 1
+  "users": 8,
+  "sessions": 8,
+  "views": 8,
+  "newUsers": 8
  },
  "last7": {
-  "users": 11,
-  "sessions": 12,
-  "views": 13,
-  "newUsers": 9
+  "users": 19,
+  "sessions": 20,
+  "views": 21,
+  "newUsers": 17
  },
  "last30": {
-  "users": 131,
-  "sessions": 210,
-  "views": 374,
-  "newUsers": 128
+  "users": 106,
+  "sessions": 176,
+  "views": 316,
+  "newUsers": 103
  },
  "prev30": {
-  "users": 1095,
-  "sessions": 1261,
-  "views": 2078,
-  "newUsers": 1116
+  "users": 1130,
+  "sessions": 1305,
+  "views": 2146,
+  "newUsers": 1151
  },
  "daily": [
-  {
-   "date": "2026-11-09",
-   "users": 36,
-   "sessions": 44,
-   "views": 68
-  },
   {
    "date": "2026-11-10",
    "users": 38,
@@ -181,13 +175,25 @@
    "users": 1,
    "sessions": 1,
    "views": 1
+  },
+  {
+   "date": "2026-12-08",
+   "users": 8,
+   "sessions": 8,
+   "views": 8
+  },
+  {
+   "date": "2026-12-09",
+   "users": 2,
+   "sessions": 2,
+   "views": 2
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 122,
-   "users": 35
+   "views": 105,
+   "users": 26
   },
   {
    "path": "/model/",
@@ -196,23 +202,23 @@
   },
   {
    "path": "/pricelist/",
-   "views": 34,
-   "users": 24
-  },
-  {
-   "path": "/model/xpeng-x9/",
-   "views": 33,
-   "users": 22
+   "views": 27,
+   "users": 18
   },
   {
    "path": "/model/xpeng-g6/",
-   "views": 32,
-   "users": 19
+   "views": 25,
+   "users": 15
+  },
+  {
+   "path": "/model/xpeng-x9/",
+   "views": 23,
+   "users": 15
   },
   {
    "path": "/en/",
-   "views": 9,
-   "users": 2
+   "views": 10,
+   "users": 3
   },
   {
    "path": "/xpeng-site/",
@@ -220,80 +226,76 @@
    "users": 1
   },
   {
-   "path": "/artikel/",
-   "views": 8,
-   "users": 7
-  },
-  {
    "path": "/artikel/roda-belakang-berbelok-xpeng-g9l/",
    "views": 8,
    "users": 8
   },
   {
-   "path": "/artikel/layar-hiburan-belakang-xpeng-g9l/",
+   "path": "/kontak/",
    "views": 7,
-   "users": 7
+   "users": 2
+  },
+  {
+   "path": "/model/xpeng-g9l/",
+   "views": 7,
+   "users": 2
   }
  ],
  "channels": [
   {
+   "k": "Direct",
+   "v": 44
+  },
+  {
    "k": "Paid Search",
-   "v": 58
-  },
-  {
-   "k": "Referral",
-   "v": 43
-  },
-  {
-   "k": "Organic Search",
    "v": 39
   },
   {
-   "k": "Direct",
-   "v": 37
+   "k": "Referral",
+   "v": 38
+  },
+  {
+   "k": "Organic Search",
+   "v": 33
   },
   {
    "k": "Organic Social",
-   "v": 32
-  },
-  {
-   "k": "Unassigned",
-   "v": 1
+   "v": 22
   }
  ],
  "devices": [
   {
    "k": "mobile",
-   "v": 133
+   "v": 107
   },
   {
    "k": "desktop",
-   "v": 74
+   "v": 68
   },
   {
    "k": "tablet",
-   "v": 6
+   "v": 4
   }
  ],
  "cities": [
   {
    "k": "Jakarta",
-   "v": 60
+   "v": 43
   },
   {
    "k": "Boardman",
-   "v": 13
-  },
-  {
-   "k": "Lulea",
-   "v": 7
-  },
-  {
-   "k": "Tangerang",
-   "v": 7
+   "v": 9
   },
   {
    "k": "Depok",
+   "v": 5
+  },
+  {
+   "k": "Lulea",
+   "v": 5
+  },
+  {
+   "k": "Tangerang",
    "v": 5
   },
   {
@@ -301,16 +303,16 @@
    "v": 4
   },
   {
-   "k": "Dublin",
+   "k": "Palembang",
    "v": 4
   },
   {
-   "k": "Palembang",
-   "v": 4
+   "k": "(not set)",
+   "v": 3
   }
  ],
  "leads": {
-  "klik_whatsapp": 23,
+  "klik_whatsapp": 17,
   "kirim_form_test_drive": 2,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,
