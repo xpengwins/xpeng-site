@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:19:17.205Z",
+ "generated": "2026-12-10T17:10:18.353Z",
  "platforms": {
   "facebook": {
    "posted48h": 0,
@@ -18,20 +18,20 @@
    },
    "posts": 15,
    "avgEngRecent": 0,
-   "avgEngBefore": 0,
+   "avgEngBefore": 0.2,
    "avgReachRecent": null,
    "last": "2026-12-08T12:30:22+0000",
    "top": [
+    {
+     "url": "https://www.instagram.com/p/DgHL96sSL8z/",
+     "eng": 1
+    },
     {
      "url": "https://www.instagram.com/p/DgsAgZgh_E7/",
      "eng": 0
     },
     {
      "url": "https://www.instagram.com/reel/DgmRAeOtGPh/",
-     "eng": 0
-    },
-    {
-     "url": "https://www.instagram.com/p/DgjHHqcEmNc/",
      "eng": 0
     }
    ],
