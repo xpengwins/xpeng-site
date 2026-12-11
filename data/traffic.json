@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:10:14.648Z",
+ "generated": "2026-12-11T18:34:16.473Z",
  "property": "560653996",
  "today": {
   "users": 0,
@@ -8,36 +8,30 @@
   "newUsers": 0
  },
  "yesterday": {
-  "users": 2,
-  "sessions": 4,
+  "users": 3,
+  "sessions": 3,
   "views": 3,
-  "newUsers": 2
+  "newUsers": 3
  },
  "last7": {
-  "users": 20,
-  "sessions": 22,
-  "views": 22,
-  "newUsers": 18
+  "users": 21,
+  "sessions": 23,
+  "views": 23,
+  "newUsers": 20
  },
  "last30": {
   "users": 49,
-  "sessions": 92,
-  "views": 132,
-  "newUsers": 45
+  "sessions": 88,
+  "views": 117,
+  "newUsers": 46
  },
  "prev30": {
-  "users": 1193,
-  "sessions": 1397,
-  "views": 2336,
-  "newUsers": 1214
+  "users": 1195,
+  "sessions": 1404,
+  "views": 2354,
+  "newUsers": 1216
  },
  "daily": [
-  {
-   "date": "2026-11-12",
-   "users": 5,
-   "sessions": 7,
-   "views": 18
-  },
   {
    "date": "2026-11-13",
    "users": 1,
@@ -181,17 +175,23 @@
    "users": 2,
    "sessions": 4,
    "views": 3
+  },
+  {
+   "date": "2026-12-11",
+   "users": 3,
+   "sessions": 3,
+   "views": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 54,
-   "users": 14
+   "views": 42,
+   "users": 12
   },
   {
    "path": "/model/",
-   "views": 15,
+   "views": 13,
    "users": 5
   },
   {
@@ -206,13 +206,8 @@
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
-   "views": 5,
-   "users": 4
-  },
-  {
-   "path": "/kontak/",
-   "views": 5,
-   "users": 2
+   "views": 6,
+   "users": 5
   },
   {
    "path": "/en/",
@@ -230,6 +225,11 @@
    "users": 3
   },
   {
+   "path": "/en/model/xpeng-g9l/",
+   "views": 3,
+   "users": 3
+  },
+  {
    "path": "/en/model/xpeng-x9/",
    "views": 3,
    "users": 3
@@ -238,25 +238,25 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 40
+   "v": 39
   },
   {
    "k": "Organic Search",
-   "v": 26
+   "v": 27
   },
   {
    "k": "Referral",
-   "v": 23
+   "v": 20
   },
   {
    "k": "Paid Search",
-   "v": 3
+   "v": 2
   }
  ],
  "devices": [
   {
    "k": "mobile",
-   "v": 54
+   "v": 50
   },
   {
    "k": "desktop",
@@ -273,19 +273,15 @@
    "v": 17
   },
   {
+   "k": "(not set)",
+   "v": 5
+  },
+  {
    "k": "Tangerang",
    "v": 5
   },
   {
-   "k": "(not set)",
-   "v": 4
-  },
-  {
    "k": "Guangzhou",
-   "v": 3
-  },
-  {
-   "k": "San Jose",
    "v": 3
   },
   {
@@ -297,12 +293,16 @@
    "v": 2
   },
   {
+   "k": "San Jose",
+   "v": 2
+  },
+  {
    "k": "Shenzhen",
    "v": 2
   }
  ],
  "leads": {
-  "klik_whatsapp": 5,
+  "klik_whatsapp": 4,
   "kirim_form_test_drive": 0,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,

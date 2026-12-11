@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:10:28.337Z",
+ "generated": "2026-12-11T18:34:26.743Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -199,7 +199,9 @@
   "kecepatan": {
    "error": 0,
    "lambat": 0,
-   "masalah": []
+   "masalah": [
+    "🟠 /: LCP 2.6 dtk"
+   ]
   },
   "sosmed": [],
   "halaman": {
