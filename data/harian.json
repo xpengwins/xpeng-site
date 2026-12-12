@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-11T07:40:17.706Z",
+ "generated": "2026-12-12T07:45:06.169Z",
  "iklan": {
-  "kemarin": "2026-12-10",
+  "kemarin": "2026-12-11",
   "biaya": 0,
   "klik": 0,
   "tayang": 0,
@@ -22,8 +22,8 @@
   "aksi3": 0
  },
  "peringatan": [
-  "Data iklan terakhir tanggal 2026-11-04, belum sampai kemarin (2026-12-10). Cek jadwal skrip di Google Ads",
-  "Data Search Console tidak diperbarui 24 hari. Cek GSC_KEY dan izin akun layanan"
+  "Data iklan terakhir tanggal 2026-11-04, belum sampai kemarin (2026-12-11). Cek jadwal skrip di Google Ads",
+  "Data Search Console tidak diperbarui 25 hari. Cek GSC_KEY dan izin akun layanan"
  ],
  "aset": {
   "domain": "xpengerajaya.id",
@@ -282,6 +282,13 @@
   },
   {
    "d": "2026-12-10",
+   "biaya": 0,
+   "klik": 0,
+   "aksi": 0,
+   "lead": 0
+  },
+  {
+   "d": "2026-12-11",
    "biaya": 0,
    "klik": 0,
    "aksi": 0,
