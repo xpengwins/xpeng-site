@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:34:16.473Z",
+ "generated": "2026-12-12T17:12:57.671Z",
  "property": "560653996",
  "today": {
   "users": 0,
@@ -11,33 +11,27 @@
   "users": 3,
   "sessions": 3,
   "views": 3,
-  "newUsers": 3
+  "newUsers": 2
  },
  "last7": {
-  "users": 21,
-  "sessions": 23,
+  "users": 22,
+  "sessions": 24,
   "views": 23,
-  "newUsers": 20
+  "newUsers": 21
  },
  "last30": {
-  "users": 49,
+  "users": 51,
   "sessions": 88,
-  "views": 117,
-  "newUsers": 46
+  "views": 113,
+  "newUsers": 47
  },
  "prev30": {
   "users": 1195,
-  "sessions": 1404,
-  "views": 2354,
-  "newUsers": 1216
+  "sessions": 1408,
+  "views": 2361,
+  "newUsers": 1217
  },
  "daily": [
-  {
-   "date": "2026-11-13",
-   "users": 1,
-   "sessions": 3,
-   "views": 7
-  },
   {
    "date": "2026-11-14",
    "users": 1,
@@ -181,17 +175,23 @@
    "users": 3,
    "sessions": 3,
    "views": 3
+  },
+  {
+   "date": "2026-12-12",
+   "users": 3,
+   "sessions": 3,
+   "views": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 42,
+   "views": 38,
    "users": 12
   },
   {
    "path": "/model/",
-   "views": 13,
+   "views": 12,
    "users": 5
   },
   {
@@ -211,8 +211,13 @@
   },
   {
    "path": "/en/",
-   "views": 3,
-   "users": 3
+   "views": 4,
+   "users": 4
+  },
+  {
+   "path": "/en/model/xpeng-g9l/",
+   "views": 4,
+   "users": 4
   },
   {
    "path": "/en/model/",
@@ -225,11 +230,6 @@
    "users": 3
   },
   {
-   "path": "/en/model/xpeng-g9l/",
-   "views": 3,
-   "users": 3
-  },
-  {
    "path": "/en/model/xpeng-x9/",
    "views": 3,
    "users": 3
@@ -238,15 +238,15 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 39
+   "v": 41
   },
   {
    "k": "Organic Search",
-   "v": 27
+   "v": 28
   },
   {
    "k": "Referral",
-   "v": 20
+   "v": 17
   },
   {
    "k": "Paid Search",
@@ -256,11 +256,11 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 50
+   "v": 47
   },
   {
    "k": "desktop",
-   "v": 37
+   "v": 40
   },
   {
    "k": "tablet",
@@ -274,7 +274,7 @@
   },
   {
    "k": "(not set)",
-   "v": 5
+   "v": 6
   },
   {
    "k": "Tangerang",
