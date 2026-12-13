@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-12T17:12:57.671Z",
+ "generated": "2026-12-13T16:30:14.619Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
- },
- "yesterday": {
   "users": 3,
   "sessions": 3,
   "views": 3,
-  "newUsers": 2
+  "newUsers": 3
+ },
+ "yesterday": {
+  "users": 6,
+  "sessions": 6,
+  "views": 6,
+  "newUsers": 5
  },
  "last7": {
-  "users": 22,
-  "sessions": 24,
-  "views": 23,
-  "newUsers": 21
+  "users": 28,
+  "sessions": 30,
+  "views": 29,
+  "newUsers": 27
  },
  "last30": {
-  "users": 51,
-  "sessions": 88,
-  "views": 113,
-  "newUsers": 47
+  "users": 57,
+  "sessions": 94,
+  "views": 119,
+  "newUsers": 53
  },
  "prev30": {
   "users": 1195,
@@ -178,6 +178,12 @@
   },
   {
    "date": "2026-12-12",
+   "users": 6,
+   "sessions": 6,
+   "views": 6
+  },
+  {
+   "date": "2026-12-13",
    "users": 3,
    "sessions": 3,
    "views": 3
@@ -200,14 +206,14 @@
    "users": 1
   },
   {
-   "path": "/model/xpeng-g6/",
-   "views": 7,
-   "users": 2
+   "path": "/artikel/xpeng-g6-pro-vs-awd/",
+   "views": 8,
+   "users": 7
   },
   {
-   "path": "/artikel/xpeng-g6-pro-vs-awd/",
-   "views": 6,
-   "users": 5
+   "path": "/model/xpeng-g6/",
+   "views": 8,
+   "users": 3
   },
   {
    "path": "/en/",
@@ -220,6 +226,11 @@
    "users": 4
   },
   {
+   "path": "/model/xpeng-x9/",
+   "views": 4,
+   "users": 2
+  },
+  {
    "path": "/en/model/",
    "views": 3,
    "users": 3
@@ -228,21 +239,16 @@
    "path": "/en/model/xpeng-g6/",
    "views": 3,
    "users": 3
-  },
-  {
-   "path": "/en/model/xpeng-x9/",
-   "views": 3,
-   "users": 3
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 41
+   "v": 44
   },
   {
    "k": "Organic Search",
-   "v": 28
+   "v": 31
   },
   {
    "k": "Referral",
@@ -256,11 +262,11 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 47
+   "v": 49
   },
   {
    "k": "desktop",
-   "v": 40
+   "v": 44
   },
   {
    "k": "tablet",
@@ -270,7 +276,7 @@
  "cities": [
   {
    "k": "Jakarta",
-   "v": 17
+   "v": 18
   },
   {
    "k": "(not set)",
@@ -285,6 +291,10 @@
    "v": 3
   },
   {
+   "k": "Bekasi Regency",
+   "v": 2
+  },
+  {
    "k": "Boardman",
    "v": 2
   },
@@ -294,10 +304,6 @@
   },
   {
    "k": "San Jose",
-   "v": 2
-  },
-  {
-   "k": "Shenzhen",
    "v": 2
   }
  ],
