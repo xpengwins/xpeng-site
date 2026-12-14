@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T08:31:29.311Z",
+ "at": "2026-12-14T00:47:13.080Z",
  "ready": {
   "facebook": true,
   "instagram": true,
@@ -13,6 +13,6 @@
   "telegram": "@xpengwins_bot"
  },
  "err": {},
- "warnDay": "",
- "threadsLeft": 11
+ "warnDay": "2026-12-14",
+ "threadsLeft": 10
 }
