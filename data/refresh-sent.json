@@ -1,7 +1,7 @@
 {
  "pajak-mobil-listrik-2026": {
-  "at": "2026-11-08T22:54:45.321Z",
-  "skor": 4
+  "at": "2026-12-14T10:02:00.855Z",
+  "skor": 5
  },
  "harga-mobil-listrik-terbaru-2026": {
   "at": "2026-11-08T22:54:46.157Z",
@@ -12,8 +12,8 @@
   "skor": 6
  },
  "xpeng-indonesia-profil-dan-model": {
-  "at": "2026-11-15T22:56:06.633Z",
-  "skor": 3
+  "at": "2026-12-14T10:01:59.289Z",
+  "skor": 6
  },
  "teknologi-xpeng": {
   "at": "2026-11-15T22:56:07.361Z",
@@ -54,5 +54,9 @@
  "simulasi-cicilan-xpeng": {
   "at": "2026-12-07T03:36:53.093Z",
   "skor": 4
+ },
+ "xpeng-g6-vs-hyundai-ioniq-5": {
+  "at": "2026-12-14T10:02:00.074Z",
+  "skor": 5
  }
 }
