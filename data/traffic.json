@@ -1,49 +1,37 @@
 {
- "generated": "2026-12-13T16:30:14.619Z",
+ "generated": "2026-12-14T17:54:10.271Z",
  "property": "560653996",
  "today": {
-  "users": 3,
-  "sessions": 3,
-  "views": 3,
-  "newUsers": 3
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 6,
-  "sessions": 6,
-  "views": 6,
-  "newUsers": 5
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "last7": {
-  "users": 28,
-  "sessions": 30,
-  "views": 29,
-  "newUsers": 27
+  "users": 20,
+  "sessions": 23,
+  "views": 22,
+  "newUsers": 19
  },
  "last30": {
-  "users": 57,
-  "sessions": 94,
-  "views": 119,
-  "newUsers": 53
+  "users": 58,
+  "sessions": 93,
+  "views": 118,
+  "newUsers": 54
  },
  "prev30": {
   "users": 1195,
-  "sessions": 1408,
-  "views": 2361,
+  "sessions": 1411,
+  "views": 2364,
   "newUsers": 1217
  },
  "daily": [
-  {
-   "date": "2026-11-14",
-   "users": 1,
-   "sessions": 2,
-   "views": 2
-  },
-  {
-   "date": "2026-11-15",
-   "users": 0,
-   "sessions": 1,
-   "views": 1
-  },
   {
    "date": "2026-11-16",
    "users": 1,
@@ -184,15 +172,15 @@
   },
   {
    "date": "2026-12-13",
-   "users": 3,
-   "sessions": 3,
-   "views": 3
+   "users": 4,
+   "sessions": 5,
+   "views": 5
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 38,
+   "views": 35,
    "users": 12
   },
   {
@@ -201,14 +189,14 @@
    "users": 5
   },
   {
+   "path": "/artikel/xpeng-g6-pro-vs-awd/",
+   "views": 9,
+   "users": 8
+  },
+  {
    "path": "/xpeng-site/",
    "views": 9,
    "users": 1
-  },
-  {
-   "path": "/artikel/xpeng-g6-pro-vs-awd/",
-   "views": 8,
-   "users": 7
   },
   {
    "path": "/model/xpeng-g6/",
@@ -248,11 +236,11 @@
   },
   {
    "k": "Organic Search",
-   "v": 31
+   "v": 33
   },
   {
    "k": "Referral",
-   "v": 17
+   "v": 14
   },
   {
    "k": "Paid Search",
@@ -262,7 +250,7 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 49
+   "v": 48
   },
   {
    "k": "desktop",
