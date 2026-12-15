@@ -1,5 +1,5 @@
 {
- "counter": 2,
+ "counter": 3,
  "items": [
   {
    "city": "Tangerang",
@@ -221,6 +221,112 @@
     }
    ],
    "seq": 2
+  },
+  {
+   "city": "Tangerang",
+   "intro": "Puji syukur atas hubungan baik yang terjalin. Bersama ini kami dari **XPENG Alam Sutera** (PT Era Dealer Otomotif), selaku Authorized Dealer kendaraan XPENG di Indonesia, dengan bangga mengajukan penawaran khusus kendaraan listrik premium **{mobil}** untuk mendukung mobilitas pimpinan, eksekutif, maupun operasional representatif perusahaan Bapak/Ibu.",
+   "unitNote": "*Semua penawaran harga ini merupakan Stock Unit 2026 ",
+   "sections": [
+    {
+     "id": "unit",
+     "type": "unit",
+     "title": "Penawaran Unit",
+     "show": true,
+     "body": ""
+    },
+    {
+     "id": "free1",
+     "type": "free",
+     "title": "Harga OTR Serang",
+     "show": true,
+     "body": "XPeng X9 Pro+ 2026 OTR Serang **IDR 1.275.000.000,-**\nXPeng X9 Pro+ AWD 2026 OTR Serang **IDR 1.355.000.000,-** (Estimasi)\n\nHarga Special untuk X9 Pro+ di luar AWD Senilai **IDR 20.000.000** lebih dari itu sifatnya pengajuan\n"
+    },
+    {
+     "id": "termasuk",
+     "type": "cols",
+     "title": "Harga Sudah Termasuk",
+     "show": true,
+     "body": "Kaca Film Premium ( Vkool )\nTire tool kit\nFloor Mat\nPlat Sementara 1x (1 Bulan)\nWarranty Battery 8 tahun / 160.000 km\nVehicle Waranty 8 tahun / 160.000 km \nRoadside Assistance 1 Year\nPortable Charger"
+    },
+    {
+     "id": "free2",
+     "type": "free",
+     "title": "Bonus Bonus",
+     "show": true,
+     "body": "- Voucher PPF Senilai Rp 5.000.000,-\n- Voucher Coating Rp 1.000.000,-"
+    },
+    {
+     "id": "unggul",
+     "type": "bullets",
+     "title": "Mengapa XPENG",
+     "show": true,
+     "body": "**Kendaraan listrik (EV) premium** yang mengutamakan kenyamanan kabin bagi penumpang dan eksekutif.\n**Garansi baterai 8 tahun / 160.000 km**, memberikan ketenangan penggunaan jangka panjang.\n**Garansi Kendaraan 8 tahun / 160.000 km**, memberikan ketenangan penggunaan jangka panjang.\n**Garansi Baterai 12v 5 tahun / 100.000 km**, memberikan ketenangan penggunaan jangka panjang.\n**Layanan Roadside Assistance 1 tahun** serta dukungan purna jual dari dealer resmi.\n**Efisiensi biaya operasional** dibandingkan kendaraan konvensional, sekaligus mencerminkan citra perusahaan yang modern dan berwawasan lingkungan."
+    },
+    {
+     "id": "ketentuan",
+     "type": "numbered",
+     "title": "Ketentuan Penawaran",
+     "show": true,
+     "body": "Harga & BBN tidak mengikat.\nBooking Fee sebesar **Rp 20.000.000** untuk XPENG ditransfer ke rekening **BCA 2688811177 a/n PT. ERA DEALER OTOMOTIF.**\nSkema pembayaran, baik tunai maupun pembiayaan, dapat kami diskusikan lebih lanjut sesuai kebutuhan perusahaan.\nPenawaran berlaku selama 14 (empat belas) hari sejak tanggal surat ini dan dapat berubah sewaktu-waktu mengikuti kebijakan prinsipal."
+    },
+    {
+     "id": "dokumen",
+     "type": "bullets",
+     "title": "Dokumen Persyaratan Pengajuan Faktur STNK",
+     "show": true,
+     "body": "Fotocopy **NPWP** (2 lembar + stempel perusahaan di setiap lembarnya)\nFotocopy **NIB berbasis risiko** (2 lembar + stempel di setiap lembarnya)\nSurat kuasa pengajuan STNK yang dicetak di atas kop surat perusahaan, disertai **materai 10.000**, stempel perusahaan dan TTD pemberi kuasa (sebanyak 2 lembar)"
+    },
+    {
+     "id": "alur",
+     "type": "steps",
+     "title": "Alur Pemesanan",
+     "show": true,
+     "body": "Konfirmasi unit & warna\nPembayaran Booking Fee\nPengajuan faktur & STNK\nSerah terima kendaraan"
+    },
+    {
+     "id": "free3",
+     "type": "free",
+     "title": "",
+     "show": true,
+     "body": ""
+    }
+   ],
+   "closing": "Apabila terdapat pertanyaan atau kebutuhan simulasi lebih lanjut, silakan menghubungi **{kontak}** selaku {jabatan} XPENG Alam Sutera Tangerang.",
+   "closing2": "Demikian surat penawaran ini kami sampaikan. Atas perhatian dan kerja sama Bapak/Ibu, kami ucapkan terima kasih.",
+   "sign": {
+    "company": "PT Era Dealer Otomotif – XPENG Alam Sutera",
+    "name": "Edwin Sowita S",
+    "role": "Sales Consultant",
+    "hp": "087810208822",
+    "email": "xpengwins@gmail.com"
+   },
+   "id": "pmxoirk67",
+   "created": "2026-12-15",
+   "perusahaan": "Bpk Chang",
+   "pic": "",
+   "perihal": "Penawaran Kendaraan Xpeng X9 Pro+ Facelift dan AWD 2026",
+   "perihalManual": true,
+   "rows": [
+    {
+     "key": "xpeng-x9|New XPeng X9 Pro+",
+     "mname": "XPeng X9",
+     "type": "New XPeng X9 Pro+",
+     "ext": "Black",
+     "int": "Rose Brown",
+     "harga": "Rp 1.259.000.000",
+     "ket": "SESUAI STOK"
+    },
+    {
+     "key": "manual1797328349239",
+     "mname": "",
+     "type": "New XPeng X9 Pro+ AWD",
+     "ext": "Putih / Hitam / Grey Matte / Silver",
+     "int": "Coffee/ Meteorit Black",
+     "harga": "Rp 1.330.000.000",
+     "ket": "INDENT"
+    }
+   ],
+   "seq": 3
   }
  ],
  "template": null
