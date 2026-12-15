@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:54:13.289Z",
+ "generated": "2026-12-15T22:00:55.445Z",
  "platforms": {
   "facebook": {
    "posted48h": 0,
@@ -13,7 +13,7 @@
    "bursts": 0,
    "account": {
     "name": "@xpengwins",
-    "followers": 10,
+    "followers": 12,
     "media": 81
    },
    "posts": 15,
@@ -73,7 +73,7 @@
   }
  },
  "issues": [
-  "🔑 Token Threads sisa 10 hari, segera perpanjang."
+  "🔑 Token Threads sisa 9 hari, segera perpanjang."
  ],
  "alertKeys": [
   "threads-token-umur"

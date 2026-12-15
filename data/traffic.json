@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:54:10.271Z",
+ "generated": "2026-12-15T22:00:44.987Z",
  "property": "560653996",
  "today": {
   "users": 0,
@@ -8,36 +8,30 @@
   "newUsers": 0
  },
  "yesterday": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 10,
+  "sessions": 11,
+  "views": 11,
+  "newUsers": 10
  },
  "last7": {
-  "users": 20,
-  "sessions": 23,
-  "views": 22,
-  "newUsers": 19
+  "users": 25,
+  "sessions": 29,
+  "views": 28,
+  "newUsers": 24
  },
  "last30": {
-  "users": 58,
-  "sessions": 93,
-  "views": 118,
-  "newUsers": 54
+  "users": 68,
+  "sessions": 99,
+  "views": 126,
+  "newUsers": 64
  },
  "prev30": {
   "users": 1195,
-  "sessions": 1411,
-  "views": 2364,
+  "sessions": 1416,
+  "views": 2367,
   "newUsers": 1217
  },
  "daily": [
-  {
-   "date": "2026-11-16",
-   "users": 1,
-   "sessions": 5,
-   "views": 3
-  },
   {
    "date": "2026-11-19",
    "users": 2,
@@ -175,18 +169,29 @@
    "users": 4,
    "sessions": 5,
    "views": 5
+  },
+  {
+   "date": "2026-12-15",
+   "users": 10,
+   "sessions": 11,
+   "views": 11
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 35,
-   "users": 12
+   "views": 34,
+   "users": 13
   },
   {
    "path": "/model/",
    "views": 12,
    "users": 5
+  },
+  {
+   "path": "/en/model/xpeng-g9l/",
+   "views": 11,
+   "users": 11
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
@@ -204,12 +209,12 @@
    "users": 3
   },
   {
-   "path": "/en/",
-   "views": 4,
-   "users": 4
+   "path": "/en/model/xpeng-g6/",
+   "views": 5,
+   "users": 5
   },
   {
-   "path": "/en/model/xpeng-g9l/",
+   "path": "/en/",
    "views": 4,
    "users": 4
   },
@@ -222,35 +227,30 @@
    "path": "/en/model/",
    "views": 3,
    "users": 3
-  },
-  {
-   "path": "/en/model/xpeng-g6/",
-   "views": 3,
-   "users": 3
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 44
+   "v": 54
   },
   {
    "k": "Organic Search",
-   "v": 33
+   "v": 32
   },
   {
    "k": "Referral",
-   "v": 14
+   "v": 12
   },
   {
    "k": "Paid Search",
-   "v": 2
+   "v": 1
   }
  ],
  "devices": [
   {
    "k": "mobile",
-   "v": 48
+   "v": 54
   },
   {
    "k": "desktop",
@@ -275,23 +275,23 @@
    "v": 5
   },
   {
+   "k": "Chicago",
+   "v": 3
+  },
+  {
+   "k": "Frankfurt am Main",
+   "v": 3
+  },
+  {
    "k": "Guangzhou",
    "v": 3
   },
   {
+   "k": "",
+   "v": 2
+  },
+  {
    "k": "Bekasi Regency",
-   "v": 2
-  },
-  {
-   "k": "Boardman",
-   "v": 2
-  },
-  {
-   "k": "Frankfurt am Main",
-   "v": 2
-  },
-  {
-   "k": "San Jose",
    "v": 2
   }
  ],
