@@ -831,13 +831,23 @@ ${s.type === 'unit' ? '<p class="muted">Tabel diisi otomatis dari mobil yang dip
   }
   function draw() {
     const O = st.cur, tpl = st.mode === 'tpl', y = window.scrollY;
+    if (!tpl) { if (!Array.isArray(O.regions)) O.regions = []; if (!O.netBasis) O.netBasis = 'jkt'; }
+    const C = PN.tblCols(O), CK = 'display:flex;flex-direction:row;gap:8px;align-items:center;color:var(--tx);font-size:.95rem;margin-bottom:6px', CKI = 'width:auto;min-height:0';
     const vars = models.map(m => `<div class="muted" style="margin:10px 0 4px"><b>${E(m.name)}</b></div>` + (m.variants || []).map(vr => { const key = m.slug + '|' + vr.name; return `<label style="display:flex;flex-direction:row;gap:8px;align-items:center;color:var(--tx);font-size:.95rem;margin-bottom:6px"><input type="checkbox" data-var="${E(key)}" style="width:auto;min-height:0" ${O.rows.some(r => r.key === key) ? 'checked' : ''}> ${E(vr.name)} <span class="muted">${vr.price ? PN.rpFmt(vr.price) : ''}</span></label>`; }).join('')).join('');
-    const rows = O.rows.map((r, i) => `<div class="crow"><b>${E(r.type || 'Baris ' + (i + 1))}</b><div class="grid" style="margin-top:8px"><label>Type<input data-r="type" data-i="${i}" value="${E(r.type)}"></label><label>Exterior<input data-r="ext" data-i="${i}" value="${E(r.ext)}"></label><label>Interior<input data-r="int" data-i="${i}" value="${E(r.int)}" placeholder="mis. ROSE BROWN"></label><label>Harga OTR Jakarta<input data-r="harga" data-i="${i}" value="${E(r.harga)}"></label><label>Keterangan<input data-r="ket" data-i="${i}" value="${E(r.ket)}"></label></div><button class="d sm" data-rr="${i}" data-noc>Hapus baris</button></div>`).join('');
+    const rows = O.rows.map((r, i) => `<div class="crow"><b>${E(r.type || 'Baris ' + (i + 1))}</b><div class="grid" style="margin-top:8px"><label>Type<input data-r="type" data-i="${i}" value="${E(r.type)}"></label><label>Exterior<input data-r="ext" data-i="${i}" value="${E(r.ext)}"></label><label>Interior<input data-r="int" data-i="${i}" value="${E(r.int)}" placeholder="mis. ROSE BROWN"></label><label>Harga OTR Jakarta<input data-r="harga" data-i="${i}" value="${E(r.harga)}"></label>${O.regions.map(g => `<label><span data-rgl="${E(g.id)}">Harga OTR ${E(g.nama || 'luar kota')}</span><input data-rg="${E(g.id)}" data-i="${i}" value="${E((r.reg || {})[g.id] || '')}" placeholder="mis. Rp 1.300.000.000"></label>`).join('')}${O.showNet ? `<label>Disc per unit (Rp atau %)<input data-r="disc" data-i="${i}" value="${E(r.disc || '')}" placeholder="mis. 50000000 atau 3%"></label><label>Qty<input data-r="qty" data-i="${i}" inputmode="numeric" value="${E(r.qty || '1')}"></label>` : ''}<label>Keterangan<input data-r="ket" data-i="${i}" value="${E(r.ket)}"></label></div>${O.showNet ? `<div class="muted" data-netp="${i}" style="margin:6px 0">${E(PN.netText(O, r))}</div>` : ''}<button class="d sm" data-rr="${i}" data-noc>Hapus baris</button></div>`).join('');
+    const tblOpt = `<div class="card"><h3>Tabel harga di surat</h3>
+<label style="${CK}"><input type="checkbox" data-of="showTable" style="${CKI}" ${O.showTable !== false ? 'checked' : ''}> Tampilkan tabel harga di surat</label>
+<label style="${CK}"><input type="checkbox" data-of="showJakarta" style="${CKI}" ${O.showJakarta !== false ? 'checked' : ''}> Kolom OTR Jakarta (bawaan)</label>
+<p class="muted" style="margin:10px 0 6px">OTR luar kota / daerah. Boleh lebih dari satu; bisa tampil bersama OTR Jakarta atau sendiri.</p>
+${(O.regions || []).map(g => `<div class="row" style="align-items:flex-end;margin-bottom:6px"><label style="flex:1;margin:0">Nama daerah<input data-rn="${E(g.id)}" value="${E(g.nama)}" placeholder="mis. Medan"></label><button class="d sm" data-rmreg="${E(g.id)}" data-noc>Hapus</button></div>`).join('')}
+<button class="s sm" id="pn_addreg" data-noc style="margin:4px 0 12px">+ Tambah OTR luar kota</button>
+<label style="${CK}"><input type="checkbox" data-of="showNet" style="${CKI}" ${O.showNet ? 'checked' : ''}> Tampilkan Disc, Qty &amp; Harga Net</label>
+${O.showNet ? `<label>Harga Net dihitung dari<select data-nb>${C.opts.map(o => `<option value="${E(o.key)}" data-rgo="${E(o.key)}" ${o.key === C.basis ? 'selected' : ''}>${E(o.label)}</option>`).join('')}</select></label><p class="muted">Harga Net = (harga OTR terpilih − Disc) × Qty. Isi Disc dan Qty di tiap baris tabel di bawah. Disc bisa berupa angka rupiah per unit atau persen (mis. 3%).</p>` : ''}</div>`;
     v.innerHTML = `<div id="pn_root"><h2>${tpl ? '✏️ Edit isi default penawaran' : (st.isNew ? '📝 Penawaran baru' : '📝 Edit penawaran')}</h2>
 <p class="muted">${tpl ? 'Isi ini dipakai sebagai awal setiap penawaran baru. Penawaran yang sudah dibuat tidak berubah.' : `Nomor: <b>${E(noOf(O))}</b>${st.isNew ? ' (terkunci saat disimpan)' : ''} • Tanggal: <b>${E(PN.dateText(O.created, O.city))}</b>`}</p>
 ${actions()}
 ${tpl ? '' : `<div class="card"><h3>Tujuan penawaran</h3><label>Nama perusahaan<input data-f="perusahaan" value="${E(O.perusahaan)}" placeholder="mis. PT Paramount Enterprise International"></label><label>PIC / Jabatan yang dituju<input data-f="pic" value="${E(O.pic)}" placeholder="mis. Ibu Ratna Purchasing"></label><label>Perihal (otomatis dari mobil, boleh diubah)<input data-f="perihal" id="pn_perihal" value="${E(O.perihal)}"></label></div>
-<div class="card"><h3>Mobil XPENG yang ditawarkan</h3><p class="muted">Centang varian yang ingin ditawarkan. Harga diambil dari data model, lalu bisa diubah per baris.</p>${vars || '<p class="muted">Belum ada data model.</p>'}${rows ? '<h3>Baris tabel penawaran</h3>' + rows : ''}<button class="s sm" id="pn_addrow" data-noc style="margin-top:8px">+ Tambah baris manual</button></div>`}
+<div class="card"><h3>Mobil XPENG yang ditawarkan</h3><p class="muted">Centang varian yang ingin ditawarkan. Harga diambil dari data model, lalu bisa diubah per baris.</p>${vars || '<p class="muted">Belum ada data model.</p>'}${rows ? '<h3>Baris tabel penawaran</h3>' + rows : ''}<button class="s sm" id="pn_addrow" data-noc style="margin-top:8px">+ Tambah baris manual</button></div>${tblOpt}`}
 <div class="card"><h3>Isi surat</h3><label>Kota surat<input data-f="city" value="${E(O.city)}"></label><label>Paragraf pembuka (pakai {mobil} untuk nama mobil, **teks** untuk tebal)<textarea data-f="intro" style="min-height:130px;font-family:inherit">${E(O.intro)}</textarea></label><label>Catatan di bawah tabel<input data-f="unitNote" value="${E(O.unitNote)}"></label></div>
 <h3>Sub bagian surat</h3><p class="muted" style="margin-bottom:8px">Bagian yang kosong tidak dicetak. Tiga sub judul kosong sudah disiapkan; isi judul dan teksnya bila perlu.</p>
 ${O.sections.map((s, i) => secHTML(s, i, O.sections.length)).join('')}
@@ -858,7 +868,10 @@ ${actions()}</div>`;
       if (t.dataset.f) { O[t.dataset.f] = t.value; if (t.dataset.f === 'perihal') { O.perihalManual = !!t.value.trim(); if (!O.perihalManual) syncPerihal(); } }
       else if (t.dataset.sg) O.sign[t.dataset.sg] = t.value;
       else if (t.dataset.r) O.rows[+t.dataset.i][t.dataset.r] = t.value;
+      else if (t.dataset.rg) { const r = O.rows[+t.dataset.i]; r.reg = r.reg || {}; r.reg[t.dataset.rg] = t.value; }
+      else if (t.dataset.rn) { const g = O.regions.find(x => x.id === t.dataset.rn); if (g) { g.nama = t.value; document.querySelectorAll('[data-rgl]').forEach(el => { if (el.dataset.rgl === g.id) el.textContent = 'Harga OTR ' + (g.nama.trim() || 'luar kota'); }); document.querySelectorAll('[data-rgo]').forEach(el => { if (el.dataset.rgo === g.id) el.textContent = 'OTR ' + (g.nama.trim() || 'luar kota'); }); } }
       else if (t.dataset.sf && t.closest('[data-si]')) { const s = O.sections[+t.closest('[data-si]').dataset.si]; s[t.dataset.sf] = t.type === 'checkbox' ? t.checked : t.value; }
+      if (t.dataset.i !== undefined && O.showNet) { const el = $('[data-netp="' + t.dataset.i + '"]'); if (el && O.rows[+t.dataset.i]) el.textContent = PN.netText(O, O.rows[+t.dataset.i]); }
       pvLater();
     };
     R.onchange = e => {
@@ -868,15 +881,19 @@ ${actions()}</div>`;
         if (t.checked) { for (const m of models) for (const vr of (m.variants || [])) if (m.slug + '|' + vr.name === key) O.rows.push(PN.rowFrom(m, vr)); }
         else O.rows = O.rows.filter(r => r.key !== key);
         syncPerihal(); draw();
-      } else if (t.dataset.sf === 'show') { st.dirty = true; draw(); }
+      } else if (t.dataset.of) { O[t.dataset.of] = t.checked; st.dirty = true; draw(); }
+      else if (t.dataset.nb !== undefined) { O.netBasis = t.value; st.dirty = true; draw(); }
+      else if (t.dataset.sf === 'show') { st.dirty = true; draw(); }
     };
     R.addEventListener('toggle', e => { const d = e.target; if (d && d.dataset && d.dataset.sid) st.open[d.dataset.sid] = d.open; }, true);
     R.onclick = async e => {
       const b = e.target.closest('button'); if (!b) return;
       const sec = b.closest('[data-si]'), i = sec ? +sec.dataset.si : -1;
       if (b.dataset.act) return act(b.dataset.act);
+      if (b.id === 'pn_addreg') { const g = { id: 'g' + Date.now().toString(36), nama: '' }; O.regions.push(g); st.dirty = true; draw(); setTimeout(() => { const i = $('[data-rn="' + g.id + '"]'); if (i) i.focus(); }, 50); return; }
+      if (b.dataset.rmreg) { const id = b.dataset.rmreg; O.regions = O.regions.filter(x => x.id !== id); O.rows.forEach(r => { if (r.reg) delete r.reg[id]; }); if (O.netBasis === id) O.netBasis = 'jkt'; st.dirty = true; return draw(); }
       if (b.hasAttribute('data-rr')) { O.rows.splice(+b.dataset.rr, 1); st.dirty = true; syncPerihal(); return draw(); }
-      if (b.id === 'pn_addrow') { O.rows.push({ key: 'manual' + Date.now(), mname: '', type: '', ext: '', int: '', harga: '', ket: 'SESUAI STOK' }); st.dirty = true; return draw(); }
+      if (b.id === 'pn_addrow') { O.rows.push({ key: 'manual' + Date.now(), mname: '', type: '', ext: '', int: '', harga: '', ket: 'SESUAI STOK', qty: '1', disc: '', reg: {} }); st.dirty = true; return draw(); }
       if (b.id === 'pn_addsec') { const s = { id: 'f' + Date.now(), type: 'free', title: '', show: true, body: '' }; O.sections.push(s); st.open[s.id] = true; st.dirty = true; return draw(); }
       if (b.dataset.mv && i >= 0) { const j = i + +b.dataset.mv; if (j >= 0 && j < O.sections.length) { const t = O.sections[i]; O.sections[i] = O.sections[j]; O.sections[j] = t; st.dirty = true; draw(); } return; }
       if (b.hasAttribute('data-rm') && i >= 0) { O.sections.splice(i, 1); st.dirty = true; return draw(); }

@@ -15,6 +15,38 @@
   const clone = o => JSON.parse(JSON.stringify(o));
   const rpFmt = n => 'Rp ' + Number(n || 0).toLocaleString('id-ID');
 
+  /* ---------- tabel harga: kolom OTR Jakarta / OTR luar kota, Disc, Qty, Harga Net ---------- */
+  const numOf = v => { const d = String(v == null ? '' : v).replace(/[^\d]/g, ''); return d ? parseInt(d, 10) : 0; };
+  const qtyOf = r => Math.max(1, parseInt(r && r.qty, 10) || 1);
+  /* disc: angka rupiah per unit ("50.000.000") atau persen dari harga ("3%") */
+  const discOf = (disc, base) => { const t = String(disc == null ? '' : disc).trim(); if (!t) return 0; if (/%/.test(t)) { const p = parseFloat(t.replace(',', '.').replace(/[^\d.]/g, '')); return isNaN(p) ? 0 : Math.round(base * p / 100); } return numOf(t); };
+  function tblCols(O) {
+    const regs = (O.regions || []).filter(g => g && String(g.nama || '').trim());
+    const jkt = O.showJakarta !== false || !regs.length;
+    const opts = (jkt ? [{ key: 'jkt', label: 'OTR Jakarta' }] : []).concat(regs.map(g => ({ key: g.id, label: 'OTR ' + String(g.nama).trim() })));
+    const basis = opts.some(o => o.key === O.netBasis) ? O.netBasis : opts[0].key;
+    return { jkt: jkt, regs: regs, net: !!O.showNet, opts: opts, basis: basis, basisLabel: opts.find(o => o.key === basis).label };
+  }
+  const priceOf = (r, key) => key === 'jkt' ? numOf(r.harga) : numOf((r.reg || {})[key]);
+  function netOf(O, r, C) { C = C || tblCols(O); const base = priceOf(r, C.basis), q = qtyOf(r), d = Math.min(discOf(r.disc, base), base); return { base: base, q: q, d: d, unit: base - d, total: (base - d) * q }; }
+  function netText(O, r) { const C = tblCols(O), x = netOf(O, r, C); if (!x.base) return 'Harga Net: isi harga ' + C.basisLabel + ' dulu'; return 'Harga Net per unit ' + rpFmt(x.unit) + (x.d ? ' (disc ' + rpFmt(x.d) + ')' : '') + ' × ' + x.q + ' = ' + rpFmt(x.total); }
+  function tableModel(O) {
+    const C = tblCols(O), head = ['TYPE', 'EXTERIOR', 'INTERIOR'], w = [1.7, 1.4, 1.4], bold = [1, 0, 0], get = [r => r.type, r => r.ext, r => r.int];
+    if (C.jkt) { head.push('HARGA OTR JAKARTA'); w.push(1.9); bold.push(1); get.push(r => r.harga); }
+    C.regs.forEach(g => { head.push('HARGA OTR ' + String(g.nama).trim().toUpperCase()); w.push(1.9); bold.push(1); get.push(r => (r.reg || {})[g.id]); });
+    if (C.net) {
+      head.push('DISC / UNIT', 'QTY', 'HARGA NET'); w.push(1.7, 0.6, 1.9); bold.push(0, 1, 1);
+      get.push(r => { const x = netOf(O, r, C); return x.d ? rpFmt(x.d) + (/%/.test(String(r.disc)) ? ' (' + String(r.disc).trim() + ')' : '') : '-'; }, r => String(qtyOf(r)), r => { const x = netOf(O, r, C); return x.base ? rpFmt(x.total) : '-'; });
+    }
+    head.push('KETERANGAN'); w.push(1.7); bold.push(1); get.push(r => r.ket);
+    const rows = (O.rows || []).map(r => ({ c: get.map(f => f(r)), total: false }));
+    if (C.net && rows.length > 1) {
+      let q = 0, t = 0; (O.rows || []).forEach(r => { const x = netOf(O, r, C); q += x.q; t += x.total; });
+      const c = head.map(() => ''); c[0] = 'TOTAL'; c[head.indexOf('QTY')] = String(q); c[head.indexOf('HARGA NET')] = t ? rpFmt(t) : ''; rows.push({ c: c, total: true });
+    }
+    return { head: head, w: w, bold: bold, rows: rows, small: head.length > 7, netNote: C.net ? 'Harga Net = (Harga ' + C.basisLabel + ' − Disc) × Qty.' : '' };
+  }
+
   /* ---------- isi bawaan (bisa diubah lewat "Edit isi default") ---------- */
   function defaults() {
     return {
@@ -44,7 +76,7 @@
   }
   function newOffer(savedTpl, created) {
     const o = mergeTpl(savedTpl);
-    return Object.assign(o, { id: 'p' + Date.now().toString(36), created: created, perusahaan: '', pic: '', perihal: '', perihalManual: false, rows: [], seq: 0 });
+    return Object.assign(o, { id: 'p' + Date.now().toString(36), created: created, perusahaan: '', pic: '', perihal: '', perihalManual: false, rows: [], seq: 0, showTable: true, showJakarta: true, regions: [], showNet: false, netBasis: 'jkt' });
   }
 
   /* ---------- nomor, tanggal, nama mobil ---------- */
@@ -57,7 +89,7 @@
   }
   const autoPerihal = O => 'Penawaran Kendaraan ' + (mobil(O) || 'XPENG') + ' untuk Kebutuhan Perusahaan';
   function rowFrom(model, variant) {
-    return { key: model.slug + '|' + variant.name, mname: model.name, type: variant.name, ext: (model.colors || []).map(c => c.name).join(' / '), int: '', harga: variant.price ? rpFmt(variant.price) : '', ket: 'SESUAI STOK' };
+    return { key: model.slug + '|' + variant.name, mname: model.name, type: variant.name, ext: (model.colors || []).map(c => c.name).join(' / '), int: '', harga: variant.price ? rpFmt(variant.price) : '', ket: 'SESUAI STOK', qty: '1', disc: '', reg: {} };
   }
 
   /* ---------- model dokumen (satu sumber untuk HTML, PDF, Word) ---------- */
@@ -73,7 +105,7 @@
     (O.sections || []).forEach(s => {
       if (s.show === false) return;
       const L = lines(sub(s.body)), title = String(s.title || '').trim();
-      if (s.type === 'unit') { if (!(O.rows || []).length) return; B.push({ k: 'h', t: ROM[n++] + '.  ' + (title || 'Penawaran Unit') }); B.push({ k: 'unit', rows: O.rows }); if (String(O.unitNote || '').trim()) B.push({ k: 'note', t: O.unitNote }); return; }
+      if (s.type === 'unit') { if (!(O.rows || []).length || O.showTable === false) return; const M = tableModel(O); B.push({ k: 'h', t: ROM[n++] + '.  ' + (title || 'Penawaran Unit') }); B.push({ k: 'unit', model: M }); if (M.netNote) B.push({ k: 'note', t: M.netNote }); if (String(O.unitNote || '').trim()) B.push({ k: 'note', t: O.unitNote }); return; }
       if (!L.length) return;
       if (title) B.push({ k: 'h', t: ROM[n++] + '.  ' + title });
       if (s.type === 'bullets') B.push({ k: 'bul', items: L.map(strip) });
@@ -100,6 +132,7 @@
 .pl ol{counter-reset:n}.pl ol li{counter-increment:n}.pl ol li:before{content:counter(n) ".";position:absolute;left:0;font-weight:700;color:#${G}}
 .pl table.un{width:100%;border-collapse:collapse;font-size:9.5pt;margin:2px 0}.pl table.un th{background:#${G};color:#fff;font-weight:700;padding:5px 6px;border:1px solid #${GOLD};text-align:center}
 .pl table.un td{background:#${CREAM};padding:5px 6px;border:1px solid #${GOLD};text-align:center}.pl table.un td:first-child,.pl table.un td.hg{font-weight:700}.pl table.un tr{break-inside:avoid}
+.pl table.un.sm{font-size:8.5pt}.pl table.un.sm th,.pl table.un.sm td{padding:4px 3px}.pl table.un tr.tt td{background:#E6DCC3}
 .pl .nt{font-size:9pt;font-style:italic;color:#555;margin-top:3px}.pl .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
 .pl .st{display:grid;gap:0;border:1px solid #${GOLD};background:#${CREAM};break-inside:avoid}.pl .st div{padding:7px 6px;text-align:center;border-left:1px solid #${GOLD};font:700 9pt Arial;color:#${G}}.pl .st div:first-child{border-left:0}.pl .st b{display:block;font:700 15pt Georgia,serif;color:#${GOLD}}
 .pl .sg{margin-top:12px;break-inside:avoid}.pl .sg .co{font-weight:700;color:#${G};margin-bottom:46px}.pl .sg .nm{font-weight:700;text-decoration:underline}.pl .hl{background:#fff3a6}
@@ -110,7 +143,7 @@
       case 'addr': return '<div style="margin-bottom:10px">' + b.lines.map(l => '<p style="margin:0">' + (l.b ? '<b>' + esc(l.t) + '</b>' : esc(l.t)) + '</p>').join('') + '</div>';
       case 'p': return '<p class="' + (b.just ? 'j' : '') + '" style="margin-top:' + ((b.before || 0) / 20) + 'px;margin-bottom:' + (b.after != null ? b.after / 20 : 4) + 'px">' + ih(b.t) + '</p>';
       case 'h': return '<h4>' + esc(b.t) + '</h4>';
-      case 'unit': return '<table class="un"><thead><tr>' + ['TYPE', 'EXTERIOR', 'INTERIOR', 'HARGA OTR JAKARTA', 'KETERANGAN'].map(h => '<th>' + h + '</th>').join('') + '</tr></thead><tbody>' + b.rows.map(r => '<tr><td>' + esc(r.type || '-') + '</td><td>' + esc(r.ext || '-') + '</td><td>' + esc(r.int || '-') + '</td><td class="hg">' + esc(r.harga || '-') + '</td><td class="hg">' + esc(r.ket || '-') + '</td></tr>').join('') + '</tbody></table>';
+      case 'unit': { const M = b.model; return '<table class="un' + (M.small ? ' sm' : '') + '"><thead><tr>' + M.head.map(h => '<th>' + esc(h) + '</th>').join('') + '</tr></thead><tbody>' + M.rows.map(r => '<tr' + (r.total ? ' class="tt"' : '') + '>' + r.c.map((c, i) => '<td' + (M.bold[i] || r.total ? ' class="hg"' : '') + '>' + esc(r.total ? c : (c || '-')) + '</td>').join('') + '</tr>').join('') + '</tbody></table>'; }
       case 'note': return '<p class="nt">' + ih(b.t) + '</p>';
       case 'bul': return '<ul>' + b.items.map(i => '<li>' + ih(i) + '</li>').join('') + '</ul>';
       case 'num': return '<ol>' + b.items.map(i => '<li>' + ih(i) + '</li>').join('') + '</ol>';
@@ -169,9 +202,10 @@
       else if (b.k === 'p') out.push(P(RR(b.t), { alignment: b.just ? AlignmentType.JUSTIFIED : AlignmentType.LEFT, spacing: { before: b.before || 0, after: b.after != null ? b.after : 80, line: 288 } }));
       else if (b.k === 'h') out.push(P([TR(b.t, { bold: true, font: 'Georgia', size: 21, color: G, allCaps: true, characterSpacing: 24 })], { keepNext: true, spacing: { before: 240, after: 100, line: 288 }, border: { bottom: { style: BorderStyle.SINGLE, size: 6, space: 3, color: GOLD } } }));
       else if (b.k === 'unit') {
-        const W = [2700, 1350, 1400, 2000, 1576], cell = (t, w, o) => new TableCell({ width: { size: w, type: WidthType.DXA }, verticalAlign: VerticalAlign.CENTER, margins: { top: 70, bottom: 70, left: 80, right: 80 }, borders: bAll(), shading: o && o.fill ? shade(o.fill) : undefined, children: [P([TR(t, { size: 19, bold: !!(o && o.b), color: o && o.color })], { alignment: AlignmentType.CENTER, spacing: { after: 0, line: 276 } })] });
-        const head = new TableRow({ tableHeader: true, children: ['TYPE', 'EXTERIOR', 'INTERIOR', 'HARGA OTR JAKARTA', 'KETERANGAN'].map((h, i) => cell(h, W[i], { fill: G, b: true, color: 'FFFFFF' })) });
-        const body = b.rows.map(r => new TableRow({ cantSplit: true, children: [[r.type, 1], [r.ext, 0], [r.int, 0], [r.harga, 1], [r.ket, 1]].map((c, i) => cell(c[0] || '-', W[i], { fill: CREAM, b: !!c[1] })) }));
+        const M = b.model, tw = M.w.reduce((x, y) => x + y, 0), W = M.w.map(x => Math.floor(FW * x / tw)); W[W.length - 1] += FW - W.reduce((x, y) => x + y, 0);
+        const fs = M.small ? 16 : 19, hfs = M.small ? 12 : 19, cell = (t, w, o) => new TableCell({ width: { size: w, type: WidthType.DXA }, verticalAlign: VerticalAlign.CENTER, margins: { top: 70, bottom: 70, left: 60, right: 60 }, borders: bAll(), shading: o && o.fill ? shade(o.fill) : undefined, children: [P([TR(t, { size: o && o.h ? hfs : fs, bold: !!(o && o.b), color: o && o.color })], { alignment: AlignmentType.CENTER, spacing: { after: 0, line: 276 } })] });
+        const head = new TableRow({ tableHeader: true, children: M.head.map((h, i) => cell(h, W[i], { fill: G, b: true, color: 'FFFFFF', h: true })) });
+        const body = M.rows.map(r => new TableRow({ cantSplit: true, children: r.c.map((c, i) => cell(r.total ? c : (c || '-'), W[i], { fill: r.total ? 'E6DCC3' : CREAM, b: !!(M.bold[i] || r.total) })) }));
         out.push(new Table({ width: { size: FW, type: WidthType.DXA }, columnWidths: W, rows: [head].concat(body) }));
       } else if (b.k === 'note') out.push(P(RR(b.t, { italics: true, size: 18, color: '555555' }), { spacing: { before: 60, after: 0, line: 276 } }));
       else if (b.k === 'bul') b.items.forEach(t => out.push(bulP(t)));
@@ -203,5 +237,5 @@
     const blob = await buildDocx(O, no), a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = fname(O, no, 'docx'); document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
   }
 
-  root.PN = { defaults, mergeTpl, newOffer, nomor, dateText, mobil, autoPerihal, rowFrom, doc, sheetHTML, injectCSS, printHTML, printPDF, openWin, buildDocx, exportWord, fname, rpFmt, esc, clone };
+  root.PN = { defaults, mergeTpl, newOffer, nomor, dateText, mobil, autoPerihal, rowFrom, tblCols, tableModel, netText, netOf, doc, sheetHTML, injectCSS, printHTML, printPDF, openWin, buildDocx, exportWord, fname, rpFmt, esc, clone };
 })(typeof window !== 'undefined' ? window : globalThis);
