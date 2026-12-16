@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15T22:00:44.987Z",
+ "generated": "2026-12-16T13:40:59.327Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 9,
+  "sessions": 9,
+  "views": 9,
+  "newUsers": 9
  },
  "yesterday": {
   "users": 10,
@@ -14,16 +14,16 @@
   "newUsers": 10
  },
  "last7": {
-  "users": 25,
-  "sessions": 29,
-  "views": 28,
-  "newUsers": 24
+  "users": 34,
+  "sessions": 38,
+  "views": 37,
+  "newUsers": 33
  },
  "last30": {
-  "users": 68,
-  "sessions": 99,
-  "views": 126,
-  "newUsers": 64
+  "users": 77,
+  "sessions": 108,
+  "views": 135,
+  "newUsers": 73
  },
  "prev30": {
   "users": 1195,
@@ -175,6 +175,12 @@
    "users": 10,
    "sessions": 11,
    "views": 11
+  },
+  {
+   "date": "2026-12-16",
+   "users": 9,
+   "sessions": 9,
+   "views": 9
   }
  ],
  "pages": [
@@ -185,13 +191,13 @@
   },
   {
    "path": "/model/",
-   "views": 12,
-   "users": 5
+   "views": 13,
+   "users": 6
   },
   {
    "path": "/en/model/xpeng-g9l/",
-   "views": 11,
-   "users": 11
+   "views": 12,
+   "users": 12
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
@@ -214,29 +220,29 @@
    "users": 5
   },
   {
+   "path": "/en/model/xpeng-x9/",
+   "views": 5,
+   "users": 5
+  },
+  {
    "path": "/en/",
    "views": 4,
    "users": 4
   },
   {
-   "path": "/model/xpeng-x9/",
+   "path": "/en/kontak/",
    "views": 4,
-   "users": 2
-  },
-  {
-   "path": "/en/model/",
-   "views": 3,
-   "users": 3
+   "users": 4
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 54
+   "v": 62
   },
   {
    "k": "Organic Search",
-   "v": 32
+   "v": 33
   },
   {
    "k": "Referral",
@@ -250,11 +256,11 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 54
+   "v": 55
   },
   {
    "k": "desktop",
-   "v": 44
+   "v": 52
   },
   {
    "k": "tablet",
@@ -264,11 +270,11 @@
  "cities": [
   {
    "k": "Jakarta",
-   "v": 18
+   "v": 19
   },
   {
    "k": "(not set)",
-   "v": 6
+   "v": 8
   },
   {
    "k": "Tangerang",
@@ -287,12 +293,12 @@
    "v": 3
   },
   {
-   "k": "",
-   "v": 2
+   "k": "Shenzhen",
+   "v": 3
   },
   {
-   "k": "Bekasi Regency",
-   "v": 2
+   "k": "Singapore",
+   "v": 3
   }
  ],
  "leads": {

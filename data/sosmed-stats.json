@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:00:55.445Z",
+ "generated": "2026-12-16T13:41:03.049Z",
  "platforms": {
   "facebook": {
    "posted48h": 0,
@@ -53,7 +53,7 @@
    "posts": 15,
    "avgEngRecent": 1,
    "avgEngBefore": 0,
-   "avgReachRecent": 14,
+   "avgReachRecent": 15,
    "last": "2026-12-06T06:36:55+0000",
    "top": [
     {
@@ -73,7 +73,7 @@
   }
  },
  "issues": [
-  "🔑 Token Threads sisa 9 hari, segera perpanjang."
+  "🔑 Token Threads sisa 8 hari, segera perpanjang."
  ],
  "alertKeys": [
   "threads-token-umur"
