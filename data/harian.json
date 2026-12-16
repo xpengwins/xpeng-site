@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T07:24:29.253Z",
+ "generated": "2026-12-16T22:40:04.222Z",
  "iklan": {
-  "kemarin": "2026-12-15",
+  "kemarin": "2026-12-16",
   "biaya": 0,
   "klik": 0,
   "tayang": 0,
@@ -22,7 +22,7 @@
   "aksi3": 0
  },
  "peringatan": [
-  "Data iklan terakhir tanggal 2026-11-04, belum sampai kemarin (2026-12-15). Cek jadwal skrip di Google Ads",
+  "Data iklan terakhir tanggal 2026-11-04, belum sampai kemarin (2026-12-16). Cek jadwal skrip di Google Ads",
   "Data Search Console tidak diperbarui 29 hari. Cek GSC_KEY dan izin akun layanan"
  ],
  "aset": {
@@ -317,6 +317,13 @@
   },
   {
    "d": "2026-12-15",
+   "biaya": 0,
+   "klik": 0,
+   "aksi": 0,
+   "lead": 0
+  },
+  {
+   "d": "2026-12-16",
    "biaya": 0,
    "klik": 0,
    "aksi": 0,
