@@ -31,7 +31,9 @@
   function netOf(O, r, C) { C = C || tblCols(O); const base = priceOf(r, C.basis), q = qtyOf(r), d = Math.min(discOf(r.disc, base), base); return { base: base, q: q, d: d, unit: base - d, total: (base - d) * q }; }
   function netText(O, r) { const C = tblCols(O), x = netOf(O, r, C); if (!x.base) return 'Harga Net: isi harga ' + C.basisLabel + ' dulu'; return 'Harga Net per unit ' + rpFmt(x.unit) + (x.d ? ' (disc ' + rpFmt(x.d) + ')' : '') + ' × ' + x.q + ' = ' + rpFmt(x.total); }
   function tableModel(O) {
-    const C = tblCols(O), head = ['TYPE', 'EXTERIOR', 'INTERIOR'], w = [1.7, 1.4, 1.4], bold = [1, 0, 0], get = [r => r.type, r => r.ext, r => r.int];
+    const C = tblCols(O), head = ['TYPE'], w = [1.7], bold = [1], get = [r => r.type];
+    if (O.showExt !== false) { head.push('EXTERIOR'); w.push(1.4); bold.push(0); get.push(r => r.ext); }
+    if (O.showInt !== false) { head.push('INTERIOR'); w.push(1.4); bold.push(0); get.push(r => r.int); }
     if (C.jkt) { head.push('HARGA OTR JAKARTA'); w.push(1.9); bold.push(1); get.push(r => r.harga); }
     C.regs.forEach(g => { head.push('HARGA OTR ' + String(g.nama).trim().toUpperCase()); w.push(1.9); bold.push(1); get.push(r => (r.reg || {})[g.id]); });
     if (C.net) {
@@ -76,7 +78,7 @@
   }
   function newOffer(savedTpl, created) {
     const o = mergeTpl(savedTpl);
-    return Object.assign(o, { id: 'p' + Date.now().toString(36), created: created, perusahaan: '', pic: '', perihal: '', perihalManual: false, rows: [], seq: 0, showTable: true, showJakarta: true, regions: [], showNet: false, netBasis: 'jkt' });
+    return Object.assign(o, { id: 'p' + Date.now().toString(36), created: created, perusahaan: '', pic: '', perihal: '', perihalManual: false, rows: [], seq: 0, showTable: true, showExt: true, showInt: true, showJakarta: true, regions: [], showNet: false, netBasis: 'jkt' });
   }
 
   /* ---------- nomor, tanggal, nama mobil ---------- */
