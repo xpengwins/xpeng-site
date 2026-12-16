@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-16T13:40:59.327Z",
+ "generated": "2026-12-16T22:17:54.276Z",
  "property": "560653996",
  "today": {
-  "users": 9,
-  "sessions": 9,
-  "views": 9,
-  "newUsers": 9
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
   "users": 10,
-  "sessions": 11,
-  "views": 11,
+  "sessions": 10,
+  "views": 10,
   "newUsers": 10
  },
  "last7": {
-  "users": 34,
-  "sessions": 38,
-  "views": 37,
-  "newUsers": 33
+  "users": 33,
+  "sessions": 35,
+  "views": 35,
+  "newUsers": 32
  },
  "last30": {
-  "users": 77,
-  "sessions": 108,
-  "views": 135,
-  "newUsers": 73
+  "users": 78,
+  "sessions": 109,
+  "views": 136,
+  "newUsers": 74
  },
  "prev30": {
   "users": 1195,
@@ -178,16 +178,16 @@
   },
   {
    "date": "2026-12-16",
-   "users": 9,
-   "sessions": 9,
-   "views": 9
+   "users": 10,
+   "sessions": 10,
+   "views": 10
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 34,
-   "users": 13
+   "views": 35,
+   "users": 14
   },
   {
    "path": "/model/",
@@ -238,7 +238,7 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 62
+   "v": 63
   },
   {
    "k": "Organic Search",
@@ -256,7 +256,7 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 55
+   "v": 56
   },
   {
    "k": "desktop",
