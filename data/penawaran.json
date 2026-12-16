@@ -235,13 +235,6 @@
      "body": ""
     },
     {
-     "id": "free1",
-     "type": "free",
-     "title": "Harga OTR Serang",
-     "show": true,
-     "body": "XPeng X9 Pro+ 2026 OTR Serang **IDR 1.275.000.000,-**\nXPeng X9 Pro+ AWD 2026 OTR Serang **IDR 1.355.000.000,-** (Estimasi)\n\nHarga Special untuk X9 Pro+ di luar AWD Senilai **IDR 20.000.000** lebih dari itu sifatnya pengajuan\n"
-    },
-    {
      "id": "termasuk",
      "type": "cols",
      "title": "Harga Sudah Termasuk",
@@ -253,7 +246,7 @@
      "type": "free",
      "title": "Bonus Bonus",
      "show": true,
-     "body": "- Voucher PPF Senilai Rp 5.000.000,-\n- Voucher Coating Rp 1.000.000,-"
+     "body": "- Voucher PPF By Sealant Senilai Rp 5.000.000,-\n- Voucher Coating By Sealant Senilai Rp 500.000,-"
     },
     {
      "id": "unggul",
@@ -314,7 +307,11 @@
      "ext": "Black",
      "int": "Rose Brown",
      "harga": "Rp 1.259.000.000",
-     "ket": "SESUAI STOK"
+     "ket": "SESUAI STOK dan OTR Serang hanya selisih BBN tidak termasuk pengiriman",
+     "reg": {
+      "gmxq0lqcy": "1.260.479.500"
+     },
+     "disc": "20000000"
     },
     {
      "key": "manual1797328349239",
@@ -322,11 +319,23 @@
      "type": "New XPeng X9 Pro+ AWD",
      "ext": "Putih / Hitam / Grey Matte / Silver",
      "int": "Coffee/ Meteorit Black",
-     "harga": "Rp 1.330.000.000",
-     "ket": "INDENT"
+     "harga": "Rp 1.339.000.000",
+     "ket": "INDENT dan Harga tidak mengikat",
+     "reg": {
+      "gmxq0lqcy": "1.340.479.500"
+     },
+     "disc": "-"
     }
    ],
-   "seq": 3
+   "seq": 3,
+   "regions": [
+    {
+     "id": "gmxq0lqcy",
+     "nama": "Serang"
+    }
+   ],
+   "netBasis": "jkt",
+   "showNet": true
   },
   {
    "city": "Tangerang",
