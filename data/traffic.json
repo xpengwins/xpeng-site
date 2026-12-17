@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T22:17:54.276Z",
+ "generated": "2026-12-17T08:45:28.502Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 2,
+  "sessions": 2,
+  "views": 2,
+  "newUsers": 2
  },
  "yesterday": {
   "users": 10,
@@ -14,16 +14,16 @@
   "newUsers": 10
  },
  "last7": {
-  "users": 33,
-  "sessions": 35,
-  "views": 35,
-  "newUsers": 32
+  "users": 35,
+  "sessions": 37,
+  "views": 37,
+  "newUsers": 34
  },
  "last30": {
-  "users": 78,
-  "sessions": 109,
-  "views": 136,
-  "newUsers": 74
+  "users": 80,
+  "sessions": 111,
+  "views": 138,
+  "newUsers": 76
  },
  "prev30": {
   "users": 1195,
@@ -181,6 +181,12 @@
    "users": 10,
    "sessions": 10,
    "views": 10
+  },
+  {
+   "date": "2026-12-17",
+   "users": 2,
+   "sessions": 2,
+   "views": 2
   }
  ],
  "pages": [
@@ -242,11 +248,15 @@
   },
   {
    "k": "Organic Search",
-   "v": 33
+   "v": 35
   },
   {
    "k": "Referral",
    "v": 12
+  },
+  {
+   "k": "Unassigned",
+   "v": 2
   },
   {
    "k": "Paid Search",
@@ -256,11 +266,11 @@
  "devices": [
   {
    "k": "mobile",
-   "v": 56
+   "v": 57
   },
   {
    "k": "desktop",
-   "v": 52
+   "v": 53
   },
   {
    "k": "tablet",
