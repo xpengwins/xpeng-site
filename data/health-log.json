@@ -690,10 +690,12 @@
   },
   {
    "date": "2026-12-18",
-   "at": "2026-12-18T08:40:13.691Z",
+   "at": "2026-12-18T19:11:23.144Z",
    "pages": 82,
-   "ok": 82,
-   "statusBad": [],
+   "ok": 81,
+   "statusBad": [
+    "/en/tentang/bengkel-rekanan-luar-kota/ → 503"
+   ],
    "bad": 0,
    "warn": 4
   }
@@ -930,13 +932,15 @@
    "at": 1797534821071
   }
  },
- "generated": "2026-12-18T08:40:13.691Z",
+ "generated": "2026-12-18T19:11:23.144Z",
  "latest": {
   "date": "2026-12-18",
-  "at": "2026-12-18T08:40:13.691Z",
+  "at": "2026-12-18T19:11:23.144Z",
   "pages": 82,
-  "ok": 82,
-  "statusBad": [],
+  "ok": 81,
+  "statusBad": [
+   "/en/tentang/bengkel-rekanan-luar-kota/ → 503"
+  ],
   "bad": 0,
   "warn": 4,
   "orphanFiles": [

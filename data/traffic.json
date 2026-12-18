@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-18T08:40:13.731Z",
+ "generated": "2026-12-18T19:11:23.195Z",
  "property": "560653996",
  "today": {
-  "users": 6,
-  "sessions": 7,
-  "views": 9,
-  "newUsers": 5
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 3,
-  "sessions": 3,
-  "views": 3,
-  "newUsers": 3
+  "users": 7,
+  "sessions": 10,
+  "views": 16,
+  "newUsers": 6
  },
  "last7": {
-  "users": 39,
-  "sessions": 42,
-  "views": 44,
-  "newUsers": 37
+  "users": 34,
+  "sessions": 39,
+  "views": 45,
+  "newUsers": 33
  },
  "last30": {
-  "users": 86,
-  "sessions": 119,
-  "views": 148,
-  "newUsers": 82
+  "users": 87,
+  "sessions": 120,
+  "views": 151,
+  "newUsers": 83
  },
  "prev30": {
   "users": 1195,
-  "sessions": 1416,
-  "views": 2367,
+  "sessions": 1418,
+  "views": 2371,
   "newUsers": 1217
  },
  "daily": [
-  {
-   "date": "2026-11-19",
-   "users": 2,
-   "sessions": 2,
-   "views": 4
-  },
   {
    "date": "2026-11-20",
    "users": 1,
@@ -190,26 +184,26 @@
   },
   {
    "date": "2026-12-18",
-   "users": 6,
-   "sessions": 7,
-   "views": 9
+   "users": 7,
+   "sessions": 10,
+   "views": 16
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 36,
+   "views": 35,
    "users": 14
   },
   {
    "path": "/model/",
-   "views": 14,
+   "views": 16,
    "users": 6
   },
   {
    "path": "/en/model/xpeng-g9l/",
-   "views": 12,
-   "users": 12
+   "views": 13,
+   "users": 13
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
@@ -250,7 +244,7 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 67
+   "v": 68
   },
   {
    "k": "Organic Search",
@@ -276,7 +270,7 @@
   },
   {
    "k": "mobile",
-   "v": 58
+   "v": 59
   },
   {
    "k": "tablet",
@@ -297,10 +291,6 @@
    "v": 5
   },
   {
-   "k": "Tangerang",
-   "v": 5
-  },
-  {
    "k": "Chicago",
    "v": 3
   },
@@ -315,10 +305,14 @@
   {
    "k": "Guangzhou",
    "v": 3
+  },
+  {
+   "k": "Shenzhen",
+   "v": 3
   }
  ],
  "leads": {
-  "klik_whatsapp": 4,
+  "klik_whatsapp": 2,
   "kirim_form_test_drive": 0,
   "klik_booking_test_drive": 0,
   "klik_telepon": 0,
