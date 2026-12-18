@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T19:14:10.104Z",
+ "generated": "2026-12-18T08:40:13.731Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 6,
+  "sessions": 7,
+  "views": 9,
+  "newUsers": 5
  },
  "yesterday": {
   "users": 3,
@@ -14,16 +14,16 @@
   "newUsers": 3
  },
  "last7": {
-  "users": 33,
-  "sessions": 35,
-  "views": 35,
-  "newUsers": 32
+  "users": 39,
+  "sessions": 42,
+  "views": 44,
+  "newUsers": 37
  },
  "last30": {
-  "users": 81,
-  "sessions": 112,
-  "views": 139,
-  "newUsers": 77
+  "users": 86,
+  "sessions": 119,
+  "views": 148,
+  "newUsers": 82
  },
  "prev30": {
   "users": 1195,
@@ -187,17 +187,23 @@
    "users": 3,
    "sessions": 3,
    "views": 3
+  },
+  {
+   "date": "2026-12-18",
+   "users": 6,
+   "sessions": 7,
+   "views": 9
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 35,
+   "views": 36,
    "users": 14
   },
   {
    "path": "/model/",
-   "views": 13,
+   "views": 14,
    "users": 6
   },
   {
@@ -222,18 +228,18 @@
   },
   {
    "path": "/en/model/xpeng-g6/",
-   "views": 5,
-   "users": 5
+   "views": 6,
+   "users": 6
   },
   {
    "path": "/en/model/xpeng-x9/",
-   "views": 5,
-   "users": 5
+   "views": 6,
+   "users": 6
   },
   {
    "path": "/en/",
-   "views": 4,
-   "users": 4
+   "views": 5,
+   "users": 5
   },
   {
    "path": "/en/kontak/",
@@ -244,33 +250,33 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 63
+   "v": 67
   },
   {
    "k": "Organic Search",
-   "v": 36
+   "v": 39
   },
   {
    "k": "Referral",
    "v": 12
   },
   {
-   "k": "Unassigned",
-   "v": 2
+   "k": "Paid Search",
+   "v": 1
   },
   {
-   "k": "Paid Search",
+   "k": "Unassigned",
    "v": 1
   }
  ],
  "devices": [
   {
-   "k": "mobile",
-   "v": 57
+   "k": "desktop",
+   "v": 60
   },
   {
-   "k": "desktop",
-   "v": 54
+   "k": "mobile",
+   "v": 58
   },
   {
    "k": "tablet",
@@ -287,6 +293,10 @@
    "v": 8
   },
   {
+   "k": "Singapore",
+   "v": 5
+  },
+  {
    "k": "Tangerang",
    "v": 5
   },
@@ -295,19 +305,15 @@
    "v": 3
   },
   {
+   "k": "Depok",
+   "v": 3
+  },
+  {
    "k": "Frankfurt am Main",
    "v": 3
   },
   {
    "k": "Guangzhou",
-   "v": 3
-  },
-  {
-   "k": "Shenzhen",
-   "v": 3
-  },
-  {
-   "k": "Singapore",
    "v": 3
   }
  ],
