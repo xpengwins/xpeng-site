@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-19T08:22:40.533Z",
+ "generated": "2026-12-19T18:41:54.225Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 1,
-  "views": 1,
-  "newUsers": 1
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 7,
-  "sessions": 10,
-  "views": 16,
-  "newUsers": 6
+  "users": 3,
+  "sessions": 3,
+  "views": 3,
+  "newUsers": 3
  },
  "last7": {
-  "users": 35,
-  "sessions": 40,
-  "views": 46,
-  "newUsers": 34
+  "users": 33,
+  "sessions": 37,
+  "views": 43,
+  "newUsers": 32
  },
  "last30": {
-  "users": 88,
+  "users": 90,
   "sessions": 121,
-  "views": 152,
-  "newUsers": 84
+  "views": 151,
+  "newUsers": 86
  },
  "prev30": {
   "users": 1195,
-  "sessions": 1418,
-  "views": 2371,
+  "sessions": 1420,
+  "views": 2374,
   "newUsers": 1217
  },
  "daily": [
-  {
-   "date": "2026-11-20",
-   "users": 1,
-   "sessions": 2,
-   "views": 3
-  },
   {
    "date": "2026-11-21",
    "users": 2,
@@ -190,26 +184,26 @@
   },
   {
    "date": "2026-12-19",
-   "users": 1,
-   "sessions": 1,
-   "views": 1
+   "users": 3,
+   "sessions": 3,
+   "views": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 35,
+   "views": 34,
    "users": 14
   },
   {
    "path": "/model/",
-   "views": 16,
+   "views": 15,
    "users": 6
   },
   {
    "path": "/en/model/xpeng-g9l/",
-   "views": 13,
-   "users": 13
+   "views": 14,
+   "users": 14
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
@@ -224,7 +218,7 @@
   {
    "path": "/model/xpeng-g6/",
    "views": 8,
-   "users": 3
+   "users": 4
   },
   {
    "path": "/en/model/xpeng-g6/",
@@ -250,7 +244,7 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 69
+   "v": 70
   },
   {
    "k": "Organic Search",
@@ -258,7 +252,7 @@
   },
   {
    "k": "Referral",
-   "v": 12
+   "v": 11
   },
   {
    "k": "Paid Search",
@@ -268,11 +262,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 60
+   "v": 61
   },
   {
    "k": "mobile",
-   "v": 60
+   "v": 59
   },
   {
    "k": "tablet",
