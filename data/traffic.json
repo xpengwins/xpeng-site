@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T19:11:23.195Z",
+ "generated": "2026-12-19T08:22:40.533Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 1,
+  "sessions": 1,
+  "views": 1,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 7,
@@ -14,16 +14,16 @@
   "newUsers": 6
  },
  "last7": {
-  "users": 34,
-  "sessions": 39,
-  "views": 45,
-  "newUsers": 33
+  "users": 35,
+  "sessions": 40,
+  "views": 46,
+  "newUsers": 34
  },
  "last30": {
-  "users": 87,
-  "sessions": 120,
-  "views": 151,
-  "newUsers": 83
+  "users": 88,
+  "sessions": 121,
+  "views": 152,
+  "newUsers": 84
  },
  "prev30": {
   "users": 1195,
@@ -187,6 +187,12 @@
    "users": 7,
    "sessions": 10,
    "views": 16
+  },
+  {
+   "date": "2026-12-19",
+   "users": 1,
+   "sessions": 1,
+   "views": 1
   }
  ],
  "pages": [
@@ -207,8 +213,8 @@
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
-   "views": 9,
-   "users": 8
+   "views": 10,
+   "users": 9
   },
   {
    "path": "/xpeng-site/",
@@ -244,7 +250,7 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 68
+   "v": 69
   },
   {
    "k": "Organic Search",
@@ -257,10 +263,6 @@
   {
    "k": "Paid Search",
    "v": 1
-  },
-  {
-   "k": "Unassigned",
-   "v": 1
   }
  ],
  "devices": [
@@ -270,7 +272,7 @@
   },
   {
    "k": "mobile",
-   "v": 59
+   "v": 60
   },
   {
    "k": "tablet",
@@ -284,7 +286,7 @@
   },
   {
    "k": "(not set)",
-   "v": 8
+   "v": 9
   },
   {
    "k": "Singapore",
