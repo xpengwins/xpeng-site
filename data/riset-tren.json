@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-06T22:02:55.549Z",
- "week": "2026-12-07",
+ "generated": "2026-12-20T18:45:16.163Z",
+ "week": "2026-12-21",
  "sumber": {
-  "berita": 823,
-  "tren": 1,
-  "pencarian": 441
+  "berita": 1029,
+  "tren": 0,
+  "pencarian": 434
  },
  "komposisi": {
   "target": "70:30",
@@ -16,251 +16,35 @@
   {
    "jenis": "berita",
    "kelompok": "inti",
-   "topik": "Mobil Terbang Xpeng Bidik Pasar Indonesia, Operasi Komersial Ditargetkan Mulai 2028",
-   "skor": 95,
-   "alasan": "6 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.4,
-   "jumlahMedia": 6,
-   "sumber": [
-    {
-     "judul": "Xpeng Gandeng Garuda Indonesia Bidik Mobil Terbang 2028",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZaU8yTERFUmloVGFjVjhFOXdITmUxZ3haZk1OOElyUDM2aUI2WHlQTHJYUVA1NlhLSXRvODVPYW5qZ0ZrVDM0bmlCNXdBdU9nSGFjMDI2OWNEQ2x2OC0xdVlIazZhUFk?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Mobil Terbang Xpeng Bakal Mengudara di Indonesia pada 2028",
-     "media": "شبكة تواصل الإخبارية",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1VXkwUjRYTUNIbGVWb2daeU02enZUeEUxcm1vV0pORHFjWXh4SmFXeVRIWlBXMVEwczhROHI3MFhrRTdWb3FlZVFnRUh1N1p2YWtJ?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Xpeng Dan Garuda Indonesia Jajaki Layanan Mobil Terbang Komersial Pada 2028",
-     "media": "gadget.qoo10.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMmg0dGRFYXNta3Fackw0cmRtaEszaUF1UmxVckw5QkwxeGtidTRiVXJ3SFJ6U3I3RF9ldUxfbmtOSXBLWjcwMkRiZkJ6enA4Qm1jcWxvY19mdGItdW1IZjl5eUVnWGQ1OE5nRkNTOVhnR1BWWTVPQzJrZGFoLU9Ra2ZXZnUyVGFQ?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Mobil Terbang Xpeng Bidik Pasar Indonesia, Operasi Komersial Ditargetkan Mulai 2028",
-     "media": "Akurat Tekno",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdU1DUHVpLUxrN2R4RnFET3Y2Y2ZLZXRfUUtkVzhzeXk0RmZza1ZreWUwTHBKYklRSi1xS1RJaGZiNXV0Tmp3SzIyZDdHT0hWcWhaWXc0VDlDMy1TTkpsYVhPN1ppOHlsRHhUYVl2eWZsTG96SWgzdURMSEpKV2dkMTgzTG9yM2ZhN3oxRUNSUjJjTE12UllKYUM1c3ZKWWE4U25tUmZaRndKZ2gzUFh2X3J5Nm14QUlBaHc?oc=5",
-     "tanggal": "2026-12-06"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "Mobil terbang jadi nyata berkat Xpeng Aridge",
-   "skor": 95,
-   "alasan": "11 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.9,
-   "jumlahMedia": 11,
-   "sumber": [
-    {
-     "judul": "Mobil Terbang XPENG ARIDGE Mengudara Perdana di Bali, Garuda Indonesia Bidik Operasi Komer",
-     "media": "Aktualita.co",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlplX3FSMlU1UUZST1pMRWFFaHFtMUhQcDZqVXdkUk9xdzFBem9VbWl5WXhnU1dDclBfTXhMbThLbW0zUW1lWG4xeUt5a1IxZkhWeGtoazFsX29sRzFQUzB1Y2wxRk1MY1VuSmc4MU9CdE5IRlBHU3dqVnJMajRaZUI4dEg?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "XPeng Peragakan Mobil Terbang Aridge X3 di Bali",
-     "media": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTTlSQ0kzbDhlSjktc3hVMnJFY3hpbnUyV2tJeHlMYlV2VnI5a1BER0xCbnVEQ0xFOG8zMHNDUEk0Vl8yS1FWTGYxa3F1akg2elVSMG5uSWxzbUo2ekdF?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "XPeng Demonstrasikan Mobil Terbang Aridge X3 di Bali",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TdXhaNVlhMENtZkFyQmNLODNOVENSVmhmTnhJMFBIMllyd2pVVzFYYlV2aXN3dmt0SW54Y3BzSFJES0RhVnV0bGE0N2ZqSlZQN3ZJelFMZmFfbVZuaDB5Yw?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "XPeng Uji Mobil Terbang Aridge X3 di Bali",
-     "media": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBheXRjWXhZWjluRlZ0OHFWUzhaRmlXQmNCb1F1ZWF1Z2N0QUFRZWdYNm1WY0F1NWFWNk1xWExUYkRoMFQyemxwZ1FreHI0djdxeG00dVprLVdhUFJNME5NZUMxZmJ4VlZHd19UUTJYMWk?oc=5",
-     "tanggal": "2026-12-04"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "Penghapusan Insentif Kendaraan Listrik Berisiko Tekan Adopsi hingga 22,6 Persen",
+   "topik": "Toyota Siapkan SUV Listrik Diduga bZ3X untuk Pasar Indonesia Lebih Luas",
    "skor": 80,
-   "alasan": "15 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.6,
-   "jumlahMedia": 15,
-   "sumber": [
-    {
-     "judul": "Pajak Penuh Kendaraan Listrik Berisiko Pangkas Stok Mobil Listrik 22,6% pada 2030",
-     "media": "kontan.co.id",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNjFOTmZXbjhncmpVcGlhSGNPUWs3RTB0RkRjbGhISTZzMWN3dFhCSjhPVTcwSFRtSWVzWVpKYVRUekgzbkZPaTZRODlCcThuWEVzUm5UMTliRDVxSEJ0OHYtX3VjZVdWMTB3WDdfMjEyU0xuUlpsR2MtZUNkV2tQVHN4dnZyckZoUlVvbVN0LW9oSlQ0djI2YXdmdTdqUVZLNjB1WXpvVVAwM3ZiRmd4TFNlaW_SAa4BQVVfeXFMTXVkeGY3dzlEMVZjRFpyWkVEc2VBdUZURDhpNWJGbWZlT2dqbVNxWnhOMGNNX2VfdmVXeEF5VmVyZk9FV0VWckpZa0k5OV91TGpuRHJKWkRJU1QwY0Q4QWR5OVZnV2E2YVJFRUZRN3U1anlya1RIakFlX01ZZTZ3QVpUTlUwWlhzWFBRV2N6aHNrc0xRUnk0QXRRX0ZqSnJONmpIX1FpSDRDM1JhbU13?oc=5",
-     "tanggal": "2026-12-03"
-    },
-    {
-     "judul": "Pajak Penuh Kendaraan Listrik Bisa Tekan Minat Beli",
-     "media": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EcExReUVlSlhiX0ticnYzRGtCcHFJVG9VT0J6XzFwQzFQdzJiOHQyT1dHWWhlOExWYXpkTFlvdGx5ZEpCbTI5S2t1ckFvTGZRLXVoR1pmdW8xSmNWdlZoWmJhREk?oc=5",
-     "tanggal": "2026-12-06"
-    },
-    {
-     "judul": "Pajak Mobil Listrik Berisiko Tekan Penjualan dan Bebani APBN",
-     "media": "شبكة تواصل الإخبارية",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0b2YxbnBUcUdsQzNmMFJMSlEzTHc0UG9tT3VGT2I1NFBBNmJmUWhtekR4NkxjQmxrNmdsN1loWF9UZy1QTFRfOUlFTjAwa2dpTXBz?oc=5",
-     "tanggal": "2026-12-06"
-    },
-    {
-     "judul": "Pajak Penuh Kendaraan Listrik Tekan Adopsi dan Bebani Subsidi BBM",
-     "media": "www.suaralandak.co.id",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91bDNxRVQtMV9IdEhzN21SWEJIWWpmemdmMnVjLVI3NkR1WDBqSzdEVHc5WXhQVHJwOVNfU3JLNmVMZFUyLUZJemdUY2VwQ0FnbU5XcmJJQTJLZ3JnYW95WnlMaXdOa2ZsREk0?oc=5",
-     "tanggal": "2026-12-03"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "Daftar Mobil Listrik 200 Jutaan Desember 2026, Ini Pilihannya",
-   "skor": 80,
-   "alasan": "12 media membahas dalam 14 hari, terbaru hari ini",
+   "alasan": "33 media membahas dalam 14 hari, terbaru hari ini",
    "umurHari": 0.7,
-   "jumlahMedia": 12,
+   "jumlahMedia": 33,
    "sumber": [
     {
-     "judul": "Daftar Mobil Listrik Rp 200 Jutaan per Desember 2026",
-     "media": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFJIN1oweGpiaG5WQW44WU9YVUVXT0N1cGdjZXBLbFAtLXlXUDNjNl9BU3FYaHhtbDBSMk1zTGVNdlQ3WlZzanVqby1qTFdOUWo4alEzb3BWMlZUWHlPQy11cTlLaWVRSUFCYkN5RHUxa0tCLWJzdjVVNXBFMzZwZThSQlVBcVdjN01lMTZkdWo3YVh1OEtoanBva2JlN25heVYtYk9HNTBBdw?oc=5",
-     "tanggal": "2026-12-03"
+     "judul": "XPeng L03 Ditawarkan Rp500 Jutaan, SUV Listrik dengan Komputasi AI 2.250 TOPS",
+     "media": "Oto",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZzROMVRaZ2ZhcmRhNzRDQ2U1SGtMTHYxMWp4SkttSHJTUXFJWk4tWm1iSmFLcEdSMXhRT3BvOXhzSHpWU3Z4VkhQNmlzdy1ndzNwQ1lzdm9wcWVWbG1YQUJidGNmeHFRMGZ2OTBweGxxd0hvMUhzZGVLaUZSSkhQLUc1R3Atem9ScHlfUDRlTmJfT0VkRk1lMGN1Y2hCRkYwVEwyRXJOdDBzUkF1MHfSAbYBQVVfeXFMTUI2YVd4OHh3dnlmWEhBWFFhSkhOWVVYdEFCSGkzWlM3c2xNQmJFOG8xTUxLNFkxSVBsWjI0X2loc0V3OUl0QUF3TjYzNkJ4cDBnV3dqV19wdlBpNTVyc3NrMU5EeEVsbm5hSmQ0WTlYSmhVTUhZeXFLeUdwbHJ3d3ZqbjhGbkhlYzAxWUYyLTFHamIxOFRLMC1DVFFVTW9Icm54bEp4cmFxdFBJX3hJUHRtRFRiV1E?oc=5",
+     "tanggal": "2026-12-08"
     },
     {
-     "judul": "Mobil Listrik Rp 200 Jutaan Perluas Pilihan Konsumen",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GZmNZQkxNLWVfWXRzZW1rTHZ5QThLTG5oNW9aNm52aHlUaTRVd2dXaXFrNm5wQWJRY2lfdWxDY0FNRC1jckdENVZJcjB0RU9keVZzRmEybw?oc=5",
-     "tanggal": "2026-12-03"
+     "judul": "Harga Rp500 Juta, XPeng L03 Punya Komputasi AI 2.250 TOPS",
+     "media": "Carvaganza",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTA1RkJBUlo5a1liVmd3QWlJSnJzVEVZZkczVnRfc24zckJBWEhqZDRpMTk0RU1KLUtJYTVOVG1fenItM1VuVEFSSEV3SjZ4YVdjbTliczZZMEROMkJvVGtWZmpaRjFNQlF1YjFDVHhIVTNRTlp0RENQRHBBeVlsbHZKMEwwZ2M?oc=5",
+     "tanggal": "2026-12-08"
     },
     {
-     "judul": "Daftar Mobil Listrik 200 Jutaan Desember 2026, Ini Pilihannya",
-     "media": "Moladin",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkUmxLckZtNnI5SERlWWI5ZXRkNjlmdE1hNC1uNjVaWlJzcFhLbVdxMm40MkhDOWNCZ2w4T1pVTnJrVk9TSzB6MU5mbFZnTFVCX2JTdGVxUng1V2dKMW9wX29GX3FLZGxlVUM0NUp0RHhDTFhXLWNOeHkxZw?oc=5",
-     "tanggal": "2026-12-06"
+     "judul": "XPENG L03 Siap Masuk Indonesia, SUV Listrik AI Ini Dibanderol Rp500 Jutaan",
+     "media": "autonesian",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnVYSWhiVjRnY2tYSTNiM2xib2l0RDltMjhSaEc1clpvXzBBbUhVcjB1NXlLZU5IazFYd1o3SmZwbTVDbGhXZ3VkMFdNaFBmbHlJMHI0TWFMVHZKZ005aHJHcXVsQ0l1NnJTLW11U2s3RGVzZTF2aV9mU1BOSGNrcGZINmRRWEp1R0FWc01OSG5fVDhwV2FMWHk4SVNGTkdtUVhwcE1mOG0?oc=5",
+     "tanggal": "2026-12-18"
     },
     {
-     "judul": "Mobil Listrik Rp200 Jutaan Desember 2026, Ini Daftar Pilihannya",
-     "media": "Moladin",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14RC1vVFM2VzlqUGFOT3RFejBzVDk1X0F0c3ZNckZBYWV5NkRvNU9lRWVuV01CeDRjOXl4Y3hBTUhiQlAtMXZ0OXVocDFOZUNQaGotd09kS1JGZmV2emNQSThVTVZWSVdacEtiTUV6RFlQVTMw?oc=5",
-     "tanggal": "2026-12-05"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "mofu",
-   "strategiFunnel": "MOFU (Menimbang (consideration)). Pembaca yang sudah tahu dan sedang membandingkan pilihan. Beri data, tabel, dan alasan jujur. Arahkan ke halaman model dan 1 artikel BOFU (harga, promo, cicilan). CTA: tanya konsultan."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "Kok Bisa SUV Listrik Honda Cuma Dijual Rp 217 Jutaan?",
-   "skor": 80,
-   "alasan": "9 media membahas dalam 14 hari, terbaru 2 hari lalu",
-   "umurHari": 1.8,
-   "jumlahMedia": 9,
-   "sumber": [
-    {
-     "judul": "Harga Mulai Rp 217 Jutaan, Begini Spesifikasi SUV Listrik Honda Alpha",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVBJbHIxaXJFWEp2aDNUdm93QkhlcVl1bTM3eEF4U2x5RjZWZVE5OUpiVmthWGpoQ2cwMzdNdVFrYkxRMFpFRUZsdmlyU2Fyal9HeGJWWC1xd181cl81OVQzak9GLXNHYXpfblV0anhiN1NENDlzWFFaOWQ2SFBRemlHRzVlSFpjYkVpR2tSZW5KVGhCVm1ZVWt6NmMzMVVOTTExWVZsY253REhtaDlJNzNTdl_SAboBQVVfeXFMT3Q4bWw1VmZ3a0s2LU5vNloweGxQS3ZLbFdPOEhlY3dKcE1pQjVuYmdicTF0aklWU0Z6X0ZJb3Iwdk5xSDlkSlcxYmk2WWxXWE1vT3NRdy00d1NDckhXRk9vQTRYSmNSVWJGUTUyMFk0bG5YcHBnNjRadTVRbjdFV0lZQ0NEbDVFT1FCRk02a2NwMHhiR3p6aEwyR2FLODFMaERrRkx0RU01Y2hMb05ySEdkcUtoOTZoOFJB?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "Kok Bisa SUV Listrik Honda Cuma Dijual Rp 217 Jutaan?",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeDdWaldqekhmSjcwUnZodlh6eTJXMTNzYmlwMUhBWmY4TkZTQXJvaDIwaGpBQVViYkhGY3BhVWdob2JsSmV2MVk4LU9iX0hZTWxWM2dJWnZ1Y2pSLV9yeHczOWhfTE1Ed0NieGhyenhCWUtHTS1Vd25wd2NDZF9Dd190bzQ2S19aaGp6czh6OHEteV9iTU1mT1M0bWkxQknSAaQBQVVfeXFMTjNiY3RtVDUtYk1NQmhuc3huVF9wdzZqeEJHeDAyNFZzamxReWRGcURmVzRLQ3ozSmZpNTlTTzgyRDh5WlJJUnZUaHEtZTJPTi14alJZY3pZbjBsb3hxSGkwNWJJdkRvQk9DR0tYTEdyRHhpUjdYM1ZBQzRHMzE0aklObDRtQVoxcDBRaGgtcUpzZUwtYUJoTzZ0N0I1T1RvY0c3a24?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Honda Luncurkan Mobil SUV Listrik Alpha, Harga Cuma Rp 217 Jutaan, Kok Murah?",
-     "media": "Informasi.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEpyUlJvUVlOSTg5cGVOX2VGYnIyWFo5c2t2QlhNUnZCTHozaUJUeE81VVIzSzU4cjF4UkpBOEVlMlpRUXFOa0hJVzFvaXZSMlo2VThSc29MM1d4SE1sZlBkNWNpWlVfdkgzVmRoS0dMN0dZTURpUTBaRWluanJnR3AwTF9vLXA3T1VEWjVRM19icjNUQzQ4VWVsV09kcTA5T3kycFJfVEFobHhkM2ZfaFNETHVrWENy?oc=5",
-     "tanggal": "2026-12-03"
-    },
-    {
-     "judul": "Spesifikasi BYD TiTAN 7 DM, Harga Mulai Rp 600 Jutaan",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnRDMVdvY05OVDh2SDF1cGQ5RFJCYzhUX2k5cWlkTGpVdVFpbkFSWk9GZkUxU2pRck5ncWVvUjdXaldPNG5jUk9rbmJPdVVKT2JYZXZOcUU5R0I4bWNhd3M1VUlJaXBCM1A3TmZFQUI5eGl3QVYwV2FsUUQxYkFoaGZvVG0tWlhURW1XQkVJYWxYY1JBcnfSAZsBQVVfeXFMTUM1UV9KdjRqekFCcTJxYUxqTVFtZGl0NE5VUF9wNTRnNHVnRXZ6TS1jUlJtT1VyWDJCSy1yUl94aFc3VDBlU1BPUUlwZDVEM09nekp6N1F6ek9kc2k4ZWdoYlBEc2ZzZVd2YjVkdUFrQjJvTV95UXFVZFR1YkRKY1JHS1pxbTdCYUJrNzU1MWM5MjBmSVZhZW5rSms?oc=5",
-     "tanggal": "2026-11-24"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Ada unsur harga/angka: pakai pricelist atau sumber resmi, jangan angka dari berita.",
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "Pustral UGM Usulkan Pajak Mobil Listrik Bertahap Mulai 2029 hingga 50 Persen",
-   "skor": 80,
-   "alasan": "12 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.6,
-   "jumlahMedia": 12,
-   "sumber": [
-    {
-     "judul": "Mobil Listrik Diusulkan Kena Pajak Bertahap Mulai 2029",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3Q3QThleFlvWm5WUUFhdkJHeXM4UmVTc29LX0kwR2NEdTkyQUFvVXhHS0dNYU5Wb0xLS1Q3UzZ1SWxYYzNla1RFSlNja1BWVlMyRnYxQm5ZRUgtanAwMHBoWVVJdVhrcTlTZTlkWlVpTEI2eXplRldpcEEtbmFWWXcxUWJhb1pIWWQwQTRQT2lJTU5PY2xta2dwMXktaG9EdEHSAacBQVVfeXFMTjEwc0k2VDEzb2hxVmVOSktQRHl6Q0g2Q2ZtbzBYSkkyTm9oRzJvZEo2cDItX00xb2xJTGtMV3ZTVUI0d2JRQ2FyZ0p3bjdKSHd0Z3hoaE9rV2FKZ0hieTZtRUktd2ExSHFOYWo1OHpYTDBCQW44MnlkdTlmNldyblhDSC1qQ2dCWkl0ZXBRNExBX3ljeElBTHZjNnNxN3ptT0dLREROQXM?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Pajak Mobil Listrik Diusulkan Berlaku Mulai 2029",
-     "media": "CNN Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlp6dFY3ejdsdEVRc3k5M3phdTUxTU9BZmJxcElYT3pRdGVEZ0JSV1ZaaGpTbnpnT3NHUGlndHZVTkZyVWxpNHN1ZkotUUNkZ25aajhDUzlWTU5KTmJ4c2pMZzhjc2M4MU1VTjRvZ3NDNFU1RkRrbFY3ZjdFMTlFcFJncUpjOER0ODd1YzkyNDBtRmYxRGRpazZqR2dnYXJuV25QdmtwSkFQaDlPVlh4Z0NEdw?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "Pustral UGM Usulkan Pajak Mobil Listrik Bertahap Mulai 2029",
-     "media": "infotoday.id",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtTXhTRUg4OHFCa0dyeGpVWDV4dEdXWDBmT0JrN1BQZndEZUxQVUxwQTlnVG1ody1jTTlqVHNTTzUxMXAteTRoMHl6cmZuRnd2Qk5qemxobl9INnkwS3lnWkYxRkpJSEhHamc?oc=5",
-     "tanggal": "2026-12-06"
-    },
-    {
-     "judul": "Pustral UGM Ungkap Dampak Pajak Mobil Listrik pada 2027",
-     "media": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyenBLT0VPb2haMmFJNGc4UlctTGdEUDF4OUV2cGR2djJxRkhDNFlJbGo4MUcwcUo2OW0wOGN5THdZTmR3MkVWNy14UVY3Z1czd0d5Z1dqenExUUxhcF84VU9n?oc=5",
-     "tanggal": "2026-12-06"
+     "judul": "XPENG L03 Siap Masuk Indonesia, Harga Rp500 Jutaan",
+     "media": "GarduOto.com",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHlxWGM1TmxYeXNHYlFnWFJkdEFDRW82RVdKNm1NcURlTUZFdkc1R01nZ1pwdk5kR2xZbXpBOGpfLXlUVGwwaHdfNnFzY0JzT2UzbUlWbjdXM0lhSDhZYTROZEpyT0JoTG5vd1A0RWFwQm9QQk8taTRfRE82dl9aRkVuOFIybmU0?oc=5",
+     "tanggal": "2026-12-07"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -275,164 +59,35 @@
   {
    "jenis": "berita",
    "kelompok": "inti",
-   "topik": "Kendaraan Listrik Jadi Tren Masa Depan, Seberapa Siap Indonesia Menghadapinya?",
+   "topik": "Tutup 2026, Xpeng Indonesia Bidik Penjualan Lampaui 3.000 Unit",
    "skor": 80,
-   "alasan": "15 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.3,
-   "jumlahMedia": 15,
-   "sumber": [
-    {
-     "judul": "BYD Siap Penuhi Target TKDN 60% Mobil Listrik Tahun Depan",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2JHd19XOHN4UVZrODJRQUppMVpGc1pKRkozWEpoQ0hVVlpDR09EblhlTDRiQ2JmX251LVRLcW4yZDZzR010anpicXBiR29Xcl85WDczYjBGNXV5WE5GcUFaTnJnWm8wMGVwcUhwbFBQbEpMNTQxdy1hbGJoeVhCcmYzMkFHN3FEQ3lDblBGZHJ5LVRwenEtRlVlSdIBoAFBVV95cUxQQ3BBczhOWmsyTGtJaTBZY2FBdU5oTDZ3ZUVWVVF4NHpvUHNxM1pCTFBLTUl0MDJSNWtKLUMyVnBRS0NjV3R3RTZfc0djbEhDZEozOTNwSFV1MFBBdVdoVWdwUGNBQ091SmIxSlBzY0pfM05RTWJrNlZoX2NOOXY0eUlZSlhpMlc2MVM3WlRUMC02Y2JOX2dmUTZxbzl0bjJM?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD Siap Tingkatkan TKDN Mobil Listrik Menjadi 60% Pada Januari 2027",
-     "media": "gadget.qoo10.co.id",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmlPeTdBOW4ybmFTWjBhNkRGNXNJb0xNblNkb2JEMkxZQnVZellEUGtpZ2tTQmQtR2N3UDU0MGU4b005ZzlfSTI1anNBU2hDYVQtT1I0eUVxYW00Y0xjdTE2X3FCTFpCTEFScTNDRkIyYmlYZmVRUW1NUWhneEYxV3pxeW9uNklGWTREWkpPbW9FdXdS?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD Targetkan TKDN Mobil Listrik Naik Menjadi 60% pada Januari 2027",
-     "media": "gadget.qoo10.co.id",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc0tJYThPZldVenh1UWw4TlB2UHhPMUdPUlJZN1ZPVE5aQjJpNGVNV1BLRDFCdHNFTXV5OEJRZHdwNUVUNmNJbWs2c0xCUzQ1NnowLVpiLXRteW5mM2o0Sk4xajNXblhtV08yVC1qNmp2V3JvVU04RkNMRVliMG5iUXhjLUpLRnBVdkpBb0JoRk4ybjhyREJB?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD Siapkan TKDN 60 Persen untuk Mobil Listrik pada 2027",
-     "media": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82MFVPbW9memN4MlpZd1FiX05oWENkRk5CRk1YR3ptZ2FjLS13TE5CM2J5MDZneDhCLTVPUzZXcmQ0YmNKUTJhdnA3UHNTVVlxYTFQSDZDQjhEdnp1bEhLQ1ZuaUxrZXc?oc=5",
-     "tanggal": "2026-12-04"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "Banyak Mobil Baru BYD di 2027, Semuanya Buatan Pabrik Subang",
-   "skor": 80,
-   "alasan": "15 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.7,
-   "jumlahMedia": 15,
-   "sumber": [
-    {
-     "judul": "BYD Siapkan Indonesia Jadi Basis Ekspor Mobil Listrik Mulai 2027",
-     "media": "transportasimedia.com",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd0hVUk5RR1dIbjE0VjRacEoyVEZDN056WGJLYVRSOXlFNDFnczhiNDB3V0YtNkw5cjEzb3g0TUJ4QWlUUDZmSlpybmFsUUR1TEtvZU5jSXdHWXphcGNXVl80Q1JqUDlSQjlxaXVDVnBmU2I3VkpWS0V2NjhteWpqTFQzNWlLMkw5OHA3SE16NWcweEJJUUJ5dEVwaE5YRXVFc0xUbEc4YWdMZzQ?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD Siapkan Ekspor Mobil Listrik dari Indonesia pada 2027",
-     "media": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53QTJWWC1HaW9GeWczb011MWEtNUJmelpDX1hiVHBxVnJDemprU21OcVpWZV9PVUpOeW5senVGZUkwVkxzbks3RVBRM0lNbVhuRVlsYmFaRGZxT3h1d3R4bWt3?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD Siap Ekspor Mobil Buatan Indonesia Mulai 2027",
-     "media": "Liputan6.com",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEMtaVY0Z0c1eDI2c05nNzRDVnRQRG9yN29mbW92RlRpcjFpU3ZaWm84MjRWbFZ1QTNIeDBsSWFhX0o3UG1VUWM0SnRRcEU1YVV2LV95TnVNdlNmb3htci1lZDFsUWNCbk0yaU81TmVDYkpVcjRxdFpCY3dvS0tHR2dCd2x5WmJzdlhBemtVWG9NbVBSQ3lPckNRSmrSAY8BQVVfeXFMT08yU1Zqa1F0QkVFZFpNRHJMNVdZaXpERmVpMUFONnBjYVNKTVZxMkYyTy1KX3A2clQybHl0TkVKVGhwMXFpQUZrRW1Pd21Gc25VcFlreUZhQS1LWnJjT2lCd2d2ZURZbW1KRHZhUVlCOUJyNE0xX2JReDdZd2VIOW5FWnctQmhHT1RZNEZsTXc?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Gaspol! BYD Mau Ekspor Mobil Buatan Indonesia Mulai Tahun Depan",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHR1eHZTY0syODZGeEVJbzlSOTlEcE1XMUNybklrYWM3MENxNHBPZkU3enN3V1BWTHJMYTUxN0ZVRkJFRXFRSlg0MElmckZIYjk2eTYyVWtEVlZRZVFoUDhTczYxMDV2MzRMdG9Qa3ZLNEt1TXc1SWN1VnAzRDFpTVN2QVViSjdleHNZZ1MxWndSazdQd21wLVE0dktJdUpKd3ZN0gGoAUFVX3lxTE1BTWNRZnVyWWxqWGtrZENaUklKOFpOcEFob2xZeHVDTGVObHpaZ1kyY1dPRVhlVk1UVm9MSHg4aS1sNmNTVkdyelhBak91TlZaVHJoMVRIakJKa3ktRXo2Z1BoT2RYaWROYU9ENGVlUUxCZ2ZHb0FWdW9PdDdheGkyX3IzQWE5OTlDYVhvTEllcjhOczVFRzN3Wk9SX2N0OHRpaVljTGhiUA?oc=5",
-     "tanggal": "2026-12-04"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "BYD Bidik Pasar Ekspor 2027, Kini Kuasai 37 Persen Pasar EV di Indonesia",
-   "skor": 80,
-   "alasan": "7 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.4,
+   "alasan": "7 media membahas dalam 14 hari, terbaru 10 hari lalu",
+   "umurHari": 10.4,
    "jumlahMedia": 7,
    "sumber": [
     {
-     "judul": "BYD Catat Penjualan 60 Ribu Unit pada 2026, Kuasai 37 Persen Pasar Mobil Listrik Indonesia",
-     "media": "Oto",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVk4NzktSVRfZVhwRERhODU1NUY1LUR3b2tTQ3QwNnBsTGU1bEJnLS1nY1E3YzFuV2RnQnJpSXRSREJVNDFwNlIwMlE2RzZqT0R0MXlmeE15SUZZcnZSTElsblYtbHdhV3pQeFlGTzJUWkhvUW1kMW5qWFZRak03dlo4UFRvaGc2SmRhNXZZUzdBT0ZiRnNrVndOeWVQZVc2OVFtY1cyX2o5a3ZfTmxlYTBrelBFaUM3NzlUTV9qa9IBxwFBVV95cUxPTVpscG9QdGEtMHE5d3Q4Y1dTSWxIN2Vid21INzFiWnBmdlp6Zkk1dzNsZnBLengtQ0JWVURfakFWSXdLZ3hkdnhqaFRwRnZyeDBfcElmUFFIcGdhNEczYlBNcWJobmRiZVZYRl95ZFZQekxocm92TlZGYjZvYmV1cGFJTmc1Mlo0ZkN3TENRTVQwLU9oRnM4X3hiRjE5ZVZVMTVtb3Rhb3ZDM2NvWkZxWldxWDRUekl6YkZseWV4QXdVNkg2OVlv?oc=5",
-     "tanggal": "2026-12-06"
-    },
-    {
-     "judul": "BYD Catat Penjualan 60.000 Unit dan Bidik Ekspor 2027",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DOUQ0eXZIVHk4RlRBYXRFMllTLU9MbGhYNVVkbnh1UzNqTDRpV1ZZU1kwTG1QZlZiV3B2REFkZFNoRXd2U0paLTVWWkswcklOZ0NST2t3MWs1emM2OTBYRVFubHozQQ?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "Penjualan BYD Tembus 60.000 Unit, Bidik Pasar Ekspor Tahun Depan",
-     "media": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHVfVnF0TzZ4RFBVMl9qdE9lV0NmdGJ3cmFVNHZ2SDVrYXVfblQ5emg2ZDdIVElPYWlaaWlnajBlcHJiRWlPVmFLRUVTUVJwelhWX2dMNnU1eTB4R193RWhBenlJVXBfOWtQUXJDY3lJcS1ONk43bFdRbGs2cGQ0X3dfTmQ5SzNZWDB5ZWN0cU01XzNBbDdFNTk0RURHR0QxaVpJYnRReF8yRlBHYlVPVGZUM0tVVnRx?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD dan Danza Catat Penjualan 60 Ribu Unit di Indonesia hingga November 2026",
-     "media": "Akurat Tekno",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORTQ3NUtTOWVMdmhkV0l1NS10ZWx5S3BNbHBQQi0zWnNoelQ3VmItT1A3MjZXX2lJaXVBSWFZdzhEX3NPNjhQOVN4Y3E2eTk1UkRZUWx3Y0JMWWt3VUVmcHpybWVMR1Q4RTM3M2hwbkZsYkZ4Z24zSkpPNl9hNUU2b3RxQjdaNVM1aTBGRXlzUldYSGZ4QXNWZ0xKalRSb0w5bUVLR09Jc3RfX00xME9UM1J3?oc=5",
-     "tanggal": "2026-12-05"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "BYD Titan 7 DM Raih 1.300 SPK dalam 13 Hari, Ini Teknologi yang Jadi Andalan",
-   "skor": 80,
-   "alasan": "6 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.4,
-   "jumlahMedia": 6,
-   "sumber": [
-    {
-     "judul": "Laris Manis! BYD TiTAN 7 DM Dipesan 1.300 Unit di GAW 2026",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkhKOG91Z2M5Ujl1NzRzejVqNHZCQXZvaW1LMHlldlkwZkZGa2tTZWgtZUhVVTNsMlBTSjNGY1pjZ2pvLTBNbGVqN3BOczVHZE9KVkZnUDc1ZWd5U0tnZVlZOEswNEc0U2NTYjR6RkNGQjlzR0tWZkFrLWdlMkhzQmI1MmdtYzN4OURTSWFRX0dqY3d0a2xONGg4Vl_SAaIBQVVfeXFMUFdGUElkQ2lhZ2hHcXhJUGJ4YXcwSy1NQkVuR2ZOb1BuOG54TDl2SnJySDFSRi1fTUx5YlFoeVJmakxYZ1JMakpIWTc5M3VlaVpVd1BFUkRvTGZhaGM3bzUwRDJDTWJFYXJKdE8wN2d0WDN4cTU4U0RDd3ItZmlmd3lZZHVkdWI0SlFFMndkdl9JdTh6MUhLLS11Q3pmRDVkTjNR?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD TiTAN 7 DM Raih 1.300 SPK di GAW 2026",
-     "media": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZGNMNVhjOWMtbmljalJlS1lfdnpYMXgyT0ROUnZNTHRYMEt2eDRFWDczekNyb1J5LVdPU0tWWGFPRDAxY2VHcmNXRk15bjRwZ0ZYYVhjU0ZSOFhqcmxB?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD Titan 7 DM Raih 1.300 Pesanan dalam 13 Hari",
-     "media": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WNGJ0MWFJZk1HV2xuVUdjUm81bUxVYXVHS3NOUGJfa0R2UnhiMWxCbUwwV3NIRGdwS3EwZXo0by1sREZMYW5PZlUzaGNJSDRQX1R3MjFGM3hlb1U?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "BYD Titan 7 DM Catat 1.300 Pemesanan dalam 13 Hari",
+     "judul": "Xpeng Catat Penjualan Hampir 3.000 Mobil Listrik di Indonesia",
      "media": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BWHh3YV9JOXVwQV9ZTFNCVTRmT1NnTHcxdXJqdEt0VV9CQjJ0RDFMaUttektFVVVySjJCaGZhd192N2tXLUlfS2lCanBYQWlpWWJwTFVNU0FiUkluLW5zR19MdXc?oc=5",
-     "tanggal": "2026-12-04"
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xN0JzV1VDRXR6b0IwVF9MdHJOTl9mT1diYzlob3J1OE5RQl9rRng2QWZrMHQ0WGNBdnVaaHdVcDA0dzBjbjBVaUdCVEluLXF0LUdkbUtEd29td255MnJlRWVNTzl6TkNiYjkycndJWDg?oc=5",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "judul": "Xpeng Catat Penjualan Hampir 3000 Unit di Indonesia",
+     "media": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Fald4bVpLTmE2RFNXMkgyWVJrWGFBalpfSjJWTHdib0xoMHFSTWgwazFNektOb2Jzcm9KVFBHNmtCQnd5RWxBbDk3TzE2dzZwMGxsVUZuN3dIWWFHVjFJQkw2R1dBR2Jicnd3?oc=5",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "judul": "Tutup 2026, Xpeng Indonesia Bidik Penjualan Lampaui 3.000 Unit",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONjZ5N2w3bjlPdGY2d0lPeFBNc1d4aC1TbXpXNmJPbGtMRDBZeFJrNkdXNm1CM3BXVlQ3WVMyTzJnOFVkZk5URnJpUlpnamhPV1pPTmtpRENBb0ctU1M2cHo3cUZHRW1pdVF0Zi13OUxkSUYteHdGNldieUlLamVqdmtWNGlIbDZQN0E0elctTFRONFFmOGtaNW5LRi1PVHgzdURPeW90eFdFQnBub0szckdTOWtDQQ?oc=5",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "judul": "Xpeng Indonesia Bidik Penjualan Tiga Kali Lipat",
+     "media": "Liputan6.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXVBNVcwbkNfVXZxanZlMEtvOVNlUXVNZUVQdzJPcms4bFRVN0cxdENBYzR4ZFE4ZF9mNk9OVHJ5Njc1bWlseHBZb05NdzN0QlJuVGRMTzBEVHhKekx0RV9SRUtUU045MllXdEdndmo1Q293WVBwa253UU5VV0FNdlRsckdjUDZyemhLM3Y2LUJMN1FhaU9EMlBn0gGMAUFVX3lxTFBUejdGemFaQkdJazhnV3duVWZtdi12MkN1b3RYNzBFZmZSeFA5N3hTVXp0QnptUnBtaXlnUDh4dWJ5LW90U1M0b2lSSTlCYTA5ZFpfc2g2RkU2X3NlYjdKaUVGaktwRmlXekxJTEZ2NUZOZUc0bkZndkE4TWZZUk0wcHpRVDRqbXpIUENn?oc=5",
+     "tanggal": "2026-12-09"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -447,79 +102,35 @@
   {
    "jenis": "berita",
    "kelompok": "inti",
-   "topik": "Toyota Veloz Hybrid Raih Predikat Mobil Terbaik Forwot 2026",
+   "topik": "Xpeng Pamerkan Pesawat eVTOL Aridge di Bali",
    "skor": 80,
-   "alasan": "11 media membahas dalam 14 hari, terbaru 2 hari lalu",
-   "umurHari": 1.8,
-   "jumlahMedia": 11,
+   "alasan": "8 media membahas dalam 14 hari, terbaru 9 hari lalu",
+   "umurHari": 9.4,
+   "jumlahMedia": 8,
    "sumber": [
     {
-     "judul": "Sebab New Veloz Hybrid EV Sebagai Mobil Hybrid Terbaik Terpilih Sebagai FORWOT Car of The ",
-     "media": "PT. Toyota-Astra Motor",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdFRTVUY5WDZKLWZGaENkdlROUmhheWhTTlMtTHNQSVBGbzZGRjFMVmN6N2ZVN2hpUUpmY1Bla0NGWVJobzZZUHNDLWpzeFFHeVV1Tk0tejVFM2I1aHg3VTlwaXpfLVlWb19XZ1lSdmlPTzNMWWNJLTF5RWJsaUQ5RHI5Vk5TWUV6UUNLTFVuSWhxRmxfM1MxbjFlZVhRRmlCNE01ekpvU0lQZEF1T043Mml6WDFCWXR1b1pZMGp0djR6ZWlzTkxfS2ZiYTh4NXIxeXBPaW81SzlGd2NvRU54eFJRVDZuVWVfeE1waERraHd2R1pMV2RGdUdLdU4?oc=5",
-     "tanggal": "2026-12-05"
+     "judul": "XPENG Pamerkan Mobil Terbang ARIDGE di Bali, L03 Siap Meluncur di Indonesia Januari 2027",
+     "media": "indoposco.id",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1ZWeHlBdkZwekk4bzU2M1BqTHZteUhDWTFMYm5CbDRzd3psR2xhTGEzY0g5R214NWpsSDhnc2xNUzFWVjhWVlIxQnVlbS12a2NJSjN1YkhzUUI4Nm1MY1RyVEtWLXA0T2ZyUjBQUnp1VXM4eURQMVA5MFJuMHctRmZCaU94WmZaUENLQWhNQi1WUEl5aG5yVlJJZzhBbkh1bzNXb1RQeG1FRTNKNm5pMHZjQ0x1bm9DME11TA?oc=5",
+     "tanggal": "2026-12-09"
     },
     {
-     "judul": "Toyota Veloz Hybrid Raih Gelar Mobil Terbaik FCOTY 2026",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVT0hxTEozYlpCTDF2MXY1cHdpbHQtMFcyRWpYZUFIT1VjTWFzSnh4bzZwdmpyV2JKTHluWlB0enVCNV9pVG1CQmFkaF9sckNqVnZSN3RQeGtPMjEzQjRRSTJOVEVsQ1U?oc=5",
-     "tanggal": "2026-12-03"
+     "judul": "​Xpeng L03 Meluncur Januari 2027, Harga Diperkirakan Rp500 Jutaan",
+     "media": "Medcom.id",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWU5aZFRnaVVtS2tVSUh5c3lUU3lOeURBZ2phb0puRXB2THBkSURha0p1SHBOaVl6Y0ZRam8tVzlicEVNWHZlVWdzUWx5TlNfME53a2lrZ2RVdVFPdWhyT3BnNHhMYmVNdUFmd1BvWTlRLWE1OTBFQXVyZlJoSV9Jalc5VVNHZDc1WGhxVkJfSjdURU1nRnp1NnllREEtRV9ueGtMZXp5dFFBNE4zUEE?oc=5",
+     "tanggal": "2026-12-10"
     },
     {
-     "judul": "Toyota Veloz Hybrid EV Raih Gelar Car of The Year 2026 dari FORWOT, Sapu Bersih 3 Pengharg",
+     "judul": "XPENG Pamerkan Mobil Terbang ARIDGE di Bali, SUV L03 Siap Meluncur di Indonesia Januari 20",
      "media": "AFTERMARKETPLUS.id",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaDZrekFTMkhHa2drdlNHaWZkZ09DVGZDOFgwQkRqZFNuM1huY3Y1eVk1MjhIVGRFM3JhcWJ3Z3phaFNGNXQ1cG5ETWlBblVIUUp6bXNaSUhScVExa0dVbnlaVndmTnBfVF9IS0dlT3Q5OTFiN2FOdUUxN3hYYkVIUk45Y045cVZXYlRsZVJFOHBxSlB6VFhpWnZIX005SVNld1BVQnEyOTZELXBSREJuTk85aHQ3X1hCUU1fa2xEVlZZeFlLQUJoNWhQeXMzcU1JaXc?oc=5",
-     "tanggal": "2026-12-04"
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPXzlSWnlBb2NmeGhSNXAzZUFvaUtxM2t6NkxYZWo4cVEwM1diWmpid0pOaHVLbmMxa05TeUlMazNGcXgzSmFZb0ljQkdHcGdhSjllS3Fxb1dFT09BYTVnQXZVaWl5OTdGcTA0TjR3c0tmckMyMjdJc3ZfVmdYVjlNOVNCNV84bkZRRm1rVEE4cl9GVUh2VW9jV1Y1OS1wTVVaeVNoLTJpaTJwRVVGYkxWMElxNUZ6YUVzOFdyWGJDckRPWVE?oc=5",
+     "tanggal": "2026-12-08"
     },
     {
-     "judul": "Toyota Veloz Hybrid Terpilih Sebagai Forwot Car of The Year 2026",
-     "media": "KatadataOTO",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYldubDZoRnZEcUJkbl92d0VlWE5YYVFPVURCZjBOcnJWOW5JZDhDcEhnWnMzbmxlNDE0WUhCYW5jbzBpODFaSzlENm1mb0hKNGhGblVfcm9JVWxCSU5Kc0plSHp2SjdDTzc0TDhYMEIyckd4RXRoNFc4ZF9ERTJVNTZteTFwdHpCR2JTSDg1YzFYbkctTjRsdnRWUFl6QjQyNjV4akZ5eVROR1Vj?oc=5",
-     "tanggal": "2026-12-03"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Klaim perbandingan wajib bersumber dan tulis standar pengujian (NEDC/WLTP).",
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "mofu",
-   "strategiFunnel": "MOFU (Menimbang (consideration)). Pembaca yang sudah tahu dan sedang membandingkan pilihan. Beri data, tabel, dan alasan jujur. Arahkan ke halaman model dan 1 artikel BOFU (harga, promo, cicilan). CTA: tanya konsultan."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "inti",
-   "topik": "Dampak Penghapusan Insentif Pajak Kendaraan Listrik di Tengah Krisis Energi",
-   "skor": 73,
-   "alasan": "6 media membahas dalam 14 hari, terbaru 3 hari lalu",
-   "umurHari": 2.5,
-   "jumlahMedia": 6,
-   "sumber": [
-    {
-     "judul": "Cek Pajak Kendaraan 2026: Aturan Baru Mobil Listrik, Insentif Daerah, dan Biaya Transisi E",
-     "media": "bataviapos.id",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFVNUEtWR1hQaHcycjdXQUx5eE9hMzhZV0xLNWJOakFkSU13WEdtUEo0Mm9hTzcySWtXT0cwZldXb21adGs2WlVQODJpLW1JZDlWcUxqY21pSWFQQ0toT2VYajJ2NXdmU2l2M1B2c2RZNW91NXlkSU42bGYtUEsya1lxUnNqdXF4ZVZnVWRONnNYemxTUEZQOWUtVnMxQUVOMVpuZFM2V2xvcExaWWlzRnF2M2NpNURzTEkwRzRhRUo?oc=5",
-     "tanggal": "2026-12-03"
-    },
-    {
-     "judul": "Dampak Penghapusan Insentif Pajak Kendaraan Listrik di Tengah Krisis Energi",
-     "media": "Prohealth.id",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDRqYzREeWlqaGE2ejZOakZzYmJaUEdXeHJvOGZQLTZMejRYbEZCVkJMVW84cU5EeHBNakNneFNXck5XdURLVTREc1duY3NXbFhWQW9Ra2tENGdqd24yY1h2Y0F3dTlaSFNROUZqay1mOE56MkpJd2NqQWRYN3B3OHg5RXBQc09DUEJTaW5mWVRUMS1LQWdZaG5TbTVLUQ?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "Daerah Tetapkan Pajak Mobil Listrik Usai Aturan Baru",
-     "media": "Peradaban.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qbXBvalVaNjlWdDIwVm51WDRFM1VQRzI0T0dfUkhiNVZTUS10UUdJZkYwSXdOaXZmQmpaVTZDSl9taVVYNlpjTGhpcEctd2tmUUtsV0hKVDd4WGVYeG5WYlRxUGp4OWc?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "Bedah Dampak Penghapusan Insentif Pajak Kendaraan Listrik di Tengah Krisis Energi",
-     "media": "Mobilinanews",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFZsM2RaLWpvYkFhRzZWeU1PS1R1SzFYYlJ6TDRlU2U4X2JzRmV6U1ltRXlQcWI3QWxiQmxhMGJFTWNPV2pBV3lodmpybFVEN2FMbElfVG16b01BcmpwUjBNd3lGZ3d4M1QzMlpES3Z1dHQ4bll3V3FraS1DSnZNQUJNeVQ4WFFuTU1uNWpIb0lsYmgxZk0ybzJqMDNrd0JPU3dRWDJTUXBTMEZpcFdGLURpQ1ZZWmZYMFd1U0FKTjhyZVU?oc=5",
-     "tanggal": "2026-12-04"
+     "judul": "Xpeng Indonesia Jadwalkan Peluncuran L03 pada Januari 2027",
+     "media": "www.suaralandak.co.id",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RYlJhSlE0dWJjcWNobUJycENJMUREb0d6cFQzZ0RSMTVoSlBEbHhadV84MlRwc1dXME9PcThUN25KSE1CTUVEcWR2cUdabV9qYnRnQVIwSm9rNlk5aE9rZVpJZ2NuRmpISmlwS0VB?oc=5",
+     "tanggal": "2026-12-10"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -534,35 +145,35 @@
   {
    "jenis": "berita",
    "kelompok": "inti",
-   "topik": "GAC Uji Ketangguhan Magazine Battery 3.0, Baterai Mobil Listrik Tahan Benturan Ekstrem hingga Simulasi Ledakan",
-   "skor": 73,
-   "alasan": "6 media membahas dalam 14 hari, terbaru 2 hari lalu",
-   "umurHari": 2.5,
+   "topik": "Kecanggihan Kendaraan Anti Macet XPENG: ARIDGE X3 Sukses Mengudara di Langit Bali - OtoViralNews.id",
+   "skor": 80,
+   "alasan": "6 media membahas dalam 14 hari, terbaru 9 hari lalu",
+   "umurHari": 9.4,
    "jumlahMedia": 6,
    "sumber": [
     {
-     "judul": "GAC Kembangkan Baterai Mobil Listrik Tahan Benturan 2.000 Joule, Diklaim Tak Terbakar Saat",
-     "media": "Tek.ID",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDI1TUZHeEZ0OU5zWWphWl9EMnhhNXUzbTdwY2tVQkE5bmtfVjRjUFg0azBIYlRMN01JNUotMTdHazZlZzBoa3YxWnh1dGtub3VGQTdKSXhoUDV1aENLclhIbHhJUDR2bmM0WXQtUWZtX0dEOGhRa0Y3dkJwSHp2eTEtZ015ZmhPc1g5Vw?oc=5",
-     "tanggal": "2026-12-03"
+     "judul": "Mobil Terbang Xpeng Aridge X3 Mengudara di Indonesia, Era Baru Mobilitas Masa Depan Dimula",
+     "media": "kabaroto",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTm1Da3F3ZDY4YlRsWHZEZjR4aWZVNm0zbkwzT2N4eWFJbXJ1eU93MG1pODI0Y1pGVlFERjJkbExlSk91Q2MyVVRRZ1lySXpQaWVMRWhvSXBBNjNNYS1aNm05NmFwdDNrVVE2MzBXVU9CMnhQbHEwWGRncjk1QlNaOHlGMVBiR082cmZ6S2xzQXoxS0UyenhfZEFoQWN0eWNIbVh2c2dvOUlLSm5TRXdBbkpqbFlWNVhWY0VadXhR0gG8AUFVX3lxTFBscmJSTlFpb0xjYXBqUGkycmdyMXk4X1NtR3o0VHU1UjR6bG1fWks2S2lGV01ZX2I0VERybG56MXdHbTd4RjIyRnpzQzY1RnkwTDRVUDQzRjd6VXVZeWdJeXFqUUxvdmlTaEc0aDYzdlZzOWQtWHhVZHZpVzJJS3lWTjA3TzdLRGx3OFhiSkEtVDRxZl9JVUdfd0QzSGFrLWFnTklwYkVKei01TURfTnhOY3ZGM3pFSEhTeHla?oc=5",
+     "tanggal": "2026-12-07"
     },
     {
-     "judul": "GAC Perkenalkan Magazine Battery 3.0, Baterai Mobil Listrik Diklaim Tahan Benturan hingga ",
-     "media": "AFTERMARKETPLUS.id",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkxiR1N0YWoxZlByc1RfU0NtLVFFci1ULWxMemlKZUYyZVBLNnEzNDhSMnBQQ2djdXdQNE1DZEtDMVc0YjZhTF9kZVNBZmRSZ2h2c25aSTlVWWJJTFU4LWpfaG92eWJidExIeER3QXFqMWxsTUFTeHVYN25XUDc2aDRQOFI5eFJOM0lsdXBsc3BaQVoyVjZ2ZzFoUlVMTFYzbmx5RW5zYTRnMl9oS1IwTFlfZm9lckdGcEpSTkdzVWtuNTBxZ1FFclFDMDY?oc=5",
-     "tanggal": "2026-12-03"
+     "judul": "Melihat Langsung Xpeng Aridge dan X3, Solusi Mobilitas Masa Depan",
+     "media": "KatadataOTO",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWNwZzJ4cngwRlB2alBSWVNwWjRMWVFFVDRsb3lkZ3kwZjhxS0NqZE5YRTRrQWNFbHNXOVlLUVVEbmszcjhZM0xzaFJ1OFV5am9aYU93eXpqQTU0QWdWNWJCbXdFNFR0cW9aeW5fZndGUEJDbzNaMGJIMVlsRXd0dUlLMW4yRkEyZ19UU2NfU1ZjazBRSnh5cEFLZmN0SGlhaHVVS0kyei1oeExp?oc=5",
+     "tanggal": "2026-12-10"
     },
     {
-     "judul": "GAC Perkuat Perlindungan Baterai EV Lewat Magazine Battery 3.0",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MeHY4ckJ6QmxPSXluOUI5VXFzbWNDXzZpdnhYY1BSYmt4VjBMUUhJVFZNQ0l1dmZZSURBcE96eER0QVdZMGVSUndyaVJrNmFGdElfLVd3aGs4WFZyLVhMUFlQVVgwc3c?oc=5",
-     "tanggal": "2026-12-03"
+     "judul": "Xpeng Pamerkan Mobil Terbang Aridge di Langit Bali, Teknologi Mobilitas Masa Depan",
+     "media": "iNews.ID",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcDUxWjZIVEtPb05WWTJUSFg2UUI5Znl3c09qMW9EXzNOa19tMUZWUWpFNXotOU8xckhiV2FpOTRCRTJtdTU4VmxfcVl2VWhoMHYtZ0VIek10RktVTFRoTEZzMEtBVlc2cmFnc0xfYk9VYlBLSDRaYmdzai1IUzZoUGVoaDM0OXVtWVE5UUJUX3ZqLXkxZGZ6VHlvZjUxaEh0WW11a0xOWU8yNy1ITVhNdHppLWkwcjJV0gG-AUFVX3lxTE1xb2ZZY0tKVlJqa3BzQnBRNXlSRWpOLUQybGVrelVoSzhsNnlKUzkyNnlWb3NMcHBPcEpJMDI5TUE1MGt5X0hyQkllQWVUdFJ4NC1TUmVPSllrVG5KWTg3WTN1MjZJSjZZZE1YTWotZWU5UVZEX3pfOVBNUkg4ZG1xcGFoak1yQWxFTGFVRmhQQkdrZ0Z6TmhDOWplcXdaWHVjanBrZWhMVmRuTzlybFB2bEEzalhkUmFEenY5ZkE?oc=5",
+     "tanggal": "2026-12-08"
     },
     {
-     "judul": "Tak Sekadar Tahan Benturan, GAC Pamer Baterai EV Generasi Baru",
-     "media": "شبكة تواصل الإخبارية",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tcWVnSzVoNFNDbXF1U2ZzcjVjOUNOR05oQ1JPWUdiYnFIaHdfTmduX3VxVGk2SDJMT3hweUFDZGZZNHA0YUVIZHM1bjBmU0ZlRU9v?oc=5",
-     "tanggal": "2026-12-03"
+     "judul": "Kendaraan Terbang Xpeng Aridge X3 Mengudara di Nusa Dua, Bali",
+     "media": "Gridoto",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkU1YkhneFpnWVRkRW5IS0ZzdDU1c1kyV1l4V1FCVUlrY05vQnVMWkFaNFB1T1R2VmprQUIwRDh1WTd6RVdmMzdqemdfWGRDWFAwdXpNS1EtRmVzaEdIZnhFV1hBOFl3QWRqWUNZV3JtalQxNWQxTFFDbm53QzVhdXAza2p5VXV2UXJIWmliam5IaTRfYUNYc29wSnppaXFC0gGfAUFVX3lxTE15LXBrRGF3eHNXLUpOVzlLN1FuUFJrYWRJaWx3Y2p2bTU4ZmpjVjZ3V2R3MTNlMW0yOFNEdlZrU3BGOUJRNDNScjFaSzZjMy11UldKbmJYRzgtQ2hwNktYXzR4WXh2RUVva0JrcnVJSVVYT2RnUnVGbzYwWkVSSDlYQjhhcWhDbkkzSndlT2JoUU40SUVKZWUyOTB0NVB4dw?oc=5",
+     "tanggal": "2026-12-08"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -571,121 +182,84 @@
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ],
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "bofu",
-   "strategiFunnel": "BOFU (Siap beli (decision)). Pembaca yang hampir memutuskan. Jawab harga, promo, cicilan, dan langkah berikutnya dengan jelas. Arahkan ke WhatsApp, test drive, atau prebook. Tulis tanggal data dan syarat promo."
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
   },
   {
    "jenis": "berita",
    "kelompok": "inti",
-   "topik": "Foto PLN Perluas Infrastruktur Kendaraan Listrik, SPKLU Hadir di Kawasan Monumen Yogya Kembali",
-   "skor": 73,
-   "alasan": "16 media membahas dalam 14 hari, terbaru 2 hari lalu",
-   "umurHari": 2.3,
+   "topik": "10 Merek Mobil Listrik BEV Terlaris di Indonesia Januari–November 2026, BYD Nomor 1",
+   "skor": 80,
+   "alasan": "34 media membahas dalam 14 hari, terbaru hari ini",
+   "umurHari": 0.3,
+   "jumlahMedia": 34,
+   "sumber": [
+    {
+     "judul": "Daftar Mobil Listrik Terlaris November 2026, BYD Atto 1 Kena Salip",
+     "media": "Medcom.id",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlnTFJDalFITENlY0p5RW1CQnlKb2VKb1Q3NTR4cERJX3p5YXhMN0JQbmluR1VzOGtPUVlrYUJVb3RCaU05N2oxWDBfRDNQdWhGOXotLXBMN1R6R1JXbkdZZWdZX3RWS1RobzFaX1hSUHRYdDBfWnhGQXBMMmlVemYwMEpIMG5yc1lBV0lHSWJEMmMtZTFOVHRDYWc2NlR1ekJKR0ctTVlKMW5XUHo3Qw?oc=5",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "judul": "Bukan Atto 1, Chery Q Jadi Mobil Listrik Terlaris November 2026",
+     "media": "CNN Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkR0dVFFaHpfUEllclg1T0p3QTZtby1XQzhVRm5qazNWbU1TcEJlcDBDLWs0eGlFMkdQTjFGMzdWZUNfT1ktWk9RdDZCOEpKbk5rQ2xudnJ3XzlwQzkxZElHQzNYSld3NVM0aTZETWJldTJqbmUxYWttTTB5MXpDcW5SV1g5RXFoVWRxblV0QWRkZDlhRXZiRm82d1JtcDFkQTdib0Z3dEZRLXJiS0FqNnJJUEJ6dWN1bmhhN0VNNnJjSEhqekE?oc=5",
+     "tanggal": "2026-12-13"
+    },
+    {
+     "judul": "Chery Q Resmi Kudeta BYD Atto 1 Jadi Mobil Listrik Terlaris di Indonesia",
+     "media": "SINDOnews Otomotif",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWXZUbTlxMWJwN3hRUWxYUGZJYlMxQ0VlM01LbDg2OE1iVjUtRUNCbGN2TTROYWdMeTFveTc0M0RzZTQ5M2duWkJvR3k1R1IxbHN6Tm53YTJFYTRDajRGQ2lxX2MyZkdnM2V3SlNRdmd2cWxXNE5YMVdEUEI4bUlVUElSdDNCTE9HcndQSzhSallxMDNNemNCUXdpWEhydHpTRkZIM2tHb1pZRl9lWEJzdEdVSmhZRDR0S2NmUTB1b0E4b0RuSk5mTnh1Y2RqZ9IB0AFBVV95cUxOMmZ1VmQ1ZkFQVnR6V0JIOGJLTDdPVUgtYnVWVl8wQklETGpGNDQ1TDRNc183bUIyNFFrSmQzOTdwcWkyRWJRbmROUXkwbC03N2dJelc1ZDhPVExobHJ0WTV2enViWlZ2QVVNUWRzUkFhVlVmRWlsQ2RSUjVRbTZFVDZUOXNMTTUyaGJCTVBUYXRGaTRaVjFzaXktVGpDdTd3cmRwS1lWcUlLYWVCNno4ZVBEV1pXV0RQeFhPRll2N0U5Smx3Qld6anVJLUF5OU1L?oc=5",
+     "tanggal": "2026-12-14"
+    },
+    {
+     "judul": "BYD Atto 1 Pimpin Penjualan Mobil Listrik Januari-November 2026",
+     "media": "Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Celo4dXNWOVBBSlI2dUxpS3dxV2JZVVV1NmRWekFZMFFxVXJGRC1vNXJWbmVRUVM4WlczaVpxM3pvNmZQcU1sekdQUDZoWUpKNVprVEFrRk52ZDdHdVE?oc=5",
+     "tanggal": "2026-12-16"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "ASDP Batasi Baterai Mobil Listrik Sebelum Menyeberang",
+   "skor": 80,
+   "alasan": "16 media membahas dalam 14 hari, terbaru hari ini",
+   "umurHari": 0.4,
    "jumlahMedia": 16,
    "sumber": [
     {
-     "judul": "Jelang Nataru, PLN UP3 Sleman hadirkan SPKLU di Monumen Yogya Kembali",
-     "media": "ANTARA News Yogyakarta",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDNybFRYeDdsNjctdGRwLTVzbVA4eEZDSE9QRWUwcmlIUl9ZdmRXTWVZM3U2VFVVa1FaVzNiSWRoOUpYREFnOVY4NjAyNXRMUTV6WnloWXdmXzliVGE3VVFMMDRXOGR2aWZYeWVJbEc1VGhSbXd3V25mc1pYZTViOW1tMGhTR1A5TWY3VVByOHBicnNIazdIdXJBMTV1WHl0ZXlRYnNMdWZ2RktjOFlTRw?oc=5",
-     "tanggal": "2026-12-04"
+     "judul": "Mobil Listrik Dilarang Naik Kapal Jika Baterai di Atas 50%",
+     "media": "detikFinance",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ040SWdzdlZydUltVVppVjBnQ253c05IN2RpcURQMDViUkZMdTVQWU9YOGtqTy16dWN3bGZzdUNJSmMzNnpZU0tXRE5QeV9JSmlna3BKQTFPeF9DUFdhRHRMcThoYmN6MXNhN2ZnU2dYbmtRbWE4cnRCUVYxYlVRMXNBRmF2WWtXTVV4VHZHXzdKenVISDY5U2tBZko2Q0t5V3lBVkJuWDJDTXBBT19NZUF3WFVQQdIBuwFBVV95cUxNZlBfQm9MSjBRU2F1Z1pteEV3ckdiM3pFRVAyZlo3dFRWQTl0UTZfMkxrcE93Q0JpVS1PYUh6NzN6WUhHWFA1T3RMVGU0eDhDcjRUd0JmSkVUdnBCVWFta1NDYy1NdFlYeXpXXzFxY1ppTTg3UHhpWHB3VXIyTFcxSUNkdldWMXBlTnpHc3N3WGJNLThlMkZYN0lUdTZhX1VPMXhPZHh1WTdqR2V1NUdhWE5uZm4wTnQtMG1n?oc=5",
+     "tanggal": "2026-12-16"
     },
     {
-     "judul": "Monumen Yogya Kembali Jadi Lokasi SPKLU Pertama di Kawasan Wisata Sleman",
-     "media": "sorot.co",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0xtc1VrX190Y1FTdE0tWGpGNmF5b3IwSUhaSGVIbmd2a1BDRWJoNmpJR05Wcm0wSUpWUlMtZkNhOE1FX1FmR3daY3hPN2RaSURHVTZyU0pHMWtRbmt2Z0YtR2xLdVNOeDA5VTl5a3pMMUItOTdYX1Y1aGVUTEN5R3V5aEVzdkZCaGZQWlN5V0h6dFZLSHN1aGVhc3g?oc=5",
-     "tanggal": "2026-12-03"
-    },
-    {
-     "judul": "PLN Siapkan 5.231 SPKLU di 3.306 Lokasi untuk Libur Nataru",
+     "judul": "Syarat Mobil Listrik Naik Kapal ASDP: Baterai 30-50 Persen",
      "media": "CNN Indonesia",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQi1TSDBuQk51NEs2Vjk0STd4ZWxraUptYkpKMS1sVGpNTURuVDFXaG5oZnI5aDMyZlhndkxXMDdyWjlXYVA1RnVMMmp1NFV0Y3Bsb3ZVTmh3SDlKTmZPZ0JRd2lTQ1ZiZU1DVDJfc2N2Q2prbVh1VmE0SkhJWmdleko0OWFhTW0tSjJYVE8zd0N6OHV2clhZdENJOXI4QXZGQ2xyN0xzXzV0VUMxT2U0TlJoQ1pxTDhzUE82bG1n?oc=5",
-     "tanggal": "2026-12-02"
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUXJ3SWVGWXh4emdFZ0tEbm9fb09mLUJUMGlsUzV5WVhLTHBmck1rNHZpQmtoQVRHZHl4RDBvcFVhQ1kzc3A0Vy1qVjRja1hXSjhIcW5aTDVQN2R2cmVRaFk0Z0s1UUZBV2h5Vm5aM2syZk9NcjlabmptNG5rTVJrYUZjRnhwcFRnUklMX0VjTW1NUWJNWkFpUVBNYnB2bFFyY3FLcFdaWm93bkZKc0xWQ2xDcHd3cXpteW5tV2xMSU5YM2lhLUE?oc=5",
+     "tanggal": "2026-12-17"
     },
     {
-     "judul": "Pemudik Mobil Listrik Bisa Tenang, PLN Siapkan 5.231 SPKLU buat Nataru",
-     "media": "Uzone.id",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzBUeUllRktmTTNpd0tzZE1EeU5JTmVmSHFzVjBXc1J5RXdGbFowbVc3T1ZuVVN6cWRUU0FnRXJYUFladmpqVGVlT1FfYWRNM3Vvall2VlMzNzhldnd3YzZZcGZERGpHSFdTME9aajJyUXVWaEdlNmI4WUVVYWwxTjBUbDFNelZvS1ZyMnBn?oc=5",
-     "tanggal": "2026-11-24"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "luas",
-   "topik": "Mobil Hybrid Baru Tak Perlu Inreyen Mesin Secara Ketat",
-   "skor": 60,
-   "alasan": "4 media membahas dalam 14 hari, terbaru 2 hari lalu",
-   "umurHari": 1.5,
-   "jumlahMedia": 4,
-   "sumber": [
-    {
-     "judul": "Mobil Hybrid Baru Tak Lagi Membutuhkan Inreyen Mesin",
-     "media": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wTVNLb3ozdm9zNFBhT2V1dGR5NURvSlQwcGRkVmhsQ1Rna1RWeF9TM3U2YlJTVWtpUGVfVUh6cFYwdE5rWTdLZ2Q2cTVodGpzb2E2SnRLSUpSOEZkaHc?oc=5",
-     "tanggal": "2026-12-05"
+     "judul": "Video: Pengguna Mobil Listrik Wajib Tahu! Baterai di Atas 50% Dilarang Naik Kapal",
+     "media": "20detik",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMHIwTzEtT1c5Ri1Hbi1SZmV4Sk9qUEQyLXlBT21WUUpUUmdCTUFyUlk3eVFRX0w3Q0VfMlV2SVE0SmlrZGlIdE1DYkhWNXBEN2syRjRQcmVURXhFaVdjdnJkVzF0bVBEc3NxYkc5Qmh0ZEo4Z0dRY24tb0xlaWMyMTBQSlh5ajVBSlFYUXFLbUFCdmlNNGdoQ2t3eERtRGtKX29ORUFUN05LRG11ZG1rbmtsWG5tUEtFNXZ5SlB5WkRHUmRXdUE3S1pR?oc=5",
+     "tanggal": "2026-12-19"
     },
     {
-     "judul": "Pergeseran Makna Inreyen pada Mobil Hybrid Baru, Bukan Lagi Soal Mesin",
+     "judul": "Syarat Mobil Listrik Naik Kapal Penyeberangan, Baterai Wajib di Bawah 50 Persen",
      "media": "Kompas.com",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQUV5cTZqTGYwOEViMVZLcnRZMlJBcjJZT0FWenNURzU4MkpIMXkzY2wwVk1DMU9qdFdYak5tbmNzTDA0YTJEOFdyZlVIcVhBZThhUHM0cXN0d1REb2ljdzFlWldXeVp6N1NRSWJQUmFhdmVrcW4zclVQbEc2T0VKN3Y2SEFER05sTzYzQlc2QTdfWmN4dGtyN2pVc0xLZVhGMTVvSlA4ZTVjamhmVUdEQk1fRkdpWXk0OHB1eVZYVlgxdnRBYmI0TjkwbkU?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Mobil Hybrid Baru Tak Lagi Memerlukan Inreyen Mesin",
-     "media": "Demokratis.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rNmJ1bzZydDdEcnp5d1JOZERsNE00ZmUwUEFuOXhhSmR2UllteW9vWk9PS05qZUNVdHNWMERiN0ZhRXFHM3MwT2xFckpnc1lQX3lYdEN5aG9zb1ZsRFow?oc=5",
-     "tanggal": "2026-12-05"
-    },
-    {
-     "judul": "Mobil Hybrid Baru Tak Perlu Inreyen Mesin Secara Ketat",
-     "media": "شبكة تواصل الإخبارية",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ySTg2M2lQQm5hQjZUQTI1UTVOUUJ3SnhhS2ZCN2ZPS3JWSXV1RVFsbmFkNFlWYzlPcy0xanJqcDJ6WW45YXJ0NFZJaUJOajM0TXdv?oc=5",
-     "tanggal": "2026-12-05"
-    }
-   ],
-   "sudahAdaDiSearchConsole": false,
-   "baru": true,
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
-  },
-  {
-   "jenis": "berita",
-   "kelompok": "luas",
-   "topik": "Hadir di Surabaya, Ini Harga dan Fitur Unggulan SUV Listrik Tiga Baris Hyundai NEIRA",
-   "skor": 50,
-   "alasan": "3 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.3,
-   "jumlahMedia": 3,
-   "sumber": [
-    {
-     "judul": "Intip Hyundai NEIRA, SUV Listrik Keluarga dengan Enam Fitur Unggulan - Suara Merdeka",
-     "media": "Suara Merdeka",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0FLQUlKR1VhRWFzLXFDOTBIS2dtVmFGYXRwdmpEdUQ1UlFXejA0ckN1STYzNzRUN3QyaHlUbExmZTNqRXg4c0tuUW5RTGxMaC1YbklmVjNrRnJlUklhVFJwSE13VjNORDlwdFQzdjNMZTlaNVVJMUw0SC1TQ3BZM09xRk1UV3NrS1JYWnpjZmN0U0s5NEp6a25Ha2J1emo5STU0c0VaeXY3RVVyWjlqcVpZbHdrNlnSAbwBQVVfeXFMT0FwLVl0M014Ty0wS1RuZlVxWVh4SEs1UlpSdlNHSkJ1R0NEZS14R25nYlBZTHRnSlVxY0lKaFBXRXE1SUhqWEg5WDAtM2tqVi1HcEtyS2JIOWd4WFh5WFU4ek9vYUhZWVBiSEFhVnd6am5aSjJSencyMDRHOWpoaU9ScjdqOURtQWV1STJpdHoxVWd5VFM1dGhjcmlRQ2pSU3lXM1dEZXdfWXhrNXRHcHZUX3NOS3ZuSWpyUEs?oc=5",
-     "tanggal": "2026-12-02"
-    },
-    {
-     "judul": "Hyundai Perkenalkan SUV Listrik Keluarga, NEIRA kepada Masyarakat Yogyakarta",
-     "media": "Tribunjogja.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTBpbjYyMXVKWTVRTklyUE5PU2I1S2xjanpsaExfQU1xdms2djZTZ3NGV1ZKREtYeXJHaWlWTE5GODVyZlJGcE11Y2M1eGxYbXI5UTlvWFB1YkZ4SWZNNjJjM1B0dGdnamVTYU41b2M4dTRSY2l6WDBZYzZWWHVTUkJwbVk5VlJzQWExLUNpUXRUa19VcTBUdkdpVTlIakJhVzI5eWdLQU5kT2hOVWpTQlpsSktOR29rLXRiSDF3?oc=5",
-     "tanggal": "2026-12-04"
-    },
-    {
-     "judul": "Hadir di Surabaya, Ini Harga dan Fitur Unggulan SUV Listrik Tiga Baris Hyundai NEIRA",
-     "media": "JPNN.com Jatim",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkVtaWdackFPdm9wYlBJVTlWQm5ONXQybXFkY0JlRVhqakg1TG15aXNlcXBTWk9IaXduVnppUjd4Nm1sQzFoYUd0aHY5dFdPcWk3eF9UaTd1UVJpUF9lVHA2MDN0bEhMblNnR1NGVzNEenhmRHdtWHF4TFd6RUM5S1U0TVd6T21yY1BPbjVMQWhuc2JVbGlrZTZpSnFqazJsR0hNYUttdjBQWmdmZDdhOV9UamlGMzNVazNwdndYbHBpZldt?oc=5",
-     "tanggal": "2026-12-06"
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2R4LUIxVDRzWXNaamNOOGNNN1RiRGh1cnhVUjc2RlVMLW1iU3lTZWszNWxUNENZRk05eUVRTU1jaE9ZU1cxbUxYUUQzRUYwdFNyTDkwSW5hLTRCdHR2Y2ZaeW5TLXBpejZsVnd3SUtfSkxxcDV4RDFTM3RrNGRwcXgzY0p2QmphOU01RUNfaVd2TmxJU0tHZkt4Rk9wTFItWkRQOWVpMkRqWmtDZ010c2NpMmRCM3VpZjNoTGg2N3lnNDA?oc=5",
+     "tanggal": "2026-12-17"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -694,42 +268,387 @@
     "Ada unsur harga/angka: pakai pricelist atau sumber resmi, jangan angka dari berita.",
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ],
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
-   "funnel": "bofu",
-   "strategiFunnel": "BOFU (Siap beli (decision)). Pembaca yang hampir memutuskan. Jawab harga, promo, cicilan, dan langkah berikutnya dengan jelas. Arahkan ke WhatsApp, test drive, atau prebook. Tulis tanggal data dan syarat promo."
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "Hoaks! Menkeu usulkan mobil listrik kena pajak mulai 2029",
+   "skor": 80,
+   "alasan": "9 media membahas dalam 14 hari, terbaru hari ini",
+   "umurHari": 0.3,
+   "jumlahMedia": 9,
+   "sumber": [
+    {
+     "judul": "[HOAKS] Suahasil Usulkan Mobil Listrik Kena Pajak Mulai 2029",
+     "media": "Kementerian Komunikasi dan Digital",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjF6TE0xUTBZNmxacjJTS2t5OEZ3SDItWHdUMTlaR2toemtYd3U2MXNNTVlvdWljWnJ6aWVGVk9HU2MyLUVWVDMxc01FV0hGTHNPaDFhdThlcWhWSkU3V3RKVEpnN3A0dGlqQUVkdWZ3d3hNdGlFeXhZblIzcnBabU1UREo3Y1daaExsNV9qOUtYdUkyTTBnT19pMVBVNk1kbG9IMUZDVXpiQnJ3cXp5Mg?oc=5",
+     "tanggal": "2026-12-18"
+    },
+    {
+     "judul": "[SALAH] Menkeu Suahasil Usulkan Pajak Mobil Listrik Mulai 2029",
+     "media": "TurnBackHoax",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlFpQUY5RG5hWjVqY0N2VjIzdFo4V2JDSmV5dWVSMmMyYklLNVJGOFpteTRma3hxOUR2V3JEcmV0cWVqZGhHRFFKMTBXNUgwVWZBVUh3VllaNUJhQTNOXzhuT1NnWXRBWFRkcWZXRC0xR0ZUUElybDNOZF8zTVl5QjZmVlVCV3VXUmxVc3MySF9zSmJrYWdDVmNDQnIyZHEw?oc=5",
+     "tanggal": "2026-12-18"
+    },
+    {
+     "judul": "UGM Usulkan Pajak Mobil Listrik Bertahap Mulai 2029, Ini Skemanya",
+     "media": "Indo Bali News",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZEVZemxJMGJrclpINlYzUy0wSWJJRTFNYmRhenBuRW9Sa2YyQWh2V1ZVSnFjc2tNRVp6ajlnUlpTZ0Z6Nzc0bEQ1NDBCSkx1TElLU0pSV1lpaUpwR1ZFRTByeFpULXBNZklzVVRtaFV3amNpVFE4TXdNaVppejdPNnotOXU1cExmaXprcWNVdDFyRGRxNkRpNkdURUtSR0dDa0ZjT2Y5aHgtbkZqWE5qSklPUHhZSU41TDVwVTBodVpDOWVwd19B?oc=5",
+     "tanggal": "2026-12-20"
+    },
+    {
+     "judul": "Hoaks! Menkeu usulkan mobil listrik kena pajak mulai 2029",
+     "media": "ANTARA News",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSExZOENYb09mOGFTdmoyWHRwdUVRc2Q0TXo2XzI2MnJfY01QTHh6YTBpU2k2WVJLT01vTGhkY2N0eHVmbV9JbXM2SWFvOWxLaEZoNEZnZ3FzWUllZ1lDcUNza3dhRGNpZW9mN3pLaDZnaDkyUjZrcno2VThSbVRvdklUdTNqQ3cxOGhCdy1SZWg0b1d2V1d4N0VxTUhzeFHSAaIBQVVfeXFMTkY4U29tblhRbFRjS0xzcnBFbWtGWHVKS2RlNS1pQU9xSjlVVzFhMHJxcmJSS2laMF94QXloM2NwVURvQndhU1JPZHBtOGkxT1d0bVpjclF2LXJ5R1cyZVcyNlFFdDlsRENQZHBoQUU3dF9oWFVmTUFXSlM3aUFSeXA4cU9PcmxxakVnTGZ3Znp1bC1FZW85c3J1a1hlcVFaampR?oc=5",
+     "tanggal": "2026-12-20"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "Libur Nataru 2026/2027, Ini 5 Tips Aman Perjalanan Jauh dengan Mobil Pribadi",
+   "skor": 80,
+   "alasan": "10 media membahas dalam 14 hari, terbaru hari ini",
+   "umurHari": 0.3,
+   "jumlahMedia": 10,
+   "sumber": [
+    {
+     "judul": "KOLEKSI Bagikan Tips Perjalanan Jauh dengan Mobil Listrik Saat Nataru 2026",
+     "media": "Motomobi News",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb3BHbzA2OTNfazRNYi1wLXJSTlhzQXlJTkhldThmeW9SQV9mOXR6dHpHTXp5a0YtYVI0Z2tXTFBfc0RkbDg5S3lXV0FoemQ5OUcwUEF0emhvb19UWmEyeXJBV0hhTWh4NE9LblAyZUV1SzJYdl9vWnpZenY0a2gzdHM4UU9LSDlRbU5seTZITDdSbzFKYzlsMFRrSUtOSlpWR1pWRXJVdXBvdXY4dTh4R3ZPNlpaQQ?oc=5",
+     "tanggal": "2026-12-18"
+    },
+    {
+     "judul": "Catat, Ini 7 Tips Melakukan Perjalanan Jauh Pakai Mobil Listrik",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2ViZ1gwTEF0enVvaU1LU2hlazhjdGdRaVQ1a0N3WjRnbG5TX2kySGEwLWZYNUZzV2NBSUstcEl0Q01CVU9BRVUtVEFOWU5nQ2pFeUZseHVYRWZiLXdUYWdPaV9GUXFubmFyMEVHZkNQMHNadjAwTml0Y1Fla2RsS1pJSE4zcU15dXpRQXFERmxEREVCSkhPUTY2OEItY05vYV9xLWYxQ2N2Skl3dlJZajJBM1VIRWV0NDk4dHBjQ3BDRlHSAbcBQVVfeXFMTWxRYjJrTUZfbVNLWXJBVVhXa2hfSUYza1ozM3pIQlBKRFNhMTVFWV81WGxkRVBGU1V2SG9xVGotbVp4cjlTMF9IV0RxM182aVhSVUdKYU93Qm9kUF9naEtzamJHNTFySzFUSVdaU3g1dmFCNHlXZFFsUG0yMU1JZVg5TkRsX0dsbnpaUGlleWRCeTZ6U2JBS1djZG1JdjBYU0ZNNEV4LXNueWJPa1N1NnA4U3lxeWFF?oc=5",
+     "tanggal": "2026-12-20"
+    },
+    {
+     "judul": "Libur Nataru 2026/2027, Ini 5 Tips Aman Perjalanan Jauh dengan Mobil Pribadi",
+     "media": "Infobanknews",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVEw1V2MySHh5QmRGMTBHSFdkX2ZBdlNCYzZaQ05LZWVYTEN1MG5kajFPNi1Kdk05Nk5waXlfdVlpQkNuWnM3UEVWMWVfMG1NanV4ekl1bGgtUnVwSldWNzFmQ1BPZXJyY0Q3Y1dpSnFMbEdJRVpzTFd6NUFuZ0NXbF9NVjEzbTJZUUNlSldXbTdscWZyU3VlQmxLOG8zVl9NRGc?oc=5",
+     "tanggal": "2026-12-20"
+    },
+    {
+     "judul": "Tips Aman Membawa Barang di Mobil Saat Libur Nataru Halaman 2",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUF4eThpU09YTkdHcEd1OWlCMVlLRWVYRmJRVThmR0NGVC1yZGdaV0VaU1ZpZWhNVTRzR3Z6R3p0aFpTYTVFV2M0dEJKdy00ZDE3MDU4bXM3ZWZheTdlYVMwMGZ0MTlTZm90Vnh0ZllWcHItMzlPbWVpWm5QaEJLdXZ6T3ljLTdiLVJweEdqXzFaWmlidXRPa1dVd0l1cWEza0xRSGEzN2lTM0syQy16UWwtOA?oc=5",
+     "tanggal": "2026-12-11"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "Banjir Mengancam, Ini Tips Aman bagi Pemilik Mobil Listrik",
+   "skor": 80,
+   "alasan": "11 media membahas dalam 14 hari, terbaru hari ini",
+   "umurHari": 0.1,
+   "jumlahMedia": 11,
+   "sumber": [
+    {
+     "judul": "Batas Aman Mobil Listrik Terobos Banjir, Pemilik Wajib Tahu",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWndoQldnU2VpelBTWmpma05RcGRkbV9UcjRWQzZnRXRlZlZfbUo1UG1fQ3lfTnZRX3ZZSjh1d0NGSWtPQnlzVWNVYWF0QjZwUko2akVsRlppZTBsRUM1RGNsSGJyRW5mMS1qbHpYYzc5bkxzNjhtcmQzVjZnMjdxWjVIOWVKWlRQdC1TYXFrRzFMMXFLal9xZTlwNjVBbnJzTHRJTUpkbG5zS0FOOFJEOGpB?oc=5",
+     "tanggal": "2026-12-20"
+    },
+    {
+     "judul": "Ini Batas Aman Mobil dan Motor Listrik Saat Menerjang Banjir",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0tzZFpEZzNwVnVIV0UwSnZ5RnEwZGVFTlk3Z29NWGQzVkg2WjNoM2p3UTVZVUtJallRUGJEN2EtMGx2YzNXRm1SQk1WNXpKc2VDdTItWWVJVXRQcmxjanRUVmJNVWQ4aDdQVXl6SDBTanBqVHJid2Q4UVhmcEh5RlRMWWxBSXIwTDBZSkc1TVRvUXRYUzZyeFJFcEVrY09FZnJLNnRxWDlnTU1Vb2l4LWRSSGM?oc=5",
+     "tanggal": "2026-12-19"
+    },
+    {
+     "judul": "Ini tips aman mengemudikan mobil listrik saat banjir",
+     "media": "ANTARA News Megapolitan",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1VKaFQwTXoteFNrSWVxemtia19XZzNneHRKNWFOSVR3V3laTlBuUUx3M2M5VHlSTEZDY1NWRXQyNUJ0VHpwaXlPbmNwUWRCS21vWnlhRGotY2dXLTJkYWpTekZRVTJnaXZfZHFSbXVDSWdrdW44SWl3dGk0M2g0MHRib1lTUjcyLW1SaG11cGJnQ0s2dzdPemtLbEhoNWQ5Ujg00gGoAUFVX3lxTE1Xck01OGwxUC1VR0RDc1kyZWh5WkVtVkxnV252ZXRyTUdGdmt5dUR4RTVxU29oVEdZSWRITmNFalNFU3N0Y3paYV9VWDNGN2oyWm04RkR5NXFfVkpJTjdWQTRKa3lEOS1pQ0VHRllFUVYwajc4QkJ1djFDVUF4bWNadHUxNXEtbThQVUVOcHhhcGoxSC1jdTkyUGUzcEV5RzdsUFFwVjVTTQ?oc=5",
+     "tanggal": "2026-12-20"
+    },
+    {
+     "judul": "Batas Aman Mobil Listrik Terobos Banjir, Pemilik Wajib Tahu Halaman 5",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaWZnWF9fcV9MT0Z6aTlPTG8wN3VIdmQ5cWxPOWlKTWd6Zk01R3VCWDBHNWVyTlRpQ1Z4RW15Z0haOGhiSmtlTlktNENIVlBINWJ5cVFkYjRIYzVjLTVWM0M2TFhmVUdBc212V0VJU0ZPZ2ZOUlZsSWpVRGNCVXFRZk1wWlZNcEstc2Z4cDN0cVlfdjNNbm1jaE5SbGMzeHMxOEQ2TjJsVnR4eW0xaHg3OHg5bWFfXzJETmFPOQ?oc=5",
+     "tanggal": "2026-12-20"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Topik sensitif: tulis netral, jangan menyudutkan merek, rujuk sumber resmi.",
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "JTT Sediakan 174 Dispenser SPKLU di Tol Trans Jawa",
+   "skor": 80,
+   "alasan": "7 media membahas dalam 14 hari, terbaru hari ini",
+   "umurHari": 0.6,
+   "jumlahMedia": 7,
+   "sumber": [
+    {
+     "judul": "Daftar SPKLU di Rest Area Tol Trans-Jawa, Aman Bawa Mobil Listrik",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTl9aaVEzWm1MdHR0d0xmOEUwdVdOS0hHRXRGZW56bFYzYUd4cWxSYTBBLUoyemQtWF9Gb2pfWEVfZy1mRTJSYTJUNEVRejAzMGM2SE9sbTJURTEzc3JMb1JKa0xTaEdJOHNDYzlCck1BcHh0MS1Cd19nc09RdVFIbFZ1QjN2UUlhYWc5dGFUaVk0bzYxbGxfOWd4TUlVSTBnTUUwbzF2X0U3WFEzRmIzcERoVUlqbHZZUFNlOGpBSThnTHRkbkE?oc=5",
+     "tanggal": "2026-12-19"
+    },
+    {
+     "judul": "Daftar Rest Area Tol Trans-Jawa yang Punya SPKLU, Bisa untuk Libur Nataru",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDU3YmxWanJEaV9jaFZ1cUMxMUM0b0lPNkFxeHlTSnhqTzNqcVMya0tRN3pRQkZicXkyaFo1NGVoeEVPZlpGR0pFRjJYWWRXc1c1ejZyMGY4Zlg3ZGtLN1dGb1hDNDd0bTJocDNDRGNNaVcwdUlObXk5RVo1LVc0alZIdkVEYlBrbWoxS3p0UUt6djQtWlhQcDA1cHdyTEV3aUNhM3pXa1A2bG9leVJ1ZXQ4RWZDTXFST2Z5eFY2ZjF3VlZN?oc=5",
+     "tanggal": "2026-12-11"
+    },
+    {
+     "judul": "Jelang Libur Nataru, Ini Daftar Rest Area Tol yang Punya SPKLU Ultra Fast Charging",
+     "media": "Gridoto",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNzBHT3lRRGlGSTJkajVKa1hVZE5QVEVKM1JaRHZKYnRDUUlfLS1aVmx4MnFVQ0gzaTd0Q0lTaEpLTkFiSDlYOURqWFhyTnlsZkNYTlh6N19CYmxBTDRaVDRaU25pYlI1VTRCbDItYWlYWnpWT2lIamNqbXBLd2xzSTNsX0M5Q2pwMGtpMVFWNTh6SG5UU1pYMDlSSjBZX0dwT2ZtMFNVUGxpUVRsUldsSFI0YlNhNUZ6NVhLRNIBuwFBVV95cUxPWEFRYVlVb19OZXVVSTlEOHdQbm9waFJieUlma1BzM0JudzFicmpFRnFyUXhhTXRqM0Y4UkZiVXFidXdGbGdTcVFfY3hSaHkwcUwxaFJSVzc0VlI5WVpmcV90Nmp4ODFTZHZ1TGx1US1NUWsxdE5mS2lMS25hYm5pN0hqUnVzSldhNXBqRkF2SUxFX3NYZ3NnOW5leTc3aEhjZFRPcWFDNzM2T05LQ2lyYzdZeUtDMEwyUGFN?oc=5",
+     "tanggal": "2026-12-07"
+    },
+    {
+     "judul": "Daftar SPKLU di Rest Area untuk Libur Nataru, Bertambah 45 Unit",
+     "media": "Uzone.id",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRVctTWJqYVpPN2dQOGxQMnRpUHliSy1sRmtVZzR5YjBTMWNXZDlrMUxDZEVYNWIyQ19xaFA2Nmw2RFN4LUllQ1Nqd05EQzV4OEF0ekdFbzNYRDF5WC01Y3V0MHpnS05VRFRGMEdldk5Iajh3RG10THN5Qm9QU0E5SVZHXzUyZw?oc=5",
+     "tanggal": "2026-12-18"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "Jasa Marga Catat Kenaikan Arus Tol Jelang Libur Nataru 2027",
+   "skor": 80,
+   "alasan": "12 media membahas dalam 14 hari, terbaru hari ini",
+   "umurHari": 0.7,
+   "jumlahMedia": 12,
+   "sumber": [
+    {
+     "judul": "Jasa Marga perkuat SPKLU jalan tol dengan isi daya cepat hadapi Nataru",
+     "media": "ANTARA News Yogyakarta",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS1B1c0VXcExUOTdBM0VMZFFKVXBlTFF4NjVYaXNZTzZhT1hMMlN5RVBMeFYzLUpQOW5xZHE3TEFMVnNZWXhKN2h5TDB6NWt1eFQ4b2NMelZiZmFZTU95eHlqcGdRT0NfYjJra3k3RVJKUkhHVnA3a1NfbHkzd0xQYjlnRWMyMWZYWUZHejZYTmVDcFdrT1hCdEJjV2hFT2NRWXVOaEtqVUx1UDEwTUpreEhOWQ?oc=5",
+     "tanggal": "2026-12-08"
+    },
+    {
+     "judul": "Jasa Marga Siapkan 220 SPKLU di Jalan Tol buat Libur Nataru",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0FVQlVJUG01c2hiWmM4QU5nbkg1UEwtb1ZQVDROQ0RYNmFYdlNaQUMzZTE4SXJtQ0Jmc2Z0THd1MmJnN2RTQ2UwZjUtTlNSZ1N2Z0JHYWxjeUxQQUNtQXRlZ29qNnoyME9GSHlldGdQdWs4eFZsdi00VjFNQ0xtd3UzS0dwWUZnckJsQmdFYk1RY3hFcHFtektBMWJObmN1SlpoLXlQU1U1SmxWbmVaZXRBaw?oc=5",
+     "tanggal": "2026-12-17"
+    },
+    {
+     "judul": "Video: Jasa Marga Tambah SPKLU Jadi 220 Unit Jelang Nataru",
+     "media": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN21Vai1sU2p3UU82NXpUeW15OFN4TUV0MWt6YjA3LXhkWkY5YW9Tbm5ZQkN3TkFWTGU0YjJraGV0ZGNtdzJoY1l3SE5MRnFFQ2xRQl85ZEpvR3hLWmY4bmR6TkNWc1NSQ0w4RVZGU2lpSHlRNnFKaXJmQkxTSDZWaDFFa0dQOFZuQXJ0OEZOWXpsVWpHeGhKQzZMcjZwa1RtM3I1WUpDWXgxWVl2akFPV0lUVDVBTXc?oc=5",
+     "tanggal": "2026-12-17"
+    },
+    {
+     "judul": "PLN Tambah Empat SPKLU di Malang Jelang Nataru",
+     "media": "CNN Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaXJ0UVhFcENQbTV1X0lYclU5LVZIRHZvdTJhRGVQLWlyVnEySnZiUnNGOUF6X3J5NEZaVUs1WklOMFJERWc3M1NYanItOXVxZkFxdDEtTFNtV2wtMFczby11UHYyUVhEMjNPempXak9taE03Y3U4eE1FLWNDal9QTEpOZFBVdDhrVDltX3BIS3hHbmZvTUd3MWltUTY4Z3dDdnlTRFFaV2RlZDRQd0HSAbMBQVVfeXFMUHBNcEVpNGZiV1o5Y0NqdWlxNGMtNjF0ZTd0bVNHZTFXNEtEN1Nia09wX0Y1Wnl6a2xiQ29nbE9MS2pwSHVkNUM3c1FNTElVdHNJY1NYay1BVnI2SjYwQTB2MkZBMkFPSEFnQmV1Umt1MnN1R3dlaEo2RloybE5tczE2bVdrdmV3bmptZ0o3MmZlcl9EWXBfcjN1V1ZTQW5YekMzbksxbFFOc1JTbnVzT29uOWc?oc=5",
+     "tanggal": "2026-12-09"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "Ekosistem Digital Buka Peluang Baru bagi Bisnis Asuransi",
+   "skor": 73,
+   "alasan": "12 media membahas dalam 14 hari, terbaru 2 hari lalu",
+   "umurHari": 2.1,
+   "jumlahMedia": 12,
+   "sumber": [
+    {
+     "judul": "Xpeng Siap Bangun Pabrik Mobil Listrik di Indonesia?",
+     "media": "Medcom.id",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOV8xRUhBelpfblNSbkhHdHdHOG5SeU0wRzJpVnJLb1IzSHgyWkxRZTJBWEFubTNCOHJTZGZ3alQzSU8xVGIwdENuVEZvRGxqNjZ1UUthTkNrbnhMajRGZU05Q3VWVHB6YUdQWTJnejVqS0I3SlAwLWxwOEdpeGVqR2x1WlRsU2ZjWFNRaFdYV2ZJZUpyRnN5VDhFb3Jidw?oc=5",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "judul": "XPeng Siapkan Peluang Bangun Pabrik Mobil Listrik di Indonesia",
+     "media": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yR1p0ZFRhN1AxdWFQN1hqb3Z2THJ4ZWhiT0JneGVUdXF3X1RPY1pZTTlKTllZbWhlMUtGY1huQ2wxMmsya2FSM0tIR0FTOF9RZ0tTS1lONmdMN2tkd0s0LU9EQlhhUWM?oc=5",
+     "tanggal": "2026-12-09"
+    },
+    {
+     "judul": "Xpeng Buka Suara soal Peluang Pabrik di Indonesia",
+     "media": "KatadataOTO",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlFJLXh4azhqVTExTUx5LWlvWVZyRG5BV3I2NHhia2tJNmxUdUdXNW1jVjBtU053eDZsUkVYSlRSdWlDRmhJUHBwZlVTVldLUDRTemVxZHlGeGNqS2l0XzBPblhTRnFjdTM2Zzh4NVdiYVFJUHgtNWcydXlZaEp1b3JUbjZTeDVwbEFCQkRyOXBTZDIxWFJCcA?oc=5",
+     "tanggal": "2026-12-09"
+    },
+    {
+     "judul": "Xpeng Bicara Peluang Bangun Pabrik Mobil Listrik Sendiri di Indonesia",
+     "media": "Liputan6.com",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONzNfeGliZEZYYnJoaUI0bW1tc2drZlIwN1NnUThMem11bXhMYkpISWloV2F2cTlpRlZoQjBlMTdJczBOb1VPQWMtWkY4WkRkc0oyaE9uNV96T19STjJna3JlX2w5UjJMSDhFQ3JVUlRPUlFSY3NlUjBMV2pDM3hIX2JOaWZZbk5Idjd0d3R4QTVrdlJUcUQ1TmZTdHZ2T0g3Y1lsejFxLVl3Vlc2NzRSUkxWZmR2T2PSAaoBQVVfeXFMUC15VC1sSkg4UXlFdFE4UzdPekVyNXNOamtfcTdpcHpOb0RDaEhURkRDVy03Q05RcmxUU0d5V3FSNzNYc1FuX2EtT2ZFYVVtTHhWVHlmVXo2eFdfNEZTaEhyNE1aYkY5TndVZHBIUE1DSk5TTTk1UUFVZGhZd0Ywajl3ZDYzYmpsWVBRN1FuVGs4SWNiRm1fOEd4ZnZqSkwzSmN5N1ZvNzE4UUE?oc=5",
+     "tanggal": "2026-12-09"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "Dedi Mulyadi Soroti Ketimpangan Pajak Mobil Listrik",
+   "skor": 73,
+   "alasan": "12 media membahas dalam 14 hari, terbaru 3 hari lalu",
+   "umurHari": 2.6,
+   "jumlahMedia": 12,
+   "sumber": [
+    {
+     "judul": "Berpotensi Bikin Jalan Rusak, Dedi Mulyadi Kesal Tak Bisa Pungut Pajak dari Mobil Listrik",
+     "media": "OtoDream",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFBhNjVRbklRSGU0Q1hmVFg3ektRSENtWUdGeEh6NUxPeG1ON1BJMHkyWjlEbUc1NHExZnFmVUxzcHFiN21NSlVrWXYza0xtMzZsa1VUVTVfOGJvbDA5MGZJbG9ESUUxNGtmMFlqQVItd0pDVUhMSnpYMi1hWnFXLUNoSjUwdUs5R0tZWUVYMkxnQVc5U3J5TlRCNl85TjlnU0JzU3A1bFdwc19sSVVianltcmUtYjNyTE0wMjZCdw?oc=5",
+     "tanggal": "2026-12-15"
+    },
+    {
+     "judul": "Dedi Mulyadi Soroti Ketimpangan Pajak Mobil Listrik",
+     "media": "CNN Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd3pSRlhSUkNBdVY3LWpBZVNOS1ZjZDVHc1NRV2pudUtWeXg1bURhemdUMlhzRXNSU0NmM0w2cTBzdGlTV2NhbEF6NVRrZDFkYm9kUUJMcFM3MU9RdV83UjRKcWViOXcwVFFmeXk3SEhHc2lpTHFjaUk3Yzk5Q1hyaHZHdTBiRkhfQW9nVzBsNWRtX005ZFk2MnlGSHYyMDhWazgwLU1pSF9jVkRjdGxMTTg2ZWVBcEFtWEc5NzNtZ00tNXA0eXQ2dlBvREZxUVU?oc=5",
+     "tanggal": "2026-12-18"
+    },
+    {
+     "judul": "Curhat Dedi Mulyadi, Apes Tak Boleh Pungut Pajak Mobil Listrik",
+     "media": "detikOto",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0NtOU1sV09SdE1hNE1CYWxrLWxGcjR2VmtPS2k0dl9kV21nc1Z3Y3lZa18xWEZZTVpiSDJaVnhLSFhRbGdFQXo1SDFsQXlpZXp4aWdxTWhqbUUtT3FiV2tIcGdiSmY4Vjl2WUFJVVROX1RKQkdUUGtHZENOYWtsQ2lUVEJZdVBhdVZNMWFxOXZ4X1BNYm9aUUs4RlA5c0FFeFUtMlpjOEY3MHfSAbABQVVfeXFMUFFIREdBaWZCdzdHZ1ZEMDJFQ1RldU5LbUFEbFBqNmhtNERCY0RrR0EzM01HTFoyb0F3TVhWeUlyN0NiWTBqOHVVRHlUN250Umg0NEdDMTVDcmtkNzZlNG9HelRqOThqdUN2TFFKemJteVVTQ1l2eVdFZnN4dUxrcHdfcFZuN1JwRm11Z05UUlZ3Mmo3MU15N2RkeWpQRVF0NXFneEJnb2lUcnBjVWlWaWw?oc=5",
+     "tanggal": "2026-12-15"
+    },
+    {
+     "judul": "Dedi Mulyadi Soroti Pajak Kendaraan Listrik di APBD 2027",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkV2N3hsRkN1R1JHREtDazAwdE5acWV3RExRRXVGcjV0c3E0NldXZDdQVkdJOXdJNkV5Wi0yNXhud2kwNG1zSWJZWVBtczZOQVdRSTU1T3EtaW5DdHVRZ2tvVlZrOWtWRTZaV3VjdFVwUmo3eFRZR3pCZTJlVDZUMFR2ZDc5WDVxdXhKVVB3UjRKa29XZTFmaFZhMm9TS2ZLQXZCa2NlTmZVZVhuMTVZ?oc=5",
+     "tanggal": "2026-12-15"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "inti",
+   "topik": "ESDM catat 5.677 SPKLU beroperasi hingga November 2026",
+   "skor": 73,
+   "alasan": "6 media membahas dalam 14 hari, terbaru 6 hari lalu",
+   "umurHari": 6.3,
+   "jumlahMedia": 6,
+   "sumber": [
+    {
+     "judul": "Transaksi SPKLU PLN di Malang Raya Tembus Rp3,1 M hingga November 2026",
+     "media": "Dunia Energi",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2E1TFRFR1FZWFBDeWhTa1JRdlI0ZmdJRENCMEhIeDZySi1oSG9JbTNVUHY0NW0tNzBUamxRZW1zNlYtaXRQVF8wVXFYS3I3M0ZaaTI2aWF3dDBNZ2U0QnJJY3NoSFoxVlRRekJCTERVN29kWERJOHhHcWdjN0Z1a3pPN2Y1UnRIaWRBLS03NUNVNDBuQnR6TUpuMjA1NmR1?oc=5",
+     "tanggal": "2026-12-09"
+    },
+    {
+     "judul": "Transaksi SPKLU Malang Melonjak 250 Persen, Pengisian Mobil Listrik Tembus Rp3,1 Miliar",
+     "media": "Aktual.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY2VDZnJYcUhqaFpJb19qRW9mSFpqcmJtaVBDdHFweEhOZXc5dDdCS2dUM0luVnVLUFI5bmJmWVNDOTg5QlFUVngzMkNKNURKRUNUTVItLS1PRENtdG1hLXVJcnNHVzdtTzBfMjBvZE9QMXBLVTRwdWpkZjlRdldfcnRVN3NzZ1pNWThqUFBhbEE1YlVyR1M0dXpPUEpXR0NFMVJOQ1EwMzM?oc=5",
+     "tanggal": "2026-12-09"
+    },
+    {
+     "judul": "Mobil Listrik Makin Diminati, Transaksi SPKLU PLN di Malang Naik 250%",
+     "media": "CNBC Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2ZYeE91TzY3NTNhRHhhc1FXbnB6bHljRmt2VjdhYmNkVGxBWjNGTjRkYjdTT3RibDNBMXRWQXJRNGUyRlFnNE5wMjAyUm5xWXlDVEV1Z01QUklZMmh5cEx2eWQxSHZYU09HX1A3dFZaMjY1T3ptb1ZBMm1DeFlfUk0wR2xONTRZbEQzTE45bU12cEpDVXdhY3A0bkpxUVF1b1paMnlDTldyWHhGZmtMR2ZWb3NOSHVXV09IaHZvamZZalVJ0gHKAUFVX3lxTE1udWZPb2pHelU0dFBUclU2dzdyRXllNHhqb1hxVXNVN2RxQUYwaF9DMFZOU2tfRHBPajREUXRCY0ZhSHV6LU1lRmxleDBSckhiZkhpV1FSc0QyYnY2OVMxRHZYNzBOTWlDcHZFQTNjeGtlbTI3MERubWdVQkota3BxRkY1TTMwVEtaSDNGQkJJU3ptbXpHSDVtUGVtMnVMYTdwdURDLVdGYTFUd3NDQ213RmN5dE9lVFppYU5sVnlNNUJEd0tOSWVkTnc?oc=5",
+     "tanggal": "2026-12-09"
+    },
+    {
+     "judul": "ESDM catat 5.677 SPKLU beroperasi hingga November 2026",
+     "media": "ANTARA News",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkpENzg1Ym9xdktWQTdLSzdoZDQ3dHBPeFdVZnYzWTQ3X0l0WUVYQUpIVVlPa1JESklISGh6MWFSVXJBcm9ib0Y4S0E4TEtNQTAzMWNITGNPdjR5Yi0xXzFmUHNFeThHSnZqd2lQMHJGOXF3cHdPU0dkdGg4ZmVTQzhxUnI3NUVEWFJxeWktWTJ4ZUxJSEZGTEhfNNIBngFBVV95cUxNREx5RlBZUmZHYlNrWkI5SXp2Q1lzLU5LQ2N5OEhkYktQeXJUVXd3R19XQ1FmelNMMDhTd3hYMFdsMjl0UFUzdW5yUmNyU3NPR2JjUE9ZaWF6blZfOFlyQUo4b2lRVU9WNkVGcUhIUlFPdkRjcV9YODdpYUJTUjhrV2hIMGZQOWZTM0lIV1pDN19pYk1aY0NRa3JLMjdOZw?oc=5",
+     "tanggal": "2026-12-14"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
   },
   {
    "jenis": "berita",
    "kelompok": "luas",
-   "topik": "Innova Zenix Hybrid Tempuh 1.082,5 Km dengan Satu Tangki",
-   "skor": 50,
-   "alasan": "3 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.6,
-   "jumlahMedia": 3,
+   "topik": "TAM: Mobil Elektrifikasi Toyota Melonjak 94 Persen, Hybrid Tembus 38 Provinsi",
+   "skor": 63,
+   "alasan": "5 media membahas dalam 14 hari, terbaru 2 hari lalu",
+   "umurHari": 2.1,
+   "jumlahMedia": 5,
    "sumber": [
     {
-     "judul": "Innova Zenix Hybrid Tempuh 1.082,5 Km dengan Satu Tangki",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12TXlsMktRRWFmcDU4SjYzRVVkem5IMmhPZTZOMF9udXd4alVLWTRKbE5PeHNFMVhIbkhKQTVFQmJodXItRHFFclJHYjZBTEM5bE5iOXlWVzBsei0zUkE?oc=5",
-     "tanggal": "2026-12-06"
+     "judul": "Tembus 38 Provinsi, Penjualan Mobil Hybrid Toyota Melonjak 94 Persen Sepanjang 2026",
+     "media": "OLX Indonesia",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmlhVGFTYXg5RjE0REJLWlBXdW4wblhPOEVfUmdGWWI4alJ3UFBzSVFFVHgwdGdPb2FmUDlESVRremk1Z1pBaWRNSUU5RlBWSlFZYkZFbnVDdzRKWkJTNlJjLUhVcC1sT3pWNldzeFV6Z3BRRE0ycTl5eTIxdlpoV0gzQXR3M2JEb1gwX0hWN2FING1P?oc=5",
+     "tanggal": "2026-12-17"
     },
     {
-     "judul": "Satu Tangki Penuh Innova Zenix Hybrid, Ternyata Bisa Jelajah Sejauh Ini",
-     "media": "detikOto",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTTNWUWlMTDhxaWlUdXYzSWtQNF9DTW1PNjBsYndhX0VpZU1FdWNkZURnblVtSTMwckRhWjFva0d5TVBOVElEdDlBR3hVZXk4M2hnLTZKRHllWVdoQVFxMjRwRE1YTU5qMFZrZklmTHFBVzQzVlFlbEpSbVJSRXk5bk5nWmRQOUxXbDhqRHNuXzJkRVVkZWZNaklkbDd3MXFXeThfTU8tbEh4RWNhZVMtR0pJVDlVRTjSAbwBQVVfeXFMUEZTSlBpOVo0ZnB2SkNIUm0xS3ZiRXladWtLUTZMMS10V0dkOXFTRElqdXB4MVgtY2t2VndLN3lpTHhudUstTkE1X0dadW0wVkxYM2pRV0h3M2xkcXdpZldBLTR2M28xLTEyN0lhZ3pselY1SllzMjZfSkRsUzFXZWdrY2UzQjBYUV9QdHR5MENNbXYyU3RzeVVja3o5eVM4MXFUU3VHZU9zcmVYNThHMWRGSGdRX1JUV2c5S1o?oc=5",
-     "tanggal": "2026-12-06"
+     "judul": "Penjualan Mobil Hybrid Toyota Naik 94 Persen, Ini Pendorongnya",
+     "media": "Motoresto.id",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUE52UnhnMmJlVkVWeWVkdFFOLTRNaTVSOXVDQllxaXRsT2ZCQWpVdkRFQVNfenp0WnJ0T0RQVUFTdEdFN1F5Z3BtQXlkQnJLSjZJQ3hSTkctWU55cGs0Y2UtSVRaZTk5VXpESU1nS25Qcy1zaERDbDZrcjZ5VV92QW1wOVlDcnBIOEt3?oc=5",
+     "tanggal": "2026-12-16"
     },
     {
-     "judul": "Bandingkan Biaya Isi Tangki Innova Reborn dan Zenix Hybrid",
-     "media": "Limapagi",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45cG4tTzRSeFMzZDdnUFdzMUxKXzdXUTd0ZXR3MDNsVHVSZnkybVkzOHpaR0ZCd0tBZldhY0EyVGhxUW0xV0t1ZWNlQzBpaTFheWk4S3lUNTJURzBsVmZLSzhieThOMFFybXhjdQ?oc=5",
-     "tanggal": "2026-12-05"
+     "judul": "Penjualan Mobil Elektrifikasi Toyota Melesat 94 Persen, Hybrid Dominan",
+     "media": "Pos Aceh",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ2dwMVQ4VkEwTE9va0liUjd2OF9ocFdnLTdRaU55N2RlQlN2cU4zTUNXNm13X3MwLS1xM2VWUzRhY2VLV0lXWGJ6S2lDc0lDbGJqTXBHQ044SWNsdmRRcUdJazZiQUVheTRSeWNnYnluTGhuWUdjTlpjYTMyMkhOQUo3SVZySDdRaUhXQnI3SS1zNDBL?oc=5",
+     "tanggal": "2026-12-16"
     },
     {
-     "judul": "Innova Zenix Hybrid Pangkas Biaya Isi Tangki Desember 2026",
-     "media": "cwibc.co.id",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Zb1VUY01ZV09mX0pieG43V1BkbDBzSE5pcTdHM09vTlZkaHhYM0pXbzAwUE0zb25yUWtpbUxrc1pYWUhTX0RWTGFNOWVjbmVzeGZyQmtvcFpUVzB3VDYyS2FqcXdWSjdn?oc=5",
-     "tanggal": "2026-12-05"
+     "judul": "TAM: Mobil Elektrifikasi Toyota Melonjak 94 Persen, Hybrid Tembus 38 Provinsi",
+     "media": "Inilah.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUF0ZWdBOGRhTUxldXRVT2xKTHJnWlRNeXNvdmVwNC1GY09qbnkwa0JzWGMtcDhZZ0wxOG9vejZGcGVYLXdYSnZGMFZCQW03dFF1cmdmbklGcUplc2FMMzlPZHVuUFJpMFVvSHZzYnZnRDBtanpZdjhxZEZRVERNM3VhR1NaZ1ozWUtrN19sRUdpQk5ZdWZWZEtVa0MtT3c?oc=5",
+     "tanggal": "2026-12-18"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -744,35 +663,78 @@
   {
    "jenis": "berita",
    "kelompok": "luas",
-   "topik": "Lagi, Polisi Tangkap Pelangsir Solar Subsidi, Mobil dan BBM Seberat 4,5 Ton Disita",
-   "skor": 50,
-   "alasan": "3 media membahas dalam 14 hari, terbaru hari ini",
-   "umurHari": 0.8,
-   "jumlahMedia": 3,
+   "topik": "Syarat Ganti Rugi Kendaraan Tertimpa Pohon Tumbang di Kota Malang",
+   "skor": 55,
+   "alasan": "5 media membahas dalam 14 hari, terbaru 9 hari lalu",
+   "umurHari": 9.4,
+   "jumlahMedia": 5,
    "sumber": [
     {
-     "judul": "Polisi Bekuk 3 Pelaku Penimbun BBM Subsidi Ilegal, Amankan 2 Ton Solar",
-     "media": "Tribratanews",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnFTOWVWZVVBSEtWZ1AwamFzRkU2YkdQZlpjYUN4bEZ1Qy1YVTJOdW1RU3NyM1BRUk5oWnJGdGtHaEx4RVAzNzRIREc3QVpUMF9HaGJ4Uk5rbTJSNjFsVkMzc1pzdUpYYWY5amN1eUpUYjZnTTRaYlQwa2haeUROczN5VlJSVGNCX3ZHX0stQ01sSzBjNGFCYXhnZzZkdE4xcE1SN1gyT1pQeEhqTjln?oc=5",
-     "tanggal": "2026-12-04"
+     "judul": "Tertimpa Pohon Tumbang, DLH Sebut Pemilik Kendaraan Bisa Mendapat Bantuan Asuransi",
+     "media": "Radar Malang",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzUyeWFKLUFuNVRESzctWHlFN29sSTlUNllKQ21aZ3Mzd2tzcENtUEVObFFzTC1OWUdkNjBiYWRkZU5fZWg5OUgxZUJuNlRiSm9tanMxaWZyUkRaQk1VYUh5c25pTVo3a0tUX3RkZFdsTmlHUTlISUtqWXV0MXBxUmM1QXVnUFRRRDNtM3hhVGtfQnVRVS03eGdPTmhJazVKQjNmVWxnWmdibmFhQmJnUENIbjBhV3NwV3lsenBSZ3BfWTBPWEYzMVRBRnB5WlV6ZnfSAdcBQVVfeXFMTmdSVEx5MlBWT3BVTXFzZ1dsVGRlZXdwUmsyWkdhWTNQeXNiQmdlTGhSbVd6M3FKelZkYXI0M0QxZ2Z4bkdHZExDcGl4WWNOQTJXZnVJNHJIOVZveUlid1h4bUZsVDFpYzdYUlIyVmE1X0w4WXB0NEN6NENLQU9oalk5NmhTY1E3TEE2VjdaM3pXeFplMDRDU2xQRVAzc0wtQ2ZUaHVsd3NQeGwzRXE2SlpobW0zRkxSblcyNFV3UTVaeTdUbVZQcGZWOVlQek05cGxPWm54UXM?oc=5",
+     "tanggal": "2026-12-09"
     },
     {
-     "judul": "Lagi, Polisi Tangkap Pelangsir Solar Subsidi, Mobil dan BBM Seberat 4,5 Ton Disita",
-     "media": "Serambinews.com",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNTRuem15bzlEOHkwQ0RYSVpheENJWmpqclA5ZDFRXzViMDhSNzhPa1diQXRCcm9KdGNsVDRmMHB4M0RwNzJaTmc3WXdBYXpQMGtER21vaVVRNXo1dEgxbG5nTWI2VzhKYk1mVEhKZXQ1d1BzVjVvdThvUWItUTVOTkl4d0dtdUZiV0tCbEFiNzJTVTBsWjhJWE9rbFU1Q2JDUkZMUllSd3dmNy1HcXd0V2hCZDQ1XzVMMlJKUVAxSV9QQQ?oc=5",
-     "tanggal": "2026-12-06"
+     "judul": "Kendaraan Tertimpa Pohon Tumbang di Malang Dapat Klaim Asuransi",
+     "media": "detikcom",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3M2Qjk2VndDQ2Q3ZmlrQUxyZjVMM3hyUVYxU0x1TUdaZ1lOczVjWFFPYjZkZXYwOUJVaHJkc0NKVkJhUmFzZ2ZnUTE5QjYtaTEtbFVBeklWLUI0MG1MQkxnNGwtT3hIeGQ3TTE4WGlEYjZlNWw2djVMVHNEdDZMX2pJLUpnam5DYl9yVFp1eTdhbUZhazhWVmJwVTFrMF9lbkFuamZ4MEJoN0NT0gGyAUFVX3lxTE91Z0k0N29zcjZ0UndlejRQY0tjUjNnbXA5bXMxano4QTI3REFPbGV5ZzNLaE55Z2liSXR5d2RNVXN3U3lseThDWG13RzY4aXhPV3NIVkVjZkFjRnAyWmhzQldFT252YzRPV21ER1dLOVpaM0F3SWV0R1dRN2xvcFRqWV9TS2tnR0trcnloLWRWLTJuV0hkaTZpMXFoUThJOW1CQm1OZWtKR09JLWRwTElrMWc?oc=5",
+     "tanggal": "2026-12-09"
     },
     {
-     "judul": "Satreskrim Polres Nagan Raya Tangkap Seorang Pelangsir Solar Subsidi, Mobil dan BBM 4,5 To",
-     "media": "Serambinews.com",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaHRiR2FIanhJUm1PUWJLZWdzLVZMWmZkWTdTT01nU2tBQ2hQT2tCak9wcXVncUthdUZQWHNkMUlzYVFWNk0wM1g4SGVubTFsTW0yWktFY0NUX3ZHOEhTak1PQ2JESHFOMjUyRnRjNnVnSEhhazdMbGUtc1RUN1NfbGVKSkc3WlZsS3NWay1nUjlBZ0hvcW1hZjRIVXdtTWZESXRVZC1LMDZCY3VaNTFudUFMbjZqU3FBX05Xc2dfWkVyOV9FMVVNcDBoMy11MFZzNmVrRlpQQTY?oc=5",
-     "tanggal": "2026-12-05"
+     "judul": "Kendaraan Warga Tertimpa Pohon Tumbang, DLH Kota Malang Proses Klaim Asuransi",
+     "media": "Memontum",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3JRRklzUXpmYnhOay03Vl9iRThfeFlBdHNJOVE4STFJTjhtTE1sSXF0cnNoZVVrSHhhdndIMUt2RGhnVlVxV2xPX0lhSXd6akx2c0ltUkZ5aWdxVC1hX2tkTGRrQzdJdUNkWk5LMXJSZjEzanBvTnJpcTZsdGdoSzFSeVdsaUpyUTMwbVdTQ084ajJWMC1DbUFEV0lwcGJ0XzhoQk1NN3lXc3Fy?oc=5",
+     "tanggal": "2026-12-09"
     },
     {
-     "judul": "Polisi Buntuti Mobil Pikap, Temukan Gudang Penyimpanan Solar Subsidi di Nagan Raya »",
-     "media": "dialeksis.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaldqSmhCSEFqSmtMbVpTeDlJUG1ldnJad2tZYVdPdVkwT0NwdWw1TnFUeVhKa25uWWF4SzNweGQtdUVoMnp0X0xoTkRlZ3VpY0QwV3IxZHRPekdZY0hZU3NLbXdfY28zVW9VQWU5S1JsYTFNZHVTd01IZ1hQQjhMZGNVSVROdldqOVBSZ21TNzFXaC1ILVpOVFZDV3RRMkMxVTdxMG9pSFhEU2otTG95R2tFS0JmQdIBtgFBVV95cUxQQlZySE5MT0daVHBBcmVLUUFjNjN3VE5PNnlHcFRMekRYZHVQT1hCVmZrMUF3aURsR2NYVFhUOUY2UFR5TEtUaHZZYUNqN2tiYVJRNklucmFxcDU3V1lQWnMzajJWaGZQZ0JjYnVVbUZoV19ENndjXzNNRE9ybFR3dUJJbTJ0WE1yU19XWmtwSWUyd1l6VlVBRTdITzFyYTNER25VR1ZlSENOT1hxdlhhNjhJUjF1dw?oc=5",
-     "tanggal": "2026-12-05"
+     "judul": "Syarat Ganti Rugi Kendaraan Tertimpa Pohon Tumbang di Kota Malang",
+     "media": "detikcom",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVliVDQ3ZkpHQ2lYUGFVdTJHUXZxQUdzZzJEMllLTE90Z1FRTjYwX3E1c1dMdlRIY2ptNFI4a2lyNHJuRUxyNkI3X0JVYTc1aTJEMk1aa2tGQUJiYmZ1RmRabUNyTXc2Q2tXWTJ1TEhZbDVWTkc5Q256aTNad3hVQXFqSTZ4dWE5TktyOXBWTXRwRW9aSVJsTG15WVhuRTh5UW1qZFp1dVVRVURlTFRZ0gG0AUFVX3lxTE95N2JKc2dNZllnZWZvanljbGNzRnI2bWRkdThwdlhxcm0zN3hyRzRJejdSZm1KZWpaNGV3SEp6OWZlNmtnOTZHTXdnMFB3RmZnSTN5N1FuckhHdU1yZXFXbzRidms5eEs3QnRzQUE2UFJUTUFkQzRQc1FoTHBRZTh1Tk5HUnNVcWFQN0xxbktJLXJ0QXRIazZIRTRUWGk0VmtjN3M3ekJQd1ByQ3Zhb3JsSkRoYg?oc=5",
+     "tanggal": "2026-12-11"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": true,
+   "risiko": [
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ],
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "berita",
+   "kelompok": "luas",
+   "topik": "Aturan Kapal Batasi Pemuatan Mobil Hybrid dan Listrik",
+   "skor": 53,
+   "alasan": "4 media membahas dalam 14 hari, terbaru 3 hari lalu",
+   "umurHari": 3.3,
+   "jumlahMedia": 4,
+   "sumber": [
+    {
+     "judul": "Alasan Mobil Hybrid dan PHEV Ikut Kena Aturan Ketat di Kapal Feri",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV1EwQUczQkxxU29mTXR2TTNzOEhEZkdyc2JJb2ZHM1ctcWhEQ0x0Smd0Qkw5TVhCaEhhTVJyRElrclBwQXVJdVlQdHBQNkEtcUNDcHVpY3ZEMWVCOHA5bmhMMWN1ajNXUU1OazZHakhlb1BxNnVoUlRXcnFqTWZMTElzbFdvUkdyd2tyOFFwbWdKZlJkWUFjc2Z2MDJ2bGg3WWljVXg0alR3UmwwRUZnazllLXZzTklQcXZZ?oc=5",
+     "tanggal": "2026-12-17"
+    },
+    {
+     "judul": "Aturan Kapal Batasi Pemuatan Mobil Hybrid dan Listrik",
+     "media": "Limapagi",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rSHVzVDZvZjdIWnMyam42WVFCNWRHRmhRWnlaX2stU1hjMV9TMnFhYWlPcE1YSjhrNGI2RDR4My0zLU81aFFleDNHVVZzT3JtQVVwUlpDV1I1V3VWYVc0WjY3aWZFWEh3?oc=5",
+     "tanggal": "2026-12-17"
+    },
+    {
+     "judul": "Kemenhub Atur Pemuatan Mobil Hybrid dan Listrik di Kapal",
+     "media": "Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSY3Z2STNZc19UWlIzZUhVeGtpTzVPTGxFdXNyWmNDa2ZHTDAyQTluMVZOdEFUX3lmcnhJTWp3dS1pVnFGNElUUGp3SjhvQ1F3QmtydV9Bc2QtUk5mVVNNSWt0S0E?oc=5",
+     "tanggal": "2026-12-17"
+    },
+    {
+     "judul": "Alasan Mobil Hybrid dan PHEV Ikut Kena Aturan Ketat di Kapal Feri Halaman 2",
+     "media": "Kompas.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcmQ5RFc2S0hUU3JmX3FYZDNOX1o2Ri1YX01zS0ZYa0gwY3lxcUNFdFNiSzFmeTRNNHpCNXd1MVFtUVQ4WXVYRS1qTEUwX0tDcXN5aFBpOXFKTDgzX0dKRVJ0dldSVWk3R2I5Zlc2N1VCd3c0V2t3OEo4WTV2cnlscHY0VmwwOHNlLVYxUDJqUG9vQTdZNE9vVUVYUS1UbEdCaGlJNTI0MzhqYnEtY2ZzRGRDMC1OTnRVU2JTeVI2ZmNkdXVVcEE?oc=5",
+     "tanggal": "2026-12-17"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -787,7 +749,7 @@
   {
    "jenis": "pencarian",
    "kelompok": "luas",
-   "topik": "asuransi mobil apakah bisa dicairkan",
+   "topik": "asuransi mobil apakah riba",
    "skor": 46,
    "alasan": "diketik orang di kolom pencarian Google (berpotensi jadi FAQ/jawaban singkat)",
    "sumber": [
@@ -795,7 +757,7 @@
      "judul": "saran pencarian Google untuk \"asuransi mobil apakah\"",
      "media": "Google Autocomplete",
      "link": "",
-     "tanggal": "2026-12-06"
+     "tanggal": "2026-12-20"
     }
    ],
    "sudahAdaDiSearchConsole": false,
@@ -816,15 +778,36 @@
      "judul": "saran pencarian Google untuk \"asuransi mobil cara\"",
      "media": "Google Autocomplete",
      "link": "",
-     "tanggal": "2026-12-06"
+     "tanggal": "2026-12-20"
+    }
+   ],
+   "sudahAdaDiSearchConsole": false,
+   "baru": false,
+   "risiko": [],
+   "saranSudut": "Jawab langsung di Jawaban singkat, perluas jadi FAQ dan artikel panduan. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
+   "funnel": "tofu",
+   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+  },
+  {
+   "jenis": "pencarian",
+   "kelompok": "luas",
+   "topik": "kredit mobil berapa tahun",
+   "skor": 46,
+   "alasan": "diketik orang di kolom pencarian Google (berpotensi jadi FAQ/jawaban singkat)",
+   "sumber": [
+    {
+     "judul": "saran pencarian Google untuk \"kredit mobil berapa\"",
+     "media": "Google Autocomplete",
+     "link": "",
+     "tanggal": "2026-12-20"
     }
    ],
    "sudahAdaDiSearchConsole": false,
    "baru": true,
    "risiko": [],
    "saranSudut": "Jawab langsung di Jawaban singkat, perluas jadi FAQ dan artikel panduan. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
-   "funnel": "tofu",
-   "strategiFunnel": "TOFU (Kenalan (awareness)). Pembaca baru yang baru cari tahu soal mobil listrik. Edukasi dulu, jangan menjual keras. Arahkan ke 1-2 artikel MOFU yang relevan (perbandingan atau spesifikasi). CTA lembut: baca lanjut."
+   "funnel": "bofu",
+   "strategiFunnel": "BOFU (Siap beli (decision)). Pembaca yang hampir memutuskan. Jawab harga, promo, cicilan, dan langkah berikutnya dengan jelas. Arahkan ke WhatsApp, test drive, atau prebook. Tulis tanggal data dan syarat promo."
   }
  ],
  "alertTopik": []

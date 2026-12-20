@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-20T08:37:57.964Z",
+ "generated": "2026-12-20T18:44:30.407Z",
  "property": "560653996",
  "today": {
-  "users": 6,
-  "sessions": 6,
-  "views": 6,
-  "newUsers": 4
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 3,
-  "sessions": 3,
-  "views": 3,
-  "newUsers": 3
+  "users": 11,
+  "sessions": 12,
+  "views": 14,
+  "newUsers": 9
  },
  "last7": {
-  "users": 38,
-  "sessions": 43,
-  "views": 49,
-  "newUsers": 36
+  "users": 43,
+  "sessions": 49,
+  "views": 57,
+  "newUsers": 41
  },
  "last30": {
-  "users": 95,
-  "sessions": 127,
-  "views": 157,
-  "newUsers": 90
+  "users": 99,
+  "sessions": 129,
+  "views": 160,
+  "newUsers": 95
  },
  "prev30": {
   "users": 1195,
-  "sessions": 1420,
-  "views": 2374,
+  "sessions": 1424,
+  "views": 2379,
   "newUsers": 1217
  },
  "daily": [
-  {
-   "date": "2026-11-21",
-   "users": 2,
-   "sessions": 4,
-   "views": 5
-  },
   {
    "date": "2026-11-23",
    "users": 2,
@@ -190,9 +184,9 @@
   },
   {
    "date": "2026-12-20",
-   "users": 6,
-   "sessions": 6,
-   "views": 6
+   "users": 11,
+   "sessions": 12,
+   "views": 14
   }
  ],
  "pages": [
@@ -203,8 +197,8 @@
   },
   {
    "path": "/model/",
-   "views": 15,
-   "users": 6
+   "views": 17,
+   "users": 7
   },
   {
    "path": "/en/model/xpeng-g9l/",
@@ -222,14 +216,14 @@
    "users": 1
   },
   {
-   "path": "/model/xpeng-g6/",
-   "views": 8,
-   "users": 4
-  },
-  {
    "path": "/en/model/xpeng-g6/",
    "views": 7,
    "users": 7
+  },
+  {
+   "path": "/en/",
+   "views": 6,
+   "users": 6
   },
   {
    "path": "/en/model/xpeng-x9/",
@@ -237,9 +231,9 @@
    "users": 6
   },
   {
-   "path": "/en/",
-   "views": 5,
-   "users": 5
+   "path": "/model/xpeng-g6/",
+   "views": 6,
+   "users": 3
   },
   {
    "path": "/en/pricelist/",
@@ -250,7 +244,7 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 72
+   "v": 77
   },
   {
    "k": "Organic Search",
@@ -258,7 +252,7 @@
   },
   {
    "k": "Referral",
-   "v": 11
+   "v": 8
   },
   {
    "k": "Unassigned",
@@ -272,25 +266,25 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 64
+   "v": 69
   },
   {
    "k": "mobile",
-   "v": 62
+   "v": 59
   },
   {
    "k": "tablet",
-   "v": 2
+   "v": 1
   }
  ],
  "cities": [
   {
    "k": "Jakarta",
-   "v": 20
+   "v": 19
   },
   {
    "k": "(not set)",
-   "v": 9
+   "v": 10
   },
   {
    "k": "Singapore",
