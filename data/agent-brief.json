@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:42:06.142Z",
+ "generated": "2026-12-20T08:38:10.096Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -199,7 +199,9 @@
   "kecepatan": {
    "error": 0,
    "lambat": 0,
-   "masalah": []
+   "masalah": [
+    "🟠 /: LCP 2.6 dtk"
+   ]
   },
   "sosmed": [
    "🔑 Token Threads sisa 5 hari, segera perpanjang."

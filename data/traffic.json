@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T18:41:54.225Z",
+ "generated": "2026-12-20T08:37:57.964Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 6,
+  "sessions": 6,
+  "views": 6,
+  "newUsers": 4
  },
  "yesterday": {
   "users": 3,
@@ -14,16 +14,16 @@
   "newUsers": 3
  },
  "last7": {
-  "users": 33,
-  "sessions": 37,
-  "views": 43,
-  "newUsers": 32
+  "users": 38,
+  "sessions": 43,
+  "views": 49,
+  "newUsers": 36
  },
  "last30": {
-  "users": 90,
-  "sessions": 121,
-  "views": 151,
-  "newUsers": 86
+  "users": 95,
+  "sessions": 127,
+  "views": 157,
+  "newUsers": 90
  },
  "prev30": {
   "users": 1195,
@@ -187,12 +187,18 @@
    "users": 3,
    "sessions": 3,
    "views": 3
+  },
+  {
+   "date": "2026-12-20",
+   "users": 6,
+   "sessions": 6,
+   "views": 6
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 34,
+   "views": 35,
    "users": 14
   },
   {
@@ -222,8 +228,8 @@
   },
   {
    "path": "/en/model/xpeng-g6/",
-   "views": 6,
-   "users": 6
+   "views": 7,
+   "users": 7
   },
   {
    "path": "/en/model/xpeng-x9/",
@@ -236,23 +242,27 @@
    "users": 5
   },
   {
-   "path": "/en/kontak/",
-   "views": 4,
-   "users": 4
+   "path": "/en/pricelist/",
+   "views": 5,
+   "users": 5
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 70
+   "v": 72
   },
   {
    "k": "Organic Search",
-   "v": 39
+   "v": 42
   },
   {
    "k": "Referral",
    "v": 11
+  },
+  {
+   "k": "Unassigned",
+   "v": 2
   },
   {
    "k": "Paid Search",
@@ -262,11 +272,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 61
+   "v": 64
   },
   {
    "k": "mobile",
-   "v": 59
+   "v": 62
   },
   {
    "k": "tablet",
@@ -276,7 +286,7 @@
  "cities": [
   {
    "k": "Jakarta",
-   "v": 19
+   "v": 20
   },
   {
    "k": "(not set)",
@@ -287,23 +297,23 @@
    "v": 5
   },
   {
+   "k": "Frankfurt am Main",
+   "v": 4
+  },
+  {
+   "k": "Surabaya",
+   "v": 4
+  },
+  {
+   "k": "",
+   "v": 3
+  },
+  {
    "k": "Chicago",
    "v": 3
   },
   {
    "k": "Depok",
-   "v": 3
-  },
-  {
-   "k": "Frankfurt am Main",
-   "v": 3
-  },
-  {
-   "k": "Guangzhou",
-   "v": 3
-  },
-  {
-   "k": "Shenzhen",
    "v": 3
   }
  ],
