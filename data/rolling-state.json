@@ -1,21 +1,21 @@
 {
- "minggu": 49,
- "video": "assets/video/227779.mp4",
+ "minggu": 50,
+ "video": "assets/video/227816.mp4",
  "galeri": {
   "xpeng-x9": [
-   "x9-white-kursi-2.webp",
-   "x9-white-kursi-3.webp",
-   "x9-white-kursi-belakang.webp",
    "x9-black-depan.webp",
-   "x9-grey-depan.webp"
+   "x9-grey-depan.webp",
+   "x9-silver-depan.webp",
+   "x9-white-depan.webp",
+   "x9-white-belakang.webp"
   ],
   "xpeng-g6": [
-   "g6-black-front.webp",
-   "g6-silver-jalan.webp",
-   "g6-white-detail.webp",
    "g6-grey-showroom.webp",
-   "g6-grey-front.webp"
+   "g6-grey-front.webp",
+   "g6-grey-detail.webp",
+   "g6-black-depan.webp",
+   "g6-black-belakang.webp"
   ]
  },
- "at": "2026-12-14T10:01:51.969Z"
+ "at": "2026-12-21T01:21:28.718Z"
 }
