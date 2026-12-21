@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T18:44:30.407Z",
+ "generated": "2026-12-21T09:28:02.147Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 2,
+  "sessions": 2,
+  "views": 2,
+  "newUsers": 2
  },
  "yesterday": {
   "users": 11,
@@ -14,16 +14,16 @@
   "newUsers": 9
  },
  "last7": {
-  "users": 43,
-  "sessions": 49,
-  "views": 57,
-  "newUsers": 41
+  "users": 45,
+  "sessions": 51,
+  "views": 59,
+  "newUsers": 43
  },
  "last30": {
-  "users": 99,
-  "sessions": 129,
-  "views": 160,
-  "newUsers": 95
+  "users": 101,
+  "sessions": 131,
+  "views": 162,
+  "newUsers": 97
  },
  "prev30": {
   "users": 1195,
@@ -187,6 +187,12 @@
    "users": 11,
    "sessions": 12,
    "views": 14
+  },
+  {
+   "date": "2026-12-21",
+   "users": 2,
+   "sessions": 2,
+   "views": 2
   }
  ],
  "pages": [
@@ -221,12 +227,12 @@
    "users": 7
   },
   {
-   "path": "/en/",
-   "views": 6,
-   "users": 6
+   "path": "/en/model/xpeng-x9/",
+   "views": 7,
+   "users": 7
   },
   {
-   "path": "/en/model/xpeng-x9/",
+   "path": "/en/",
    "views": 6,
    "users": 6
   },
@@ -244,11 +250,11 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 77
+   "v": 78
   },
   {
    "k": "Organic Search",
-   "v": 42
+   "v": 43
   },
   {
    "k": "Referral",
@@ -266,11 +272,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 69
+   "v": 70
   },
   {
    "k": "mobile",
-   "v": 59
+   "v": 60
   },
   {
    "k": "tablet",
@@ -295,6 +301,10 @@
    "v": 4
   },
   {
+   "k": "Shenzhen",
+   "v": 4
+  },
+  {
    "k": "Surabaya",
    "v": 4
   },
@@ -304,10 +314,6 @@
   },
   {
    "k": "Chicago",
-   "v": 3
-  },
-  {
-   "k": "Depok",
    "v": 3
   }
  ],
