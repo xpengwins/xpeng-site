@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-21T09:28:02.147Z",
+ "generated": "2026-12-21T22:12:22.599Z",
  "property": "560653996",
  "today": {
-  "users": 2,
-  "sessions": 2,
-  "views": 2,
-  "newUsers": 2
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 11,
-  "sessions": 12,
-  "views": 14,
-  "newUsers": 9
+  "users": 3,
+  "sessions": 3,
+  "views": 3,
+  "newUsers": 3
  },
  "last7": {
-  "users": 45,
-  "sessions": 51,
-  "views": 59,
-  "newUsers": 43
+  "users": 36,
+  "sessions": 41,
+  "views": 49,
+  "newUsers": 34
  },
  "last30": {
-  "users": 101,
-  "sessions": 131,
-  "views": 162,
-  "newUsers": 97
+  "users": 102,
+  "sessions": 132,
+  "views": 163,
+  "newUsers": 98
  },
  "prev30": {
   "users": 1195,
@@ -190,9 +190,9 @@
   },
   {
    "date": "2026-12-21",
-   "users": 2,
-   "sessions": 2,
-   "views": 2
+   "users": 3,
+   "sessions": 3,
+   "views": 3
   }
  ],
  "pages": [
@@ -242,15 +242,15 @@
    "users": 3
   },
   {
-   "path": "/en/pricelist/",
+   "path": "/en/model/",
    "views": 5,
-   "users": 5
+   "users": 6
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 78
+   "v": 79
   },
   {
    "k": "Organic Search",
@@ -261,18 +261,18 @@
    "v": 8
   },
   {
-   "k": "Unassigned",
-   "v": 2
+   "k": "Paid Search",
+   "v": 1
   },
   {
-   "k": "Paid Search",
+   "k": "Unassigned",
    "v": 1
   }
  ],
  "devices": [
   {
    "k": "desktop",
-   "v": 70
+   "v": 71
   },
   {
    "k": "mobile",
@@ -290,7 +290,7 @@
   },
   {
    "k": "(not set)",
-   "v": 10
+   "v": 13
   },
   {
    "k": "Singapore",
@@ -309,11 +309,11 @@
    "v": 4
   },
   {
-   "k": "",
+   "k": "Chicago",
    "v": 3
   },
   {
-   "k": "Chicago",
+   "k": "Depok",
    "v": 3
   }
  ],
