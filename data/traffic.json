@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-21T22:12:22.599Z",
+ "generated": "2026-12-22T09:24:49.221Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 2,
+  "sessions": 3,
+  "views": 2,
+  "newUsers": 2
  },
  "yesterday": {
   "users": 3,
@@ -14,16 +14,16 @@
   "newUsers": 3
  },
  "last7": {
-  "users": 36,
-  "sessions": 41,
-  "views": 49,
-  "newUsers": 34
+  "users": 38,
+  "sessions": 44,
+  "views": 51,
+  "newUsers": 36
  },
  "last30": {
-  "users": 102,
-  "sessions": 132,
-  "views": 163,
-  "newUsers": 98
+  "users": 104,
+  "sessions": 135,
+  "views": 165,
+  "newUsers": 100
  },
  "prev30": {
   "users": 1195,
@@ -193,13 +193,19 @@
    "users": 3,
    "sessions": 3,
    "views": 3
+  },
+  {
+   "date": "2026-12-22",
+   "users": 2,
+   "sessions": 3,
+   "views": 2
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 35,
-   "users": 14
+   "views": 36,
+   "users": 15
   },
   {
    "path": "/model/",
@@ -254,29 +260,29 @@
   },
   {
    "k": "Organic Search",
-   "v": 43
+   "v": 46
   },
   {
    "k": "Referral",
    "v": 8
   },
   {
-   "k": "Paid Search",
-   "v": 1
+   "k": "Unassigned",
+   "v": 2
   },
   {
-   "k": "Unassigned",
+   "k": "Paid Search",
    "v": 1
   }
  ],
  "devices": [
   {
    "k": "desktop",
-   "v": 71
+   "v": 73
   },
   {
    "k": "mobile",
-   "v": 60
+   "v": 61
   },
   {
    "k": "tablet",
@@ -318,10 +324,10 @@
   }
  ],
  "leads": {
-  "klik_whatsapp": 2,
+  "klik_whatsapp": 4,
   "kirim_form_test_drive": 0,
   "klik_booking_test_drive": 0,
-  "klik_telepon": 0,
+  "klik_telepon": 1,
   "klik_email": 0,
   "unduh_brosur": 0
  },
