@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T20:53:30.863Z",
+ "generated": "2026-12-23T20:46:20.564Z",
  "iklan": {
-  "kemarin": "2026-12-22",
+  "kemarin": "2026-12-23",
   "biaya": 0,
   "klik": 0,
   "tayang": 0,
@@ -22,8 +22,9 @@
   "aksi3": 0
  },
  "peringatan": [
-  "Data iklan terakhir tanggal 2026-11-04, belum sampai kemarin (2026-12-22). Cek jadwal skrip di Google Ads",
-  "Data Search Console tidak diperbarui 35 hari. Cek GSC_KEY dan izin akun layanan"
+  "Data iklan terakhir tanggal 2026-11-04, belum sampai kemarin (2026-12-23). Cek jadwal skrip di Google Ads",
+  "Token Threads tidak valid, posting otomatis akan gagal. Buat token baru dan perbarui secret di GitHub",
+  "Data Search Console tidak diperbarui 36 hari. Cek GSC_KEY dan izin akun layanan"
  ],
  "aset": {
   "domain": "xpengerajaya.id",
@@ -37,7 +38,7 @@
    },
    {
     "nama": "Threads",
-    "valid": true
+    "valid": false
    }
   ]
  },
@@ -366,6 +367,13 @@
   },
   {
    "d": "2026-12-22",
+   "biaya": 0,
+   "klik": 0,
+   "aksi": 0,
+   "lead": 0
+  },
+  {
+   "d": "2026-12-23",
    "biaya": 0,
    "klik": 0,
    "aksi": 0,
