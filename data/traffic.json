@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T20:30:29.653Z",
+ "generated": "2026-12-23T09:00:40.997Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 1,
+  "sessions": 2,
+  "views": 2,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 11,
@@ -14,16 +14,16 @@
   "newUsers": 11
  },
  "last7": {
-  "users": 37,
-  "sessions": 43,
-  "views": 51,
-  "newUsers": 35
+  "users": 38,
+  "sessions": 45,
+  "views": 53,
+  "newUsers": 36
  },
  "last30": {
-  "users": 113,
-  "sessions": 138,
-  "views": 158,
-  "newUsers": 108
+  "users": 114,
+  "sessions": 140,
+  "views": 160,
+  "newUsers": 109
  },
  "prev30": {
   "users": 1196,
@@ -193,6 +193,12 @@
    "users": 11,
    "sessions": 12,
    "views": 12
+  },
+  {
+   "date": "2026-12-23",
+   "users": 1,
+   "sessions": 2,
+   "views": 2
   }
  ],
  "pages": [
@@ -254,7 +260,7 @@
   },
   {
    "k": "Organic Search",
-   "v": 50
+   "v": 52
   },
   {
    "k": "Referral",
@@ -272,11 +278,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 80
+   "v": 81
   },
   {
    "k": "mobile",
-   "v": 57
+   "v": 58
   },
   {
    "k": "tablet",
@@ -301,6 +307,10 @@
    "v": 5
   },
   {
+   "k": "Depok",
+   "v": 4
+  },
+  {
    "k": "Frankfurt am Main",
    "v": 4
   },
@@ -310,10 +320,6 @@
   },
   {
    "k": "Shenzhen",
-   "v": 4
-  },
-  {
-   "k": "Surabaya",
    "v": 4
   }
  ],
