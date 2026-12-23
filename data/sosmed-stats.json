@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T09:00:45.959Z",
+ "generated": "2026-12-23T20:07:14.436Z",
  "platforms": {
   "facebook": {
    "posted48h": 0,
@@ -13,7 +13,7 @@
    "bursts": 0,
    "account": {
     "name": "@xpengwins",
-    "followers": 13,
+    "followers": 14,
     "media": 81
    },
    "posts": 15,
@@ -46,36 +46,15 @@
    "posted48h": 0,
    "posted24h": 0,
    "bursts": 0,
-   "account": {
-    "name": "@xpengwins",
-    "followers": 0
-   },
-   "posts": 15,
-   "avgEngRecent": 1,
-   "avgEngBefore": 0,
-   "avgReachRecent": 26,
-   "last": "2026-12-06T06:36:55+0000",
-   "top": [
-    {
-     "url": "https://www.threads.com/@xpengwins/post/Dgb2Nw_Eg-8",
-     "eng": 4
-    },
-    {
-     "url": "https://www.threads.com/@xpengwins/post/DgjoVDakreJ",
-     "eng": 1
-    },
-    {
-     "url": "https://www.threads.com/@xpengwins/post/DgmOeQBkgJc",
-     "eng": 0
-    }
-   ],
-   "extra": {}
+   "error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Wednesday, 23-Dec-26 12:07:19 PST. (kode 190)"
   }
  },
  "issues": [
-  "🔑 Token Threads sisa 2 hari, segera perpanjang."
+  "🔑 Token Threads sisa 1 hari, segera perpanjang.",
+  "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Wednesday, 23-Dec-26 12:07:19 PST. (kode 190)"
  ],
  "alertKeys": [
-  "threads-token-umur"
+  "threads-token-umur",
+  "api:threads:token"
  ]
 }

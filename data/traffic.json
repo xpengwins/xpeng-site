@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-23T09:00:40.997Z",
+ "generated": "2026-12-23T20:07:11.197Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 2,
-  "views": 2,
-  "newUsers": 1
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 11,
-  "sessions": 12,
-  "views": 12,
-  "newUsers": 11
+  "users": 3,
+  "sessions": 4,
+  "views": 4,
+  "newUsers": 3
  },
  "last7": {
-  "users": 38,
-  "sessions": 45,
-  "views": 53,
-  "newUsers": 36
+  "users": 37,
+  "sessions": 44,
+  "views": 52,
+  "newUsers": 35
  },
  "last30": {
-  "users": 114,
-  "sessions": 140,
-  "views": 160,
-  "newUsers": 109
+  "users": 108,
+  "sessions": 130,
+  "views": 148,
+  "newUsers": 103
  },
  "prev30": {
-  "users": 1196,
-  "sessions": 1430,
-  "views": 2396,
-  "newUsers": 1218
+  "users": 802,
+  "sessions": 1031,
+  "views": 1934,
+  "newUsers": 804
  },
  "daily": [
-  {
-   "date": "2026-11-24",
-   "users": 9,
-   "sessions": 12,
-   "views": 14
-  },
   {
    "date": "2026-11-25",
    "users": 3,
@@ -196,26 +190,26 @@
   },
   {
    "date": "2026-12-23",
-   "users": 1,
-   "sessions": 2,
-   "views": 2
+   "users": 3,
+   "sessions": 4,
+   "views": 4
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 32,
+   "views": 20,
+   "users": 9
+  },
+  {
+   "path": "/en/model/xpeng-g9l/",
+   "views": 16,
    "users": 16
   },
   {
    "path": "/model/",
    "views": 16,
    "users": 7
-  },
-  {
-   "path": "/en/model/xpeng-g9l/",
-   "views": 15,
-   "users": 15
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
@@ -229,8 +223,8 @@
   },
   {
    "path": "/en/model/xpeng-x9/",
-   "views": 7,
-   "users": 7
+   "views": 8,
+   "users": 8
   },
   {
    "path": "/en/",
@@ -256,37 +250,33 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 83
+   "v": 75
   },
   {
    "k": "Organic Search",
    "v": 52
   },
   {
+   "k": "Paid Search",
+   "v": 1
+  },
+  {
    "k": "Referral",
-   "v": 3
+   "v": 1
   },
   {
    "k": "Unassigned",
-   "v": 3
-  },
-  {
-   "k": "Paid Search",
    "v": 1
   }
  ],
  "devices": [
   {
    "k": "desktop",
-   "v": 81
+   "v": 79
   },
   {
    "k": "mobile",
-   "v": 58
-  },
-  {
-   "k": "tablet",
-   "v": 1
+   "v": 51
   }
  ],
  "cities": [
@@ -296,11 +286,7 @@
   },
   {
    "k": "(not set)",
-   "v": 13
-  },
-  {
-   "k": "",
-   "v": 5
+   "v": 18
   },
   {
    "k": "Singapore",
@@ -312,6 +298,10 @@
   },
   {
    "k": "Frankfurt am Main",
+   "v": 4
+  },
+  {
+   "k": "Guangzhou",
    "v": 4
   },
   {
