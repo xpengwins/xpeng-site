@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-24T09:11:24.387Z",
+ "generated": "2026-12-24T20:11:23.438Z",
  "property": "560653996",
  "today": {
-  "users": 2,
-  "sessions": 3,
-  "views": 3,
+  "users": 1,
+  "sessions": 1,
+  "views": 1,
   "newUsers": 1
  },
  "yesterday": {
-  "users": 3,
-  "sessions": 4,
-  "views": 4,
+  "users": 5,
+  "sessions": 6,
+  "views": 6,
   "newUsers": 3
  },
  "last7": {
-  "users": 38,
-  "sessions": 47,
-  "views": 55,
-  "newUsers": 36
+  "users": 36,
+  "sessions": 41,
+  "views": 43,
+  "newUsers": 33
  },
  "last30": {
   "users": 109,
-  "sessions": 133,
-  "views": 151,
+  "sessions": 130,
+  "views": 147,
   "newUsers": 104
  },
  "prev30": {
-  "users": 802,
-  "sessions": 1031,
-  "views": 1934,
-  "newUsers": 804
+  "users": 734,
+  "sessions": 958,
+  "views": 1847,
+  "newUsers": 733
  },
  "daily": [
-  {
-   "date": "2026-11-25",
-   "users": 3,
-   "sessions": 7,
-   "views": 8
-  },
   {
    "date": "2026-11-26",
    "users": 2,
@@ -196,16 +190,22 @@
   },
   {
    "date": "2026-12-24",
-   "users": 2,
-   "sessions": 3,
-   "views": 3
+   "users": 5,
+   "sessions": 6,
+   "views": 6
+  },
+  {
+   "date": "2026-12-25",
+   "users": 1,
+   "sessions": 1,
+   "views": 1
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 21,
-   "users": 9
+   "views": 16,
+   "users": 8
   },
   {
    "path": "/en/model/xpeng-g9l/",
@@ -219,8 +219,8 @@
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
-   "views": 10,
-   "users": 9
+   "views": 8,
+   "users": 7
   },
   {
    "path": "/en/model/xpeng-g6/",
@@ -248,15 +248,15 @@
    "users": 7
   },
   {
-   "path": "/pricelist/",
-   "views": 6,
+   "path": "/en/pricelist/",
+   "views": 5,
    "users": 5
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 76
+   "v": 73
   },
   {
    "k": "Organic Search",
@@ -278,29 +278,29 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 80
+   "v": 79
   },
   {
    "k": "mobile",
-   "v": 53
+   "v": 51
   }
  ],
  "cities": [
-  {
-   "k": "Jakarta",
-   "v": 20
-  },
   {
    "k": "(not set)",
    "v": 19
   },
   {
+   "k": "Jakarta",
+   "v": 18
+  },
+  {
    "k": "Depok",
-   "v": 5
+   "v": 6
   },
   {
    "k": "Singapore",
-   "v": 5
+   "v": 6
   },
   {
    "k": "Frankfurt am Main",

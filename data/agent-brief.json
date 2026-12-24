@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:11:32.757Z",
+ "generated": "2026-12-24T20:11:32.084Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -202,8 +202,9 @@
    "masalah": []
   },
   "sosmed": [
-   "🔑 Token Threads sisa 1 hari, segera perpanjang.",
-   "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Thursday, 24-Dec-26 01:11:32 PST. (kode 190)"
+   "🔑 Threads tes koneksi gagal: Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Thursday, 2",
+   "🔑 Token Threads sisa 0 hari, segera perpanjang.",
+   "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Thursday, 24-Dec-26 12:11:31 PST. (kode 190)"
   ],
   "halaman": {
    "berat": 0,
