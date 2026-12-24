@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:07:14.436Z",
+ "generated": "2026-12-24T09:11:27.951Z",
  "platforms": {
   "facebook": {
    "posted48h": 0,
@@ -14,13 +14,13 @@
    "account": {
     "name": "@xpengwins",
     "followers": 14,
-    "media": 81
+    "media": 84
    },
    "posts": 15,
-   "avgEngRecent": 0.4,
-   "avgEngBefore": 0.2,
+   "avgEngRecent": 0.2,
+   "avgEngBefore": 0.4,
    "avgReachRecent": null,
-   "last": "2026-12-08T12:30:22+0000",
+   "last": "2026-12-24T04:00:36+0000",
    "top": [
     {
      "url": "https://www.instagram.com/p/DgsAgZgh_E7/",
@@ -46,12 +46,12 @@
    "posted48h": 0,
    "posted24h": 0,
    "bursts": 0,
-   "error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Wednesday, 23-Dec-26 12:07:19 PST. (kode 190)"
+   "error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Thursday, 24-Dec-26 01:11:32 PST. (kode 190)"
   }
  },
  "issues": [
   "🔑 Token Threads sisa 1 hari, segera perpanjang.",
-  "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Wednesday, 23-Dec-26 12:07:19 PST. (kode 190)"
+  "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Thursday, 24-Dec-26 01:11:32 PST. (kode 190)"
  ],
  "alertKeys": [
   "threads-token-umur",

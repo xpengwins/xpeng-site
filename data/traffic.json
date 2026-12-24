@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T20:07:11.197Z",
+ "generated": "2026-12-24T09:11:24.387Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 2,
+  "sessions": 3,
+  "views": 3,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 3,
@@ -14,16 +14,16 @@
   "newUsers": 3
  },
  "last7": {
-  "users": 37,
-  "sessions": 44,
-  "views": 52,
-  "newUsers": 35
+  "users": 38,
+  "sessions": 47,
+  "views": 55,
+  "newUsers": 36
  },
  "last30": {
-  "users": 108,
-  "sessions": 130,
-  "views": 148,
-  "newUsers": 103
+  "users": 109,
+  "sessions": 133,
+  "views": 151,
+  "newUsers": 104
  },
  "prev30": {
   "users": 802,
@@ -193,12 +193,18 @@
    "users": 3,
    "sessions": 4,
    "views": 4
+  },
+  {
+   "date": "2026-12-24",
+   "users": 2,
+   "sessions": 3,
+   "views": 3
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 20,
+   "views": 21,
    "users": 9
   },
   {
@@ -227,6 +233,11 @@
    "users": 8
   },
   {
+   "path": "/model/xpeng-g6/",
+   "views": 7,
+   "users": 4
+  },
+  {
    "path": "/en/",
    "views": 6,
    "users": 6
@@ -237,11 +248,6 @@
    "users": 7
   },
   {
-   "path": "/model/xpeng-g6/",
-   "views": 6,
-   "users": 3
-  },
-  {
    "path": "/pricelist/",
    "views": 6,
    "users": 5
@@ -250,11 +256,11 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 75
+   "v": 76
   },
   {
    "k": "Organic Search",
-   "v": 52
+   "v": 54
   },
   {
    "k": "Paid Search",
@@ -272,11 +278,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 79
+   "v": 80
   },
   {
    "k": "mobile",
-   "v": 51
+   "v": 53
   }
  ],
  "cities": [
@@ -286,15 +292,15 @@
   },
   {
    "k": "(not set)",
-   "v": 18
+   "v": 19
+  },
+  {
+   "k": "Depok",
+   "v": 5
   },
   {
    "k": "Singapore",
    "v": 5
-  },
-  {
-   "k": "Depok",
-   "v": 4
   },
   {
    "k": "Frankfurt am Main",
