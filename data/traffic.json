@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T20:11:23.438Z",
+ "generated": "2026-12-25T09:22:36.219Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 1,
-  "views": 1,
-  "newUsers": 1
+  "users": 2,
+  "sessions": 2,
+  "views": 3,
+  "newUsers": 2
  },
  "yesterday": {
   "users": 5,
@@ -14,16 +14,16 @@
   "newUsers": 3
  },
  "last7": {
-  "users": 36,
-  "sessions": 41,
-  "views": 43,
-  "newUsers": 33
+  "users": 37,
+  "sessions": 42,
+  "views": 45,
+  "newUsers": 34
  },
  "last30": {
-  "users": 109,
-  "sessions": 130,
-  "views": 147,
-  "newUsers": 104
+  "users": 110,
+  "sessions": 131,
+  "views": 149,
+  "newUsers": 105
  },
  "prev30": {
   "users": 734,
@@ -196,9 +196,9 @@
   },
   {
    "date": "2026-12-25",
-   "users": 1,
-   "sessions": 1,
-   "views": 1
+   "users": 2,
+   "sessions": 2,
+   "views": 3
   }
  ],
  "pages": [
@@ -256,11 +256,15 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 73
+   "v": 74
   },
   {
    "k": "Organic Search",
    "v": 54
+  },
+  {
+   "k": "Unassigned",
+   "v": 2
   },
   {
    "k": "Paid Search",
@@ -268,10 +272,6 @@
   },
   {
    "k": "Referral",
-   "v": 1
-  },
-  {
-   "k": "Unassigned",
    "v": 1
   }
  ],
@@ -282,7 +282,7 @@
   },
   {
    "k": "mobile",
-   "v": 51
+   "v": 52
   }
  ],
  "cities": [
@@ -292,7 +292,7 @@
   },
   {
    "k": "Jakarta",
-   "v": 18
+   "v": 19
   },
   {
    "k": "Depok",
