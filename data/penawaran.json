@@ -470,6 +470,13 @@
      "body": "Kaca Film Premium ( Vkool )\nTire tool kit\nFloor Mat\nPlat Sementara 1x (1 Bulan)\nWarranty Battery 8 tahun / 160.000 km\nRoadside Assistance 1 Year\nPortable Charger"
     },
     {
+     "id": "free1",
+     "type": "free",
+     "title": "Bonus",
+     "show": true,
+     "body": "- Voucher PPF by Sealant Senilai 5 jt \n- Voucher Coating Senilai 1 jt \n- Voucher Kaca Film Solargard disc 10%\n- Voucher FREE Facial 2 Pax"
+    },
+    {
      "id": "ketentuan",
      "type": "numbered",
      "title": "Ketentuan Penawaran",
@@ -489,13 +496,6 @@
      "title": "Alur Pemesanan",
      "show": true,
      "body": "Konfirmasi unit & warna\nPembayaran Booking Fee\nPengajuan faktur & STNK\nSerah terima kendaraan"
-    },
-    {
-     "id": "free1",
-     "type": "free",
-     "title": "",
-     "show": true,
-     "body": ""
     },
     {
      "id": "free2",
@@ -535,13 +535,13 @@
      "ext": "Hitam / Putih / Silver / Abu-abu",
      "int": "",
      "harga": "Rp 679.000.000",
-     "ket": "Pot 16 jt + Program Asuransi All Risk 2 Tahun untuk Cash",
+     "ket": "Pot 16 jt + Program Asuransi All Risk 3 Tahun untuk Cash",
      "qty": "1",
      "disc": "16000000",
      "reg": {}
     }
    ],
-   "seq": 5,
+   "seq": 6,
    "showTable": true,
    "showExt": false,
    "showInt": false,
