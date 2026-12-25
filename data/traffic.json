@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-25T09:22:36.219Z",
+ "generated": "2026-12-25T20:01:51.073Z",
  "property": "560653996",
  "today": {
-  "users": 2,
-  "sessions": 2,
-  "views": 3,
-  "newUsers": 2
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
   "users": 5,
   "sessions": 6,
-  "views": 6,
-  "newUsers": 3
+  "views": 10,
+  "newUsers": 5
  },
  "last7": {
   "users": 37,
-  "sessions": 42,
-  "views": 45,
+  "sessions": 43,
+  "views": 49,
   "newUsers": 34
  },
  "last30": {
-  "users": 110,
-  "sessions": 131,
-  "views": 149,
-  "newUsers": 105
+  "users": 112,
+  "sessions": 132,
+  "views": 148,
+  "newUsers": 107
  },
  "prev30": {
-  "users": 734,
-  "sessions": 958,
-  "views": 1847,
-  "newUsers": 733
+  "users": 709,
+  "sessions": 923,
+  "views": 1757,
+  "newUsers": 708
  },
  "daily": [
-  {
-   "date": "2026-11-26",
-   "users": 2,
-   "sessions": 3,
-   "views": 8
-  },
   {
    "date": "2026-11-27",
    "users": 2,
@@ -196,25 +190,25 @@
   },
   {
    "date": "2026-12-25",
-   "users": 2,
-   "sessions": 2,
-   "views": 3
+   "users": 5,
+   "sessions": 6,
+   "views": 10
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 16,
-   "users": 8
+   "views": 18,
+   "users": 10
   },
   {
    "path": "/en/model/xpeng-g9l/",
-   "views": 16,
-   "users": 16
+   "views": 17,
+   "users": 17
   },
   {
    "path": "/model/",
-   "views": 16,
+   "views": 14,
    "users": 7
   },
   {
@@ -233,22 +227,22 @@
    "users": 8
   },
   {
-   "path": "/model/xpeng-g6/",
-   "views": 7,
-   "users": 4
-  },
-  {
-   "path": "/en/",
-   "views": 6,
-   "users": 6
-  },
-  {
    "path": "/en/model/",
    "views": 6,
    "users": 7
   },
   {
-   "path": "/en/pricelist/",
+   "path": "/model/xpeng-g9l/",
+   "views": 6,
+   "users": 3
+  },
+  {
+   "path": "/pricelist/",
+   "views": 6,
+   "users": 5
+  },
+  {
+   "path": "/en/",
    "views": 5,
    "users": 5
   }
@@ -256,11 +250,11 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 74
+   "v": 76
   },
   {
    "k": "Organic Search",
-   "v": 54
+   "v": 53
   },
   {
    "k": "Unassigned",
@@ -278,7 +272,7 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 79
+   "v": 80
   },
   {
    "k": "mobile",
@@ -320,7 +314,7 @@
   }
  ],
  "leads": {
-  "klik_whatsapp": 2,
+  "klik_whatsapp": 3,
   "kirim_form_test_drive": 0,
   "klik_booking_test_drive": 0,
   "klik_telepon": 1,
