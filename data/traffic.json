@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-27T09:15:53.920Z",
+ "generated": "2026-12-27T19:02:06.599Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 1,
-  "views": 3,
-  "newUsers": 1
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 4,
-  "sessions": 5,
-  "views": 4,
-  "newUsers": 3
+  "users": 6,
+  "sessions": 6,
+  "views": 13,
+  "newUsers": 6
  },
  "last7": {
-  "users": 31,
-  "sessions": 37,
-  "views": 42,
-  "newUsers": 29
+  "users": 34,
+  "sessions": 39,
+  "views": 49,
+  "newUsers": 31
  },
  "last30": {
-  "users": 116,
-  "sessions": 134,
-  "views": 148,
-  "newUsers": 110
+  "users": 119,
+  "sessions": 137,
+  "views": 156,
+  "newUsers": 113
  },
  "prev30": {
-  "users": 636,
-  "sessions": 836,
-  "views": 1578,
-  "newUsers": 636
+  "users": 572,
+  "sessions": 761,
+  "views": 1464,
+  "newUsers": 572
  },
  "daily": [
-  {
-   "date": "2026-11-28",
-   "users": 2,
-   "sessions": 2,
-   "views": 2
-  },
   {
    "date": "2026-11-29",
    "users": 2,
@@ -196,16 +190,16 @@
   },
   {
    "date": "2026-12-27",
-   "users": 1,
-   "sessions": 1,
-   "views": 3
+   "users": 6,
+   "sessions": 6,
+   "views": 13
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 18,
-   "users": 10
+   "views": 23,
+   "users": 11
   },
   {
    "path": "/en/model/xpeng-g9l/",
@@ -223,24 +217,24 @@
    "users": 8
   },
   {
+   "path": "/en/model/xpeng-x9/",
+   "views": 9,
+   "users": 9
+  },
+  {
    "path": "/en/model/xpeng-g6/",
    "views": 8,
    "users": 8
   },
   {
-   "path": "/en/model/xpeng-x9/",
-   "views": 8,
-   "users": 8
+   "path": "/model/xpeng-g9l/",
+   "views": 7,
+   "users": 4
   },
   {
-   "path": "/en/model/",
+   "path": "/en/",
    "views": 6,
    "users": 7
-  },
-  {
-   "path": "/model/xpeng-g9l/",
-   "views": 6,
-   "users": 3
   },
   {
    "path": "/pricelist/",
@@ -248,19 +242,19 @@
    "users": 5
   },
   {
-   "path": "/en/",
+   "path": "/en/pricelist/",
    "views": 5,
-   "users": 6
+   "users": 5
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 78
+   "v": 79
   },
   {
    "k": "Organic Search",
-   "v": 52
+   "v": 54
   },
   {
    "k": "Unassigned",
@@ -278,11 +272,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 82
+   "v": 83
   },
   {
    "k": "mobile",
-   "v": 52
+   "v": 54
   }
  ],
  "cities": [
@@ -315,12 +309,12 @@
    "v": 4
   },
   {
-   "k": "Shenzhen",
+   "k": "Surabaya",
    "v": 4
   }
  ],
  "leads": {
-  "klik_whatsapp": 5,
+  "klik_whatsapp": 6,
   "kirim_form_test_drive": 0,
   "klik_booking_test_drive": 1,
   "klik_telepon": 1,

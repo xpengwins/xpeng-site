@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:16:01.844Z",
+ "generated": "2026-12-27T19:03:18.607Z",
  "traffic": {
   "periode": [
    "2026-10-18",
@@ -206,7 +206,7 @@
   "sosmed": [
    "🔑 Threads tes koneksi gagal: Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Saturday, 2",
    "🔑 Token Threads sisa -3 hari, segera perpanjang.",
-   "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Sunday, 27-Dec-26 01:16:01 PST. (kode 190)"
+   "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Sunday, 27-Dec-26 11:02:17 PST. (kode 190)"
   ],
   "halaman": {
    "berat": 0,
@@ -221,85 +221,79 @@
  },
  "E_riset_tren": [
   {
-   "topik": "Toyota Siapkan SUV Listrik Diduga bZ3X untuk Pasar Indonesia Lebih Luas",
+   "topik": "Belum Lama Kena Recall, XPeng X9 Kini Dikeluhkan Bocor",
    "jenis": "berita",
-   "skor": 80,
-   "alasan": "33 media membahas dalam 14 hari, terbaru hari ini",
+   "skor": 55,
+   "alasan": "2 media membahas dalam 14 hari, terbaru hari ini",
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "risiko": [
+    "Topik sensitif: tulis netral, jangan menyudutkan merek, rujuk sumber resmi.",
+    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
+   ]
+  },
+  {
+   "topik": "Pemilik XPeng X9 Laporkan Kebocoran Air di China",
+   "jenis": "berita",
+   "skor": 55,
+   "alasan": "2 media membahas dalam 14 hari, terbaru hari ini",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Tutup 2026, Xpeng Indonesia Bidik Penjualan Lampaui 3.000 Unit",
+   "topik": "Kemenkeu Bantah Kabar Mobil Listrik Kena Pajak pada 2029",
    "jenis": "berita",
-   "skor": 80,
-   "alasan": "7 media membahas dalam 14 hari, terbaru 10 hari lalu",
+   "skor": 53,
+   "alasan": "4 media membahas dalam 14 hari, terbaru 4 hari lalu",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Xpeng Pamerkan Pesawat eVTOL Aridge di Bali",
+   "topik": "Keluhan Baterai Mobil Listrik di China Melonjak, Ini Penyebabnya",
    "jenis": "berita",
-   "skor": 80,
-   "alasan": "8 media membahas dalam 14 hari, terbaru 9 hari lalu",
+   "skor": 53,
+   "alasan": "4 media membahas dalam 14 hari, terbaru 6 hari lalu",
    "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "Kecanggihan Kendaraan Anti Macet XPENG: ARIDGE X3 Sukses Mengudara di Langit Bali - OtoViralNews.id",
+   "topik": "Dampak jika BBM Subsidi Naik pada 2027, Kelompok Menengah Bawah Terancam Jatuh Miskin",
    "jenis": "berita",
-   "skor": 80,
-   "alasan": "6 media membahas dalam 14 hari, terbaru 9 hari lalu",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
+   "skor": 50,
+   "alasan": "3 media membahas dalam 14 hari, terbaru hari ini",
+   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Topik luas: tautkan ke halaman model XPeng yang relevan lewat link internal agar pembaca mengalir ke pricelist dan test drive.",
    "risiko": [
     "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
    ]
   },
   {
-   "topik": "10 Merek Mobil Listrik BEV Terlaris di Indonesia Januari–November 2026, BYD Nomor 1",
-   "jenis": "berita",
-   "skor": 80,
-   "alasan": "34 media membahas dalam 14 hari, terbaru hari ini",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
+   "topik": "xpeng x9 apakah mobil listrik",
+   "jenis": "pencarian",
+   "skor": 46,
+   "alasan": "diketik orang di kolom pencarian Google (berpotensi jadi FAQ/jawaban singkat)",
+   "saranSudut": "Jawab langsung di Jawaban singkat, perluas jadi FAQ dan artikel panduan. Hubungkan ke model XPeng yang relevan.",
+   "risiko": []
   },
   {
-   "topik": "ASDP Batasi Baterai Mobil Listrik Sebelum Menyeberang",
-   "jenis": "berita",
-   "skor": 80,
-   "alasan": "16 media membahas dalam 14 hari, terbaru hari ini",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "risiko": [
-    "Ada unsur harga/angka: pakai pricelist atau sumber resmi, jangan angka dari berita.",
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
+   "topik": "xpeng x9 berapa kwh",
+   "jenis": "pencarian",
+   "skor": 46,
+   "alasan": "diketik orang di kolom pencarian Google (berpotensi jadi FAQ/jawaban singkat)",
+   "saranSudut": "Jawab langsung di Jawaban singkat, perluas jadi FAQ dan artikel panduan. Hubungkan ke model XPeng yang relevan.",
+   "risiko": []
   },
   {
-   "topik": "Hoaks! Menkeu usulkan mobil listrik kena pajak mulai 2029",
-   "jenis": "berita",
-   "skor": 80,
-   "alasan": "9 media membahas dalam 14 hari, terbaru hari ini",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
-  },
-  {
-   "topik": "Libur Nataru 2026/2027, Ini 5 Tips Aman Perjalanan Jauh dengan Mobil Pribadi",
-   "jenis": "berita",
-   "skor": 80,
-   "alasan": "10 media membahas dalam 14 hari, terbaru hari ini",
-   "saranSudut": "Jelaskan dampaknya bagi calon pembeli, tambah tabel atau perbandingan, sebut tanggal data. Hubungkan ke model XPeng yang relevan.",
-   "risiko": [
-    "Berita hanya pemicu ide. Tulis ulang orisinal dari data resmi, jangan salin judul atau isi."
-   ]
+   "topik": "xpeng x9 bisa parkir sendiri",
+   "jenis": "pencarian",
+   "skor": 46,
+   "alasan": "diketik orang di kolom pencarian Google (berpotensi jadi FAQ/jawaban singkat)",
+   "saranSudut": "Jawab langsung di Jawaban singkat, perluas jadi FAQ dan artikel panduan. Hubungkan ke model XPeng yang relevan.",
+   "risiko": []
   }
  ]
 }

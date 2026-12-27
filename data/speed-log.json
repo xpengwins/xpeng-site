@@ -1598,52 +1598,52 @@
   },
   {
    "date": "2026-12-27",
-   "at": "2026-12-27T09:15:49.979Z",
+   "at": "2026-12-27T19:02:00.418Z",
    "urls": 82,
    "errors": 0,
    "slow": 0,
-   "avgMs": 72,
+   "avgMs": 149,
    "pages": {
     "/": {
      "score": 97,
      "lcp": 2559,
      "cls": 0,
-     "tbt": 6,
+     "tbt": 24,
      "field": null
     },
     "/model/xpeng-x9/": {
      "score": 100,
-     "lcp": 1741,
+     "lcp": 1742,
      "cls": 0,
-     "tbt": 9,
+     "tbt": 41,
      "field": null
     },
     "/model/xpeng-g6/": {
      "score": 100,
-     "lcp": 1363,
+     "lcp": 1358,
      "cls": 0,
-     "tbt": 25,
+     "tbt": 10,
      "field": null
     },
     "/pricelist/": {
      "score": 100,
      "lcp": 905,
      "cls": 0,
-     "tbt": 28,
+     "tbt": 13,
      "field": null
     },
     "/kontak/": {
      "score": 100,
-     "lcp": 905,
+     "lcp": 934,
      "cls": 0,
-     "tbt": 62,
+     "tbt": 11,
      "field": null
     },
     "/artikel/apa-itu-xpeng-g9l/": {
      "score": 100,
-     "lcp": 1508,
-     "cls": 0,
-     "tbt": 51,
+     "lcp": 1586,
+     "cls": 0.035,
+     "tbt": 32,
      "field": null
     }
    },
@@ -1652,55 +1652,55 @@
    ]
   }
  ],
- "generated": "2026-12-27T09:15:49.979Z",
+ "generated": "2026-12-27T19:02:00.418Z",
  "latest": {
   "date": "2026-12-27",
-  "at": "2026-12-27T09:15:49.979Z",
+  "at": "2026-12-27T19:02:00.418Z",
   "urls": 82,
   "errors": 0,
   "slow": 0,
-  "avgMs": 72,
+  "avgMs": 149,
   "pages": {
    "/": {
     "score": 97,
     "lcp": 2559,
     "cls": 0,
-    "tbt": 6,
+    "tbt": 24,
     "field": null
    },
    "/model/xpeng-x9/": {
     "score": 100,
-    "lcp": 1741,
+    "lcp": 1742,
     "cls": 0,
-    "tbt": 9,
+    "tbt": 41,
     "field": null
    },
    "/model/xpeng-g6/": {
     "score": 100,
-    "lcp": 1363,
+    "lcp": 1358,
     "cls": 0,
-    "tbt": 25,
+    "tbt": 10,
     "field": null
    },
    "/pricelist/": {
     "score": 100,
     "lcp": 905,
     "cls": 0,
-    "tbt": 28,
+    "tbt": 13,
     "field": null
    },
    "/kontak/": {
     "score": 100,
-    "lcp": 905,
+    "lcp": 934,
     "cls": 0,
-    "tbt": 62,
+    "tbt": 11,
     "field": null
    },
    "/artikel/apa-itu-xpeng-g9l/": {
     "score": 100,
-    "lcp": 1508,
-    "cls": 0,
-    "tbt": 51,
+    "lcp": 1586,
+    "cls": 0.035,
+    "tbt": 32,
     "field": null
    }
   },
