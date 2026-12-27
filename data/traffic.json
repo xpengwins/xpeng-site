@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T19:01:43.518Z",
+ "generated": "2026-12-27T09:15:53.920Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 1,
+  "sessions": 1,
+  "views": 3,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 4,
@@ -14,16 +14,16 @@
   "newUsers": 3
  },
  "last7": {
-  "users": 30,
-  "sessions": 36,
-  "views": 39,
-  "newUsers": 28
+  "users": 31,
+  "sessions": 37,
+  "views": 42,
+  "newUsers": 29
  },
  "last30": {
-  "users": 115,
-  "sessions": 133,
-  "views": 145,
-  "newUsers": 109
+  "users": 116,
+  "sessions": 134,
+  "views": 148,
+  "newUsers": 110
  },
  "prev30": {
   "users": 636,
@@ -193,6 +193,12 @@
    "users": 4,
    "sessions": 5,
    "views": 4
+  },
+  {
+   "date": "2026-12-27",
+   "users": 1,
+   "sessions": 1,
+   "views": 3
   }
  ],
  "pages": [
@@ -213,8 +219,8 @@
   },
   {
    "path": "/artikel/xpeng-g6-pro-vs-awd/",
-   "views": 8,
-   "users": 7
+   "views": 9,
+   "users": 8
   },
   {
    "path": "/en/model/xpeng-g6/",
@@ -254,7 +260,7 @@
   },
   {
    "k": "Organic Search",
-   "v": 51
+   "v": 52
   },
   {
    "k": "Unassigned",
@@ -276,17 +282,17 @@
   },
   {
    "k": "mobile",
-   "v": 51
+   "v": 52
   }
  ],
  "cities": [
   {
-   "k": "Jakarta",
-   "v": 19
+   "k": "(not set)",
+   "v": 21
   },
   {
-   "k": "(not set)",
-   "v": 18
+   "k": "Jakarta",
+   "v": 20
   },
   {
    "k": "Depok",
@@ -314,9 +320,9 @@
   }
  ],
  "leads": {
-  "klik_whatsapp": 4,
+  "klik_whatsapp": 5,
   "kirim_form_test_drive": 0,
-  "klik_booking_test_drive": 0,
+  "klik_booking_test_drive": 1,
   "klik_telepon": 1,
   "klik_email": 0,
   "unduh_brosur": 0
