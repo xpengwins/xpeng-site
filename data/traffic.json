@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-28T10:11:18.001Z",
+ "generated": "2026-12-28T23:56:07.238Z",
  "property": "560653996",
  "today": {
-  "users": 3,
-  "sessions": 3,
-  "views": 3,
-  "newUsers": 3
+  "users": 0,
+  "sessions": 0,
+  "views": 0,
+  "newUsers": 0
  },
  "yesterday": {
-  "users": 6,
-  "sessions": 6,
-  "views": 13,
-  "newUsers": 6
+  "users": 5,
+  "sessions": 5,
+  "views": 5,
+  "newUsers": 5
  },
  "last7": {
-  "users": 37,
-  "sessions": 42,
-  "views": 52,
-  "newUsers": 34
+  "users": 28,
+  "sessions": 32,
+  "views": 42,
+  "newUsers": 25
  },
  "last30": {
   "users": 122,
@@ -26,18 +26,12 @@
   "newUsers": 116
  },
  "prev30": {
-  "users": 572,
-  "sessions": 761,
-  "views": 1464,
-  "newUsers": 572
+  "users": 515,
+  "sessions": 694,
+  "views": 1227,
+  "newUsers": 514
  },
  "daily": [
-  {
-   "date": "2026-11-29",
-   "users": 2,
-   "sessions": 2,
-   "views": 2
-  },
   {
    "date": "2026-12-01",
    "users": 1,
@@ -196,21 +190,21 @@
   },
   {
    "date": "2026-12-28",
-   "users": 3,
-   "sessions": 3,
-   "views": 3
+   "users": 5,
+   "sessions": 5,
+   "views": 5
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 23,
-   "users": 11
+   "views": 22,
+   "users": 10
   },
   {
    "path": "/en/model/xpeng-g9l/",
-   "views": 17,
-   "users": 17
+   "views": 18,
+   "users": 18
   },
   {
    "path": "/model/",
@@ -248,9 +242,9 @@
    "users": 5
   },
   {
-   "path": "/en/pricelist/",
+   "path": "/artikel/kelebihan-dan-kekurangan-xpeng-g9l/",
    "views": 5,
-   "users": 5
+   "users": 4
   }
  ],
  "channels": [
@@ -303,20 +297,20 @@
    "v": 6
   },
   {
-   "k": "Frankfurt am Main",
+   "k": "Medan",
    "v": 5
+  },
+  {
+   "k": "Frankfurt am Main",
+   "v": 4
   },
   {
    "k": "Guangzhou",
    "v": 4
   },
   {
-   "k": "Medan",
-   "v": 4
-  },
-  {
-   "k": "Surabaya",
-   "v": 4
+   "k": "Chicago",
+   "v": 3
   }
  ],
  "leads": {
