@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:54:33.759Z",
+ "generated": "2026-12-29T21:28:13.340Z",
  "platforms": {
   "facebook": {
    "posted48h": 0,
@@ -46,13 +46,13 @@
    "posted48h": 0,
    "posted24h": 0,
    "bursts": 0,
-   "error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Tuesday, 29-Dec-26 01:54:37 PST. (kode 190)"
+   "error": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Tuesday, 29-Dec-26 13:28:18 PST. (kode 190)"
   }
  },
  "issues": [
   "🔑 Threads tes koneksi gagal: Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Tuesday, 29",
   "🔑 Token Threads sisa -5 hari, segera perpanjang.",
-  "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Tuesday, 29-Dec-26 01:54:37 PST. (kode 190)"
+  "🔑 Threads (token): Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Tuesday, 29-Dec-26 13:28:18 PST. (kode 190)"
  ],
  "alertKeys": [
   "status:threads:token",
