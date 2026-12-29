@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T23:56:07.238Z",
+ "generated": "2026-12-29T09:54:30.757Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 1,
+  "sessions": 2,
+  "views": 1,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 5,
@@ -14,16 +14,16 @@
   "newUsers": 5
  },
  "last7": {
-  "users": 28,
-  "sessions": 32,
-  "views": 42,
-  "newUsers": 25
+  "users": 29,
+  "sessions": 34,
+  "views": 43,
+  "newUsers": 26
  },
  "last30": {
-  "users": 122,
-  "sessions": 140,
-  "views": 159,
-  "newUsers": 116
+  "users": 123,
+  "sessions": 142,
+  "views": 160,
+  "newUsers": 117
  },
  "prev30": {
   "users": 515,
@@ -193,6 +193,12 @@
    "users": 5,
    "sessions": 5,
    "views": 5
+  },
+  {
+   "date": "2026-12-29",
+   "users": 1,
+   "sessions": 2,
+   "views": 1
   }
  ],
  "pages": [
@@ -237,14 +243,14 @@
    "users": 7
   },
   {
+   "path": "/model/xpeng-x9/",
+   "views": 6,
+   "users": 6
+  },
+  {
    "path": "/pricelist/",
    "views": 6,
    "users": 5
-  },
-  {
-   "path": "/artikel/kelebihan-dan-kekurangan-xpeng-g9l/",
-   "views": 5,
-   "users": 4
   }
  ],
  "channels": [
@@ -254,7 +260,7 @@
   },
   {
    "k": "Organic Search",
-   "v": 55
+   "v": 57
   },
   {
    "k": "Unassigned",
@@ -272,7 +278,7 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 85
+   "v": 87
   },
   {
    "k": "mobile",
