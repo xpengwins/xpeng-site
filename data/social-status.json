@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T23:29:16.006Z",
+ "at": "2026-12-30T14:10:58.701Z",
  "ready": {
   "facebook": true,
   "instagram": true,
@@ -8,12 +8,12 @@
  },
  "info": {
   "facebook": "XPeng Wins Indonesia",
-  "instagram": "@xpengwins",
-  "telegram": "@xpengwins_bot"
+  "instagram": "@xpengwins"
  },
  "err": {
-  "threads": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Tuesday, 29-Dec-26 15:29:15 PST. (kode 190)"
+  "threads": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Wednesday, 30-Dec-26 06:10:58 PST. (kode 190)",
+  "telegram": "fetch failed"
  },
- "warnDay": "2026-12-29",
- "threadsLeft": -5
+ "warnDay": "2026-12-30",
+ "threadsLeft": -6
 }
