@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T21:28:09.673Z",
+ "generated": "2026-12-30T09:44:40.836Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 8,
+  "sessions": 8,
+  "views": 12,
+  "newUsers": 7
  },
  "yesterday": {
   "users": 7,
@@ -14,16 +14,16 @@
   "newUsers": 7
  },
  "last7": {
-  "users": 32,
-  "sessions": 36,
-  "views": 45,
-  "newUsers": 29
+  "users": 40,
+  "sessions": 44,
+  "views": 57,
+  "newUsers": 36
  },
  "last30": {
-  "users": 129,
-  "sessions": 148,
-  "views": 166,
-  "newUsers": 123
+  "users": 136,
+  "sessions": 156,
+  "views": 178,
+  "newUsers": 130
  },
  "prev30": {
   "users": 457,
@@ -199,13 +199,19 @@
    "users": 7,
    "sessions": 8,
    "views": 7
+  },
+  {
+   "date": "2026-12-30",
+   "users": 8,
+   "sessions": 8,
+   "views": 12
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 27,
-   "users": 15
+   "views": 30,
+   "users": 16
   },
   {
    "path": "/en/model/xpeng-g9l/",
@@ -228,6 +234,11 @@
    "users": 8
   },
   {
+   "path": "/artikel/interior-xpeng-x9/",
+   "views": 8,
+   "users": 8
+  },
+  {
    "path": "/en/model/xpeng-g6/",
    "views": 8,
    "users": 8
@@ -246,21 +257,16 @@
    "path": "/model/xpeng-x9/",
    "views": 6,
    "users": 6
-  },
-  {
-   "path": "/pricelist/",
-   "views": 6,
-   "users": 5
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 86
+   "v": 93
   },
   {
    "k": "Organic Search",
-   "v": 58
+   "v": 59
   },
   {
    "k": "Unassigned",
@@ -278,21 +284,25 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 88
+   "v": 90
   },
   {
    "k": "mobile",
-   "v": 60
+   "v": 66
   }
  ],
  "cities": [
   {
    "k": "(not set)",
-   "v": 21
+   "v": 23
   },
   {
    "k": "Jakarta",
    "v": 21
+  },
+  {
+   "k": "Chicago",
+   "v": 7
   },
   {
    "k": "Depok",
@@ -300,11 +310,7 @@
   },
   {
    "k": "Singapore",
-   "v": 6
-  },
-  {
-   "k": "Chicago",
-   "v": 5
+   "v": 7
   },
   {
    "k": "Medan",
