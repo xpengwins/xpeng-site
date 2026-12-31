@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T02:33:27.604Z",
+ "at": "2026-12-31T18:39:27.517Z",
  "ready": {
   "facebook": true,
   "instagram": true,
@@ -12,7 +12,7 @@
   "telegram": "@xpengwins_bot"
  },
  "err": {
-  "threads": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Wednesday, 30-Dec-26 18:33:27 PST. (kode 190)"
+  "threads": "Error validating access token: Session has expired on Wednesday, 23-Dec-26 09:21:53 PST. The current time is Thursday, 31-Dec-26 10:39:26 PST. (kode 190)"
  },
  "warnDay": "2026-12-31",
  "threadsLeft": -7
