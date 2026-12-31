@@ -1,43 +1,37 @@
 {
- "generated": "2026-12-31T09:45:38.340Z",
+ "generated": "2026-12-31T21:01:22.211Z",
  "property": "560653996",
  "today": {
-  "users": 3,
-  "sessions": 4,
-  "views": 4,
-  "newUsers": 3
+  "users": 1,
+  "sessions": 1,
+  "views": 1,
+  "newUsers": 1
  },
  "yesterday": {
-  "users": 10,
-  "sessions": 11,
-  "views": 14,
-  "newUsers": 8
+  "users": 6,
+  "sessions": 8,
+  "views": 10,
+  "newUsers": 6
  },
  "last7": {
-  "users": 40,
-  "sessions": 45,
-  "views": 57,
-  "newUsers": 37
+  "users": 39,
+  "sessions": 44,
+  "views": 54,
+  "newUsers": 36
  },
  "last30": {
-  "users": 140,
-  "sessions": 162,
-  "views": 182,
-  "newUsers": 134
+  "users": 142,
+  "sessions": 165,
+  "views": 187,
+  "newUsers": 136
  },
  "prev30": {
-  "users": 382,
-  "sessions": 527,
-  "views": 930,
-  "newUsers": 377
+  "users": 331,
+  "sessions": 463,
+  "views": 852,
+  "newUsers": 329
  },
  "daily": [
-  {
-   "date": "2026-12-02",
-   "users": 2,
-   "sessions": 2,
-   "views": 2
-  },
   {
    "date": "2026-12-03",
    "users": 1,
@@ -202,16 +196,22 @@
   },
   {
    "date": "2026-12-31",
-   "users": 3,
-   "sessions": 4,
-   "views": 4
+   "users": 6,
+   "sessions": 8,
+   "views": 10
+  },
+  {
+   "date": "2027-01-01",
+   "users": 1,
+   "sessions": 1,
+   "views": 1
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 30,
-   "users": 16
+   "views": 31,
+   "users": 17
   },
   {
    "path": "/en/model/xpeng-g9l/",
@@ -224,14 +224,14 @@
    "users": 9
   },
   {
+   "path": "/artikel/xpeng-g6-pro-vs-awd/",
+   "views": 10,
+   "users": 9
+  },
+  {
    "path": "/en/model/xpeng-x9/",
    "views": 10,
    "users": 10
-  },
-  {
-   "path": "/artikel/xpeng-g6-pro-vs-awd/",
-   "views": 9,
-   "users": 8
   },
   {
    "path": "/en/model/xpeng-g6/",
@@ -239,34 +239,34 @@
    "users": 10
   },
   {
+   "path": "/model/xpeng-g9l/",
+   "views": 9,
+   "users": 6
+  },
+  {
    "path": "/artikel/interior-xpeng-x9/",
    "views": 8,
    "users": 8
   },
   {
-   "path": "/model/xpeng-g9l/",
-   "views": 8,
-   "users": 5
-  },
-  {
    "path": "/tentang/bengkel-rekanan-luar-kota/",
-   "views": 7,
+   "views": 8,
    "users": 1
   },
   {
    "path": "/en/",
-   "views": 6,
-   "users": 7
+   "views": 7,
+   "users": 8
   }
  ],
  "channels": [
   {
    "k": "Direct",
-   "v": 96
+   "v": 98
   },
   {
    "k": "Organic Search",
-   "v": 62
+   "v": 63
   },
   {
    "k": "Unassigned",
@@ -280,11 +280,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 94
+   "v": 95
   },
   {
    "k": "mobile",
-   "v": 68
+   "v": 70
   }
  ],
  "cities": [
@@ -294,7 +294,7 @@
   },
   {
    "k": "Jakarta",
-   "v": 20
+   "v": 18
   },
   {
    "k": "Chicago",
