@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T21:01:22.211Z",
+ "generated": "2027-01-01T10:04:12.410Z",
  "property": "560653996",
  "today": {
-  "users": 1,
-  "sessions": 1,
-  "views": 1,
-  "newUsers": 1
+  "users": 4,
+  "sessions": 4,
+  "views": 4,
+  "newUsers": 4
  },
  "yesterday": {
   "users": 6,
@@ -14,16 +14,16 @@
   "newUsers": 6
  },
  "last7": {
-  "users": 39,
-  "sessions": 44,
-  "views": 54,
-  "newUsers": 36
+  "users": 42,
+  "sessions": 47,
+  "views": 57,
+  "newUsers": 39
  },
  "last30": {
-  "users": 142,
-  "sessions": 165,
-  "views": 187,
-  "newUsers": 136
+  "users": 145,
+  "sessions": 168,
+  "views": 190,
+  "newUsers": 139
  },
  "prev30": {
   "users": 331,
@@ -202,16 +202,16 @@
   },
   {
    "date": "2027-01-01",
-   "users": 1,
-   "sessions": 1,
-   "views": 1
+   "users": 4,
+   "sessions": 4,
+   "views": 4
   }
  ],
  "pages": [
   {
    "path": "/",
-   "views": 31,
-   "users": 17
+   "views": 32,
+   "users": 18
   },
   {
    "path": "/en/model/xpeng-g9l/",
@@ -262,7 +262,7 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 98
+   "v": 101
   },
   {
    "k": "Organic Search",
@@ -280,11 +280,11 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 95
+   "v": 97
   },
   {
    "k": "mobile",
-   "v": 70
+   "v": 71
   }
  ],
  "cities": [
@@ -298,7 +298,7 @@
   },
   {
    "k": "Chicago",
-   "v": 7
+   "v": 8
   },
   {
    "k": "Depok",
