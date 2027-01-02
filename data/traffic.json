@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T21:26:37.830Z",
+ "generated": "2027-01-02T09:30:24.650Z",
  "property": "560653996",
  "today": {
-  "users": 0,
-  "sessions": 0,
-  "views": 0,
-  "newUsers": 0
+  "users": 1,
+  "sessions": 1,
+  "views": 1,
+  "newUsers": 1
  },
  "yesterday": {
   "users": 6,
@@ -14,16 +14,16 @@
   "newUsers": 6
  },
  "last7": {
-  "users": 40,
-  "sessions": 44,
-  "views": 55,
-  "newUsers": 38
+  "users": 41,
+  "sessions": 45,
+  "views": 56,
+  "newUsers": 39
  },
  "last30": {
-  "users": 146,
-  "sessions": 168,
-  "views": 190,
-  "newUsers": 140
+  "users": 147,
+  "sessions": 169,
+  "views": 191,
+  "newUsers": 141
  },
  "prev30": {
   "users": 294,
@@ -199,6 +199,12 @@
    "users": 6,
    "sessions": 6,
    "views": 6
+  },
+  {
+   "date": "2027-01-02",
+   "users": 1,
+   "sessions": 1,
+   "views": 1
   }
  ],
  "pages": [
@@ -218,13 +224,13 @@
    "users": 9
   },
   {
-   "path": "/en/model/xpeng-x9/",
+   "path": "/en/model/xpeng-g6/",
    "views": 10,
-   "users": 10
+   "users": 11
   },
   {
-   "path": "/en/model/xpeng-g6/",
-   "views": 9,
+   "path": "/en/model/xpeng-x9/",
+   "views": 10,
    "users": 10
   },
   {
@@ -256,7 +262,7 @@
  "channels": [
   {
    "k": "Direct",
-   "v": 103
+   "v": 104
   },
   {
    "k": "Organic Search",
@@ -274,7 +280,7 @@
  "devices": [
   {
    "k": "desktop",
-   "v": 99
+   "v": 100
   },
   {
    "k": "mobile",
@@ -284,7 +290,7 @@
  "cities": [
   {
    "k": "(not set)",
-   "v": 25
+   "v": 26
   },
   {
    "k": "Jakarta",
